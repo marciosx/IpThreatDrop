@@ -3516,6 +3516,7 @@ gcd-dns.com
 gcdn.co
 gcloudcs.com
 gcore.com
+gcr.io
 gdatasecurity.de
 gdemoideti.ru
 gdflpr.com
@@ -7928,6 +7929,7 @@ skylark.co.jp
 skylinewebcams.com
 skynet.be
 skype.com
+skypeassets.com
 skyrock.net
 skyscanner.co.in
 skyscanner.es
@@ -8460,6 +8462,7 @@ teachtci.com
 teads.tv
 tealiumiq.com
 teams.cloud.microsoft
+teams.live.com
 teams.microsoft.com
 teamstoday.com
 teamviewer.com
