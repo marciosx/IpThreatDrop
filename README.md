@@ -2,30 +2,31 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT">
-  <img src="https://img.shields.io/badge/version-3.21.1-green.svg" alt="Versão">
+  <img src="https://img.shields.io/badge/version-4.0.3-green.svg" alt="Versão">
   <img src="https://img.shields.io/github/last-commit/marciosx/IpThreatDrop" alt="Última atualização">
-  <img src="https://img.shields.io/badge/fontes-52-blue.svg" alt="Fontes">
-  <img src="https://img.shields.io/badge/allowlist-16-green.svg" alt="Allowlist">
+  <img src="https://img.shields.io/badge/fontes-91-blue.svg" alt="Fontes">
+  <img src="https://img.shields.io/badge/allowlist-diária-green.svg" alt="Allowlist">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?color=orange&label=IPs&query=%24.ips_unicos&url=https%3A%2F%2Fraw.githubusercontent.com%2Fmarciosx%2FIpThreatDrop%2Fmain%2Fstats.json" alt="IPs únicos">
   <img src="https://img.shields.io/badge/dynamic/json?color=blue&label=Size&query=%24.tamanho_kb&url=https%3A%2F%2Fraw.githubusercontent.com%2Fmarciosx%2FIpThreatDrop%2Fmain%2Fstats.json&suffix=KB" alt="Tamanho">
-  <img src="https://img.shields.io/badge/blocklist-300k%20linhas-orange.svg" alt="Blocklist">
+  <img src="https://img.shields.io/badge/blocklist-até%20300k%20linhas-orange.svg" alt="Blocklist">
 </p>
 
 ## 📋 Descrição
 
-**IpThreatDrop** é a **Blocklist Unificada** — uma lista de IPs e blocos CIDR maliciosos atualizada automaticamente a partir de **múltiplas fontes** de threat intelligence (Spamhaus DROP, Abuse.ch, SERPRO, ThreatFox, CrowdSec, AbuseIPDB, CPS, Carpathian, Adversary-Hunter, 3CORESec, Turris Sentinel, Bitwire, CINS, DShield, GreenSnow, SpydiSec, C2IntelFeeds, IPsum, FireHOL, Phishing.Database, AlienVault OTX, entre outras).
+**IpThreatDrop** é a **Blocklist Unificada** — uma lista de IPs e blocos CIDR maliciosos atualizada automaticamente a partir de **dezenas de fontes** de threat intelligence (Spamhaus DROP, abuse.ch, SERPRO, ThreatFox, CrowdSec, AbuseIPDB, BlackShield, NETSHIELD, IpInsights, StopForumSpam, CINS, DShield, IPsum, Phishing.Database, AlienVault OTX, entre outras).
 
-Os dados são gerados por um **script PowerShell v3.21.1** que faz:
+Os dados são gerados pela **aplicação IpThreatDrop v4.0.3** (painel web próprio, executado em Docker ou instalação nativa em Linux), que faz:
 
-- 🔒 Coleta de **52 fontes ativas** (Sources + CacheSources + AuthSources + OTX)
-- 🛡️ Aplica **allowlist de 16 fontes** (14 corporativas + antivírus + DNS públicos)
-- 🧹 **Deduplicação inteligente** com agregação dinâmica (`/24` a `/30`)
-- 📊 **Score de ameaça** por concordância entre fontes
-- 🚀 Publicação em `IpThreatDrop.txt` e `allowlist.txt`
-- ☁️ Envio para **WebDAV CasaOS** com verificação de SHA-256
+- 🔒 Coleta de **91 fontes ativas** (listas públicas, APIs e pulses OTX), cada uma com seu próprio intervalo de atualização
+- 🛡️ Aplica uma **allowlist automática** de serviços conhecidos (nuvem, CDN, DNS públicos, bancos, colaboração), atualizada diariamente
+- 🧹 **Limpeza e deduplicação** com descarte de entradas inválidas e detecção de fontes redundantes
+- ⚖️ **Pesos por fonte com autoajuste** conforme a qualidade observada de cada fonte
+- 📊 **Score e nível de risco** (alto / médio / baixo) por concordância entre fontes
+- 🚀 Publicação no GitHub de `IpThreatDrop.txt`, `allowlist.txt`, `resumo.txt`, `stats.json` e `historico.csv` em um único commit
+- 📣 Aviso no **Telegram** a cada publicação, com entradas novas/removidas e alertas de fontes
 
 ---
 
@@ -33,26 +34,27 @@ Os dados são gerados por um **script PowerShell v3.21.1** que faz:
 
 A allowlist é um conjunto de IPs e CIDRs que **nunca serão bloqueados**, mesmo que apareçam nas fontes de threat intelligence. Isso garante que serviços essenciais continuem funcionando sem interrupção.
 
-### ✅ Serviços na Allowlist (16 fontes)
+### ✅ Serviços na Allowlist
+
+As faixas são obtidas direto das listas oficiais de cada provedor e atualizadas **uma vez por dia (00:00)** ou manualmente pelo painel.
 
 | Empresa / Serviço | Serviços | Importância |
 |-------------------|----------|-------------|
-| **Google** | GCP, Workspace, 8.8.8.8 | DNS, e-mail, pesquisas |
+| **Google** | GCP, Workspace | Nuvem, e-mail, pesquisas |
 | **Amazon AWS** | EC2, S3, CloudFront | Hospedagem em nuvem |
-| **Microsoft Azure** | Azure, Office 365, Teams | Serviços corporativos |
+| **Microsoft** | Azure, Microsoft 365, Teams | Serviços corporativos |
 | **Cloudflare** | CDN, DNS, DDoS Protection | Proteção de sites |
-| **Oracle Cloud** | OCI, Autonomous DB | Banco de dados em nuvem |
-| **Fastly** | CDN, Edge Compute | Distribuição de conteúdo |
-| **Akamai** | CDN, WAF, Anti-DDoS | Distribuição global |
+| **Oracle Cloud** | OCI | Nuvem |
+| **Fastly / Akamai** | CDN, WAF | Distribuição de conteúdo |
 | **GitHub** | Pages, API, Actions, Git | DevOps |
-| **Zoom** | Reuniões, Webinars | Videoconferência |
-| **Datadog** | APM, Logs, Métricas | Observabilidade |
-| **Pingdom** | Monitoramento sintético | Uptime |
-| **UptimeRobot** | Monitoramento | Uptime |
-| **Imperva** | WAF, DDoS | Segurança |
-| **Stripe** | Webhooks, API | Pagamentos |
-| **Antivírus (fixo)** | Bitdefender, ESET, Kaspersky, etc. | Endpoint Protection |
-| **DNS Públicos (fixo)** | Google, Cloudflare, OpenDNS, Level3, etc. | Resolução DNS pública |
+| **Zoom / Telegram** | Reuniões, mensagens | Comunicação |
+| **Fortinet** | Serviços FortiGuard | Segurança |
+| **Bancos brasileiros** | Internet banking, APIs | Serviços financeiros |
+| **Monitoramento** | Datadog, Pingdom, UptimeRobot | Observabilidade e uptime |
+| **Antivírus** | Bitdefender, ESET, Kaspersky, etc. | Endpoint Protection |
+| **DNS Públicos** | Google, Cloudflare, OpenDNS, Level3, etc. | Resolução DNS pública |
+
+> **Exceção por abuso:** um IP com mais de 5.000 denúncias no AbuseIPDB continua bloqueado como IP único, mesmo estando dentro de uma faixa da allowlist (ex.: uma VM comprometida em nuvem pública).
 
 ### 🎯 Exemplo Prático
 
@@ -61,20 +63,21 @@ A allowlist é um conjunto de IPs e CIDRs que **nunca serão bloqueados**, mesmo
 - ❌ **Sem allowlist:** o IP seria bloqueado, e você perderia acesso ao DNS do Google
 - ✅ **Com allowlist:** o IP é removido automaticamente da blocklist, mantendo seu DNS funcionando
 
-**Cenário 2:** O IP `34.98.103.74` (Google Cloud, hospedando um serviço interno) aparece em uma blocklist.
+**Cenário 2:** O IP `34.98.103.74` (Google Cloud, hospedando um serviço legítimo) aparece em uma blocklist.
 
 - ❌ **Sem allowlist:** o IP seria bloqueado
 - ✅ **Com allowlist:** o IP é removido porque a faixa `34.98.64.0/18` (Google Cloud) está coberta
+- ⚠️ **Exceção:** se esse IP tivesse mais de 5.000 denúncias no AbuseIPDB, ele seria mantido na blocklist
 
 ### 🛡️ Como Funciona
 
-1. **Coleta** — o script baixa as fontes de threat intelligence (com cache local 12-24h)
-2. **Allowlist** — os CIDRs das 16 allowlists são consolidados em redes `/24` protegidas
-3. **Filtragem** — IPs/CIDRs que caem em faixa protegida são **descartados antes** de entrar no pipeline
-4. **Agregação** — os IPs restantes são agrupados por `/24` e recebem a menor máscara possível (`/24` a `/30`)
-5. **Score** — cada entrada recebe um score baseado no peso das fontes que a listaram
-6. **Publicação** — ordenado por score, corte em `MaxLinhasArquivo` (300k), gravação atômica + SHA-256
-7. **Envio** — WebDAV CasaOS com verificação pós-envio
+1. **Coleta** — cada fonte é baixada no seu próprio intervalo (30 min a 48 h). Se uma fonte não muda entre duas coletas, o intervalo dela aumenta automaticamente
+2. **Interpretação** — o formato de cada fonte é reconhecido (txt, csv, json, API); fontes que publicam faixas viram CIDR, fontes que publicam IPs entram como IP único
+3. **Limpeza** — entradas inválidas, duplicadas e faixas grandes demais (anti-envenenamento) são descartadas; fontes que são cópia quase total de outra são identificadas
+4. **Allowlist** — IPs/CIDRs dentro de faixas protegidas são removidos (com a exceção por abuso)
+5. **Score** — cada entrada recebe um score pela soma dos pesos das fontes que a listaram; os pesos se autoajustam conforme a qualidade de cada fonte
+6. **Níveis de risco** — as entradas são separadas em alto, médio e baixo
+7. **Publicação** — a `IpThreatDrop.txt` reúne os IPs de maior risco, ordenados por score, até o limite de 300 mil linhas, e é enviada ao GitHub junto com os demais arquivos
 
 ---
 
@@ -82,80 +85,41 @@ A allowlist é um conjunto de IPs e CIDRs que **nunca serão bloqueados**, mesmo
 
 ```mermaid
 graph TD
-    A[52 Fontes de Threat Intelligence] --> B[Coleta com cache]
-    B --> C{Fonte ativa?}
-    C -->|Não| X[Ignorada]
-    C -->|Sim| D[Download + Parse]
-    D --> E[Deduplicação + Score]
+    A[91 Fontes de Threat Intelligence] --> B[Coleta com intervalo adaptativo]
+    B --> D[Interpretação + validação]
+    D --> E[Deduplicação + fontes redundantes]
+    AL[Allowlist oficial - diária] --> F
     E --> F{IP em allowlist?}
-    F -->|Sim| G[Descartado]
-    F -->|Não| H[Agregação /24-/30]
-    H --> I[IpThreatDrop.txt]
-    G --> J[allowlist.txt]
-    I --> K[WebDAV CasaOS]
+    F -->|Sim, sem abuso| G[Descartado]
+    F -->|Não, ou +5000 denúncias| H[Score com pesos autoajustáveis]
+    H --> N[Níveis alto / médio / baixo]
+    N --> I[IpThreatDrop.txt]
+    AL --> J[allowlist.txt]
     I --> L[GitHub]
     J --> L
+    L --> T[Aviso no Telegram]
 ```
 
-## 📦 Lista Completa de Fontes
+## 📦 Principais Fontes
 
-Os IPs e CIDRs são marcados com a origem no arquivo:
+O IpThreatDrop usa **91 fontes ativas**. A lista completa, com a quantidade de entradas e o peso de cada fonte (original → ajustado), é publicada a cada execução no [`resumo.txt`](resumo.txt).
+
+Fontes com maior contribuição na última execução:
 
 | # | Fonte | Fornece |
 |---|-------|---------|
-| 1 | `spamhaus-drop` | Blocos CIDR de redes sequestradas e sob controle de criminosos |
-| 2 | `blocklist.brute` | IPs que tentaram força bruta em SSH, FTP, mail, etc. |
-| 3 | `binarydefense` | Lista de banimento de IPs maliciosos observados em honeypots |
-| 4 | `opendbl-tor` | Nós de saída da rede Tor (anonimização) |
-| 5 | `netlas` | IPs maliciosos |
-| 6 | `abuseipdb-borestad` | IPs reportados por abuso nos últimos 30 dias |
-| 7 | `cps-avanzato-c2` | IPs de C2 (Command & Control) do feed Avanzato |
-| 8 | `cps-collected-iocs` | IOCs coletados de múltiplas fontes do CPS |
-| 9 | `cps-cobaltstrike` | Servidores C2 Cobalt Strike ativos (CriticalPathSecurity) |
-| 10 | `adversary-hunter-c2` | Infraestrutura ativa de C2 (Cobalt Strike, Sliver, Havoc, RATs e stealers) |
-| 11 | `carpathian-ti` | Telemetria de ataques ativos em borda, IDS e brute-force (Carpathian AI) |
-| 12 | `3coresec-all` | Feed consolidado de honeypots e ataques ativos (3CORESec) |
-| 13 | `turris-sentinel` | Greylist de scanners e brute-force em tempo real (CZ.NIC Turris Sentinel) |
-| 14 | `rutgers-attackers` | IPs capturados atacando diretamente a infraestrutura da Universidade Rutgers |
-| 15 | `blocklist.de-strongips` | IPs reincidentes com mais de 5.000 ataques registrados (blocklist.de) |
-| 16 | `ipthreat-100` | IPs com pontuação máxima de ameaça (score 100/100) do IPThreat.net |
-| 17 | `bitwire-outbound` | IPs com tráfego malicioso de saída (exfiltração) |
-| 18 | `bitwire-inbound` (`inbound-1` a `inbound-8`) | IPs de entrada maliciosos |
-| 19 | `cins` | IPs com pontuação de risco baseada em reputação |
-| 20 | `public-xlogic` | IPs maliciosos (feed público Xlogic) |
-| 21 | `dshield` | IPs reportados ao SANS ISC DShield (top atacantes) |
-| 22 | `serpro` | Blocklist oficial do SERPRO (Segurança Nacional BR) |
-| 23 | `threatfox` | IPs de C2 e malware reportados ao abuse.ch |
-| 24 | `greensnow` | IPs maliciosos (ataques, bruteforce, scans) |
-| 25 | `spydisec` | Blocklist curada de alta confiança |
-| 26 | `c2intel-30d` | IPs de C2 ativos nos últimos 30 dias |
-| 27 | `crowdsec-1` | IPs maliciosos detectados por sensores CrowdSec |
-| 28 | `abuseipdb` | IPs reportados por abuso via API oficial |
-| 29 | `ciarmy` | CI Army — IPs maliciosos de alta confiança |
-| 30 | `blackshield` | BlackShield Threat Intel |
-| 31 | `feodo-recommended` | C2 do Feodo Tracker (versão recomendada) |
-| 32 | `feodo-full` | C2 do Feodo Tracker (lista completa) |
-| 33 | `sslbl-c2` | C2 de botnets do SSLBL (abuse.ch) |
-| 34 | `et-compromised` | IPs comprometidos (Emerging Threats) |
-| 35 | `et-block-ips` | Block IPs (Emerging Threats) |
-| 36 | `xfeeds` | Feed de alta confiança XFeeds |
-| 37 | `NextRayAI` | IOCs do pulse NextRayAI (OTX) |
-| 38 | `threathive` | Blocklist agregada do ThreatHive |
-| 39 | `ipsum-level3` | Agregação multi-fonte nível 3 (confiança média) |
-| 40 | `ipsum-level3-remote` | Agregação multi-fonte nível 3 (fonte remota) |
-| 41 | `ipsum-level4` | Agregação multi-fonte nível 4 (confiança baixa) |
-| 42 | `firehol-level1` | FireHOL nível 1 (alta confiança) |
-| 43 | `firehol-level3` | FireHOL nível 3 (confiança média) |
-| 44 | `firehol-level4` | FireHOL nível 4 (confiança baixa) |
-| 45 | `openshield-c2` | IPs de C2 do OpenShield Blocklists |
-| 46 | `malicious-outgoing-40k` | IPs com tráfego malicioso de saída (40k) |
-| 47 | `malicious-ip-40k` | IPs maliciosos (`full-aa.txt`) do romainmarcoux |
-| 48 | `blocklist.de-bots` | IPs de bots (blocklist.de) |
-| 49 | `phishing-db` | IPs ativos de phishing (Phishing.Database) |
-| 50 | `c2intel-unverified` | C2 não verificados (C2IntelFeeds) |
-| 51 | `alienvault-reputation` | Reputação de IPs (AlienVault OTX, arquivo local) |
-| 52 | `threatcluster` | IOCs públicos de IPs maliciosos (ThreatCluster) |
-| 53 | `threatview-ioc-tweets` | IPs de IOCs coletados via ThreatView |
+| 1 | `Phishing.Database` | IPs ativos de phishing |
+| 2 | `IpInsightsBlocklist` | Blocklist agregada de IPs maliciosos |
+| 3 | `BlackShield` | IPs maliciosos (BlackShield Threat Intel) |
+| 4 | `NETSHIELD` | Active IP Blacklist |
+| 5 | `StopForumSpam` | IPs de spammers em fóruns |
+| 6 | `Threat Intelligence Feeds (mini)` | Feed consolidado de IOCs |
+| 7 | `Phishing Army` | Infraestrutura de phishing |
+| 8 | `Spamhaus DROP` | Blocos CIDR de redes sequestradas e sob controle de criminosos |
+| 9 | `abuse.ch` (ThreatFox, Feodo, SSLBL) | C2 e infraestrutura de malware |
+| 10 | `AbuseIPDB` | IPs reportados por abuso (via API) |
+| 11 | `AlienVault OTX` | IOCs de pulses selecionados (via API) |
+| 12 | `SERPRO` | Blocklist oficial do SERPRO |
 
 ## 🚀 Como Usar
 
@@ -167,19 +131,37 @@ URL: https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.t
 
 **Em MikroTik RouterOS**
 
+O RouterOS não importa a lista em texto puro. Gere um `.rsc` no Linux e importe no roteador:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.txt |
+  grep -E '^[0-9]' | cut -d'#' -f1 |
+  awk 'BEGIN{print "/ip firewall address-list remove [find list=IpThreatDrop]"; print "/ip firewall address-list"}
+       NF{print "add list=IpThreatDrop address=" $1}' > IpThreatDrop.rsc
 ```
-/tool fetch url="https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.txt" dst-path=blocklist.txt
-/import file=blocklist.txt
+
+```
+/import file-name=IpThreatDrop.rsc
+/ip firewall raw add chain=prerouting src-address-list=IpThreatDrop action=drop comment="IpThreatDrop"
 ```
 
 **Em iptables**
 
 ```bash
-curl -s https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.txt | \
-    grep -E '^[0-9]' | \
-    while read ip; do
-        iptables -A INPUT -s $ip -j DROP
-    done
+URL="https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.txt"
+
+ipset create ipthreatdrop     hash:net maxelem 400000 -exist
+ipset create ipthreatdrop-tmp hash:net maxelem 400000 -exist
+ipset flush  ipthreatdrop-tmp
+
+curl -fsSL "$URL" | grep -E '^[0-9]' | cut -d'#' -f1 |
+  awk 'NF{print "add ipthreatdrop-tmp " $1 " -exist"}' | ipset restore
+
+ipset swap    ipthreatdrop-tmp ipthreatdrop
+ipset destroy ipthreatdrop-tmp
+
+iptables -C INPUT -m set --match-set ipthreatdrop src -j DROP 2>/dev/null ||
+  iptables -I INPUT -m set --match-set ipthreatdrop src -j DROP
 ```
 
 **Em Python**
@@ -188,35 +170,40 @@ curl -s https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDro
 import requests
 
 url = "https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.txt"
-response = requests.get(url)
-ips = [line.split('#')[0].strip() for line in response.text.splitlines()
-       if line and not line.startswith('#')]
+response = requests.get(url, timeout=60)
+response.raise_for_status()
+ips = [line.split('#', 1)[0].strip() for line in response.text.splitlines()
+       if line[:1].isdigit()]
 ```
 
 **Em PowerShell**
 
 ```powershell
 $url = "https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.txt"
-$ips = Invoke-WebRequest -Uri $url |
-    Select-Object -ExpandProperty Content |
-    Where-Object { $_ -notmatch '^#' -and $_ -match '^[0-9]' }
+$conteudo = (Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 60).Content
+$ips = $conteudo -split "`r?`n" |
+    Where-Object { $_ -match '^[0-9]' } |
+    ForEach-Object { ($_ -split '#')[0].Trim() }
 ```
 
 ### 🔄 Frequência de Atualização
 
-Automática: a cada 12 horas via CRON.
+Automática: a lista publicada no GitHub é atualizada **a cada 6 horas**.
+
+- Cada fonte é coletada no próprio intervalo (30 min a 48 h, com ajuste automático)
+- A allowlist é atualizada uma vez por dia, às 00:00
 
 ### 📝 Formato do Arquivo
 
 ```
 <IP ou CIDR> # score=<N> <origem1,origem2,...>
 
-IPs individuais (não agregados)
+# IPs individuais (não agregados)
 66.132.172.5 # score=4.0 binarydefense
 66.132.172.100 # score=5.0 threatfox
 66.132.172.200 # score=7.5 serpro,blocklist.brute,cins
 
-Sub-redes agregadas com máscaras dinâmicas
+# Sub-redes agregadas com máscaras dinâmicas
 66.132.186.0/24 # score=12.0 subnet-agregado(188_IPs) binarydefense,cins,threatfox,serpro
 66.132.195.0/26 # score=8.0 subnet-agregado(45_IPs) opendbl-tor,serpro
 66.132.200.0/30 # score=9.5 subnet-agregado(4_IPs) threatfox,cps-avanzato-c2
@@ -225,34 +212,33 @@ Sub-redes agregadas com máscaras dinâmicas
 
 ### 🔧 Como os Dados São Coletados
 
-Os dados são gerados automaticamente por um script PowerShell v3.15.8 que unifica todas as fontes.
+Os dados são gerados automaticamente pela aplicação **IpThreatDrop v4.0.3**, que substituiu o antigo script PowerShell (Blocklist Unifier).
 
-**Script:** Blocklist Unifier
+**Aplicação:** IpThreatDrop (painel web)
 
-- 🔒 52 fontes ativas (Sources + CacheSources + AuthSources + OTX)
-- 🚀 Coleta com timeout e retry automático (3 tentativas com backoff)
-- 🧹 Deduplicação inteligente com agregação de sub-redes `/24` a `/30`
-- 📊 Score de ameaça por concordância entre fontes
-- 🛡️ Allowlist de 16 fontes (14 corporativas + antivírus + DNS públicos)
-- 🕐 Cache local de 12-24h para fontes lentas
-- 📝 Logs rotativos (manhã/tarde) com retenção configurável
-- 🔐 Auto-recuperação do `config.json` via `config.json.bak`
-- ☁️ Envio WebDAV com verificação pós-envio por SHA-256
+- 🔒 91 fontes ativas (listas públicas, APIs e pulses OTX)
+- 🚀 Intervalo de coleta por fonte, com ajuste automático quando a fonte não muda
+- 🧹 Deduplicação, descarte de inválidos e detecção de fontes redundantes
+- ⚖️ Score de ameaça com pesos por fonte que se autoajustam
+- 📊 Níveis de risco alto, médio e baixo
+- 🛡️ Allowlist oficial atualizada diariamente, com exceção por abuso
+- 🔍 Página de consulta: mostra se um IP está em alguma lista, o peso recebido e se está na allowlist ou dentro de algum CIDR
+- 📣 Relatório de cada publicação no Telegram
+- ☁️ Publicação no GitHub e envio WebDAV com verificação pós-envio
 
-### 🛡️ Segurança do Script
+### 🛡️ Segurança do Processo
 
-O script implementa múltiplas camadas de proteção:
+A aplicação implementa múltiplas camadas de proteção:
 
-- ✅ **TLS 1.2 + 1.3** (fallback automático para schannel do Windows)
-- ✅ **Instância única** via mutex global (evita execuções concorrentes)
-- ✅ **Anti-envenenamento de feed** (descarta CIDRs maiores que `/16`, exceto exceções)
-- ✅ **Validação final de formato** antes de publicar
-- ✅ **Gravação atômica** (temp + move)
-- ✅ **SHA-256** do arquivo gerado
-- ✅ **Verificação pós-envio** no WebDAV (SHA-256 remoto confere)
-- ✅ **Auto-recuperação** do `config.json` via `config.json.bak`
-- ✅ **Auditoria de ACL** dos arquivos de credencial
-- ✅ **Códigos de saída** para Zabbix / Task Scheduler
+- ✅ **Validação de formato** de cada entrada (inválidos são descartados)
+- ✅ **Anti-envenenamento de feed** (descarta faixas CIDR grandes demais)
+- ✅ **Allowlist oficial** com exceção controlada por abuso (AbuseIPDB)
+- ✅ **Filtro de redes de nuvem/CDN** para reduzir falsos positivos
+- ✅ **Detecção de fontes redundantes** (cópias de outras fontes)
+- ✅ **Autoajuste de pesos** conforme a qualidade de cada fonte
+- ✅ **Controle de variação** (entradas novas, removidas e rotatividade a cada execução)
+- ✅ **Verificação pós-envio** do arquivo publicado
+- ✅ **Histórico** de execuções em `historico.csv`
 
 ### ⚠️ Aviso
 
@@ -332,8 +318,9 @@ wget https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.t
 curl -O https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/IpThreatDrop.txt
 ```
 
-### Stats (última execução)
+### Resumo e Stats (última execução)
 
 ```bash
+curl -s https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/resumo.txt
 curl -s https://raw.githubusercontent.com/marciosx/IpThreatDrop/main/stats.json | jq
 ```
