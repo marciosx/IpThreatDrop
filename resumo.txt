@@ -1,5 +1,5 @@
 IpThreatDrop v5.3.8 - resumo da compilação
-Compilado em 01/12/2026 18:47:23 (123.0 s)
+Compilado em 01/12/2026 18:50:56 (122.7 s)
 
 IPs ativos      : 1.338.961  (alto 303.013 | médio 165.586 | baixo 870.362)
   IPv4 / IPv6   : 1.338.961 / 0
