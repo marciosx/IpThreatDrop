@@ -1589,7 +1589,6 @@
 4.2.2.4/32
 4.2.2.5/32
 4.2.2.6/32
-4.79.132.219/32
 4.144.0.0/12
 4.148.0.0/16
 4.149.0.0/18
@@ -1714,7 +1713,6 @@
 8.8.8.8/32
 8.8.8.8/32
 8.8.8.8/32
-8.242.73.84/32
 8.244.137.0/24
 8.245.11.0/24
 9.9.9.9/32
@@ -2355,6 +2353,7 @@
 13.184.0.0/13
 13.184.38.0/26
 13.184.86.0/23
+13.185.168.0/23
 13.192.0.0/16
 13.193.0.0/16
 13.193.210.0/23
@@ -8530,8 +8529,6 @@
 23.56.140.0/24
 23.56.142.0/24
 23.56.143.0/24
-23.56.160.9/32
-23.56.160.15/32
 23.56.160.116/32
 23.56.160.195/32
 23.56.160.232/32
@@ -8632,7 +8629,6 @@
 23.59.235.0/24
 23.59.248.47/32
 23.59.248.145/32
-23.59.248.248/32
 23.59.249.67/32
 23.59.252.0/23
 23.59.254.0/24
@@ -9822,15 +9818,11 @@
 23.216.9.0/24
 23.216.12.0/24
 23.216.13.0/24
-23.216.52.42/32
 23.216.52.170/32
 23.216.52.183/32
-23.216.52.185/32
 23.216.53.14/32
-23.216.53.83/32
 23.216.53.215/32
 23.216.53.222/32
-23.216.53.230/32
 23.216.54.0/24
 23.216.55.0/24
 23.216.62.0/24
@@ -12912,32 +12904,68 @@
 45.90.28.61/32
 45.90.28.62/32
 45.90.28.63/32
-45.90.28.64/32
-45.90.28.70/32
+45.90.28.65/32
+45.90.28.66/32
+45.90.28.67/32
+45.90.28.68/32
+45.90.28.69/32
+45.90.28.71/32
+45.90.28.72/32
+45.90.28.73/32
+45.90.28.74/32
+45.90.28.75/32
+45.90.28.76/32
+45.90.28.77/32
+45.90.28.78/32
+45.90.28.79/32
+45.90.28.80/32
+45.90.28.81/32
+45.90.28.82/32
 45.90.28.83/32
-45.90.28.92/32
+45.90.28.84/32
+45.90.28.85/32
+45.90.28.86/32
+45.90.28.87/32
+45.90.28.88/32
+45.90.28.89/32
+45.90.28.90/32
+45.90.28.91/32
+45.90.28.93/32
+45.90.28.94/32
+45.90.28.95/32
+45.90.28.96/32
+45.90.28.97/32
+45.90.28.98/32
 45.90.28.99/32
+45.90.28.100/32
+45.90.28.101/32
+45.90.28.102/32
+45.90.28.103/32
+45.90.28.104/32
+45.90.28.105/32
+45.90.28.106/32
+45.90.28.107/32
+45.90.28.108/32
 45.90.28.126/32
 45.90.28.129/32
-45.90.28.134/32
-45.90.28.165/32
 45.90.28.169/32
 45.90.28.189/32
 45.90.28.193/32
 45.90.28.205/32
 45.90.28.250/32
-45.90.30.1/32
-45.90.30.64/32
+45.90.30.75/32
 45.90.30.83/32
+45.90.30.94/32
 45.90.30.99/32
 45.90.30.100/32
-45.90.30.142/32
+45.90.30.126/32
 45.90.30.169/32
 45.90.30.193/32
 45.90.30.205/32
 45.90.30.226/32
 45.113.128.0/22
 45.121.184.0/24
+45.129.19.20/32
 45.143.224.0/24
 45.143.225.0/24
 45.147.108.0/22
@@ -17150,7 +17178,6 @@
 64.40.142.0/24
 64.40.143.0/24
 64.41.0.0/18
-64.50.242.202/32
 64.52.107.0/24
 64.57.182.0/24
 64.66.128.0/24
@@ -17996,9 +18023,6 @@
 76.76.2.1/32
 76.76.2.2/32
 76.76.2.3/32
-76.76.2.11/32
-76.76.10.3/32
-76.76.10.155/32
 76.162.0.0/15
 76.164.234.106/32
 76.164.234.130/32
@@ -18176,7 +18200,6 @@
 84.235.224.0/20
 84.235.240.0/20
 84.247.160.177/32
-85.159.211.160/32
 85.195.116.134/32
 85.204.120.0/23
 85.210.0.0/15
@@ -18234,7 +18257,6 @@
 88.221.163.37/32
 88.221.163.39/32
 88.221.163.45/32
-88.221.163.52/32
 88.221.163.61/32
 88.221.163.65/32
 88.221.163.67/32
@@ -18247,7 +18269,6 @@
 88.221.163.146/32
 88.221.163.156/32
 88.221.163.193/32
-88.221.163.196/32
 88.221.163.203/32
 88.221.163.205/32
 88.221.163.228/32
@@ -18367,7 +18388,7 @@
 94.140.14.14/32
 94.140.14.49/32
 94.140.14.59/32
-94.140.14.140/32
+94.140.14.141/32
 94.140.15.15/32
 94.140.16.0/24
 94.143.105.0/24
@@ -18559,7 +18580,6 @@
 96.7.74.0/24
 96.7.136.2/32
 96.7.136.4/32
-96.7.136.35/32
 96.7.136.41/32
 96.7.136.42/32
 96.7.136.59/32
@@ -18584,6 +18604,7 @@
 96.7.136.254/32
 96.7.137.12/32
 96.7.137.15/32
+96.7.137.21/32
 96.7.137.32/32
 96.7.137.59/32
 96.7.137.63/32
@@ -18592,7 +18613,6 @@
 96.7.137.137/32
 96.7.137.140/32
 96.7.137.142/32
-96.7.137.150/32
 96.7.137.162/32
 96.7.137.169/32
 96.7.137.171/32
@@ -18601,7 +18621,6 @@
 96.7.137.208/32
 96.7.137.250/32
 96.7.138.2/32
-96.7.139.1/32
 96.7.139.2/32
 96.7.180.0/24
 96.7.181.0/24
@@ -21284,7 +21303,6 @@
 146.66.152.0/24
 146.66.155.0/24
 146.75.0.0/17
-146.112.41.5/32
 146.116.249.0/24
 146.181.16.0/20
 146.181.32.0/19
@@ -22539,7 +22557,6 @@
 162.213.232.0/24
 162.213.233.0/24
 162.213.234.0/23
-162.214.74.95/32
 162.218.67.34/32
 162.222.148.0/22
 162.244.20.0/24
@@ -23003,10 +23020,9 @@
 173.223.21.0/24
 173.223.98.29/32
 173.223.98.53/32
+173.223.98.69/32
 173.223.98.112/32
 173.223.98.137/32
-173.223.98.168/32
-173.223.98.174/32
 173.223.98.180/32
 173.223.98.205/32
 173.223.98.213/32
@@ -23019,7 +23035,6 @@
 173.223.99.226/32
 173.223.99.230/32
 173.223.99.250/32
-173.223.100.9/32
 173.223.100.10/32
 173.223.100.50/32
 173.223.101.9/32
@@ -23461,7 +23476,6 @@
 185.242.137.0/24
 185.242.139.0/24
 185.246.208.82/32
-186.166.202.49/32
 186.227.193.226/32
 186.227.193.227/32
 186.227.193.228/32
@@ -23825,7 +23839,6 @@
 192.243.86.0/24
 192.243.87.0/24
 193.8.43.0/24
-193.17.47.1/32
 193.17.104.0/23
 193.17.106.0/24
 193.17.108.0/23
@@ -24273,9 +24286,10 @@
 205.171.2.25/32
 205.171.2.65/32
 205.171.3.26/32
-205.171.3.65/32
+205.171.3.66/32
 205.171.202.25/32
 205.171.202.66/32
+205.171.202.166/32
 205.196.6.0/24
 205.201.62.0/24
 205.210.7.0/24
@@ -24308,8 +24322,6 @@
 206.109.76.0/24
 206.130.81.0/24
 206.138.168.0/21
-206.165.6.11/32
-206.165.6.12/32
 206.187.24.0/22
 206.187.28.0/22
 206.187.48.0/22
@@ -24328,8 +24340,6 @@
 206.203.92.0/24
 206.203.93.0/24
 206.203.123.0/24
-206.222.107.38/32
-206.222.107.130/32
 206.247.0.0/16
 206.251.32.0/24
 206.251.33.0/24
@@ -24572,11 +24582,11 @@
 216.75.88.0/24
 216.75.89.0/24
 216.83.54.0/23
+216.85.168.28/32
 216.99.68.0/24
 216.99.86.0/24
 216.99.143.0/24
 216.126.214.0/24
-216.136.95.2/32
 216.137.32.0/19
 216.144.248.27/32
 216.144.248.28/32
@@ -31000,14 +31010,7 @@
 2606:f40:fffd::/48
 2606:f40:fffe::/48
 2606:f40:ffff::/48
-2606:1a40::/128
 2606:1a40::1/128
-2606:1a40::2/128
-2606:1a40::3/128
-2606:1a40::5/128
-2606:1a40:1::2/128
-2606:1a40:1::3/128
-2606:1a40:1::5/128
 2606:4700::/32
 2606:50c0::/32
 2606:50c0:8000::153/128
@@ -31408,9 +31411,7 @@
 2620:7d:f::/48
 2620:b1:e000::/48
 2620:bc:2000::/48
-2620:fe::9/128
 2620:fe::11/128
-2620:fe::fe/128
 2620:fe::fe:9/128
 2620:fe::fe:10/128
 2620:fe::fe:11/128
@@ -34812,7 +34813,6 @@ awsdns-12.com
 awsdns-12.net
 awsdns-13.com
 awsdns-14.com
-awsdns-14.net
 awsdns-15.com
 awsdns-16.com
 awsdns-16.net
@@ -34941,7 +34941,6 @@ azurefd.net
 azuregov-dns.us
 azurerms.com
 azureserv.com
-azurestaticapps.net
 b-cdn.net
 b-msedge.net
 b2c.com
@@ -34984,6 +34983,7 @@ bandlab.com
 bandsintown.com
 banesconline.com
 bangcdn.net
+banggood.com
 bangkokpost.com
 banglachotikahinii.com
 bangumi.org
@@ -35101,6 +35101,7 @@ betpawa.mw
 betpawa.ug
 betsson.bet.ar
 betterhelp.com
+betterstack.com
 betterstackdata.com
 betting.co.zw
 betway.co.bw
@@ -35267,7 +35268,6 @@ bmw-motorrad.com.cn
 bmw.cloud
 bmwgroup.com
 bnf.fr
-bngf.ru
 bni.co.id
 boardgamearena.com
 boardgamegeek.com
@@ -35537,7 +35537,6 @@ canonical.com
 canva.com
 canva.site
 canvas-user-content.com
-canvaslms.com
 capcut.com
 capcutapi.com
 capcutapi.us
@@ -35553,6 +35552,7 @@ car.gr
 caranddriver.com
 cardekho.com
 cardgames.io
+cardinalcommerce.com
 cardmarket.com
 careersafeonline.com
 carfax.com
@@ -35654,7 +35654,6 @@ ceneo.pl
 cengage.com
 censor.net
 census.gov
-centene.com
 centinel-analytica.com
 centos.org
 centraldasapostas.net
@@ -35711,6 +35710,7 @@ chime.aws
 chimpstatic.com
 china.com
 china.com.cn
+chinacloudapi.cn
 chinadaily.com.cn
 chinamobile.com
 chinanetcenter.com
@@ -35755,6 +35755,7 @@ cisco.com
 ciscospark.com
 cisf.gov.in
 citapreviadnie.es
+citex.info
 citi.com
 citigroup.com
 citrix.com
@@ -35957,6 +35958,7 @@ constellix.com
 consultant.ru
 consumerfinance.gov
 consumerreports.org
+contaboserver.net
 contentful.com
 contentpass.net
 contentsquare.com
@@ -36006,6 +36008,7 @@ costco.com
 counterpane.com
 counterpath.com
 countryliving.com
+coupahost.com
 coupang.com
 coupangcdn.com
 coupert.com
@@ -36494,7 +36497,6 @@ doubao.com
 doubleclick.net
 doublelist.com
 doubleverify.com
-doujin-freee.cc
 doujin-lc.net
 douyin.com
 douyincdn.com
@@ -36593,7 +36595,6 @@ e-jumbo.gr
 e-msedge.net
 e-planning.net
 e-recht24.de
-e-tesda.gov.ph
 e-volution.ai
 e.leclerc
 e1c-ops.com
@@ -36712,14 +36713,12 @@ eleconomista.es
 electrodepot.fr
 elegantthemes.com
 elementor.com
-elephantbet.co.mz
 elespanol.com
 elevenlabs.io
 elfsight.com
 elgato.com
 elitebabes.com
 elle.com
-ellieservices.com
 elmaz.com
 elmundo.es
 eloqua.com
@@ -36764,7 +36763,6 @@ enjoei.com.br
 enlaces.edu.sv
 enlightenment.org
 enloteria.com
-ensighten.com
 ensonhaber.com
 entekhab.ir
 enterpriseregistration.windows.net
@@ -37274,6 +37272,7 @@ ftstatic.com
 fu-berlin.de
 fubo.tv
 fuckmoral.com
+fujifilm.com
 fujitsu.com
 fujitv.co.jp
 fujoho.jp
@@ -37342,7 +37341,6 @@ gamma.app
 gammaplatform.com
 gamoshi.io
 ganamosbet.net
-ganamosnet.info
 ganamosonline.com
 gandi-ns.fr
 gandi.net
@@ -37500,6 +37498,7 @@ global.fujitsu
 globalcdn.co
 globalconnetct.com
 globalnews.ca
+globalpay.com
 globalsign.com
 globalso.com
 globaltimes.cn
@@ -37607,6 +37606,7 @@ google.com.do
 google.com.ec
 google.com.eg
 google.com.gh
+google.com.gt
 google.com.hk
 google.com.jm
 google.com.mx
@@ -37618,7 +37618,6 @@ google.com.pe
 google.com.pg
 google.com.ph
 google.com.pk
-google.com.pr
 google.com.py
 google.com.sa
 google.com.sg
@@ -37696,6 +37695,7 @@ gotoassist.com
 gotomeeting.com
 gotoresolve.com
 gotowebinar.com
+gouv.qc.ca
 gov.br
 gov.uz
 govdelivery.com
@@ -37792,6 +37792,7 @@ gwu.edu
 gzip.org
 gzone.ph
 h1clayd.click
+h1cloud.net
 h264.io
 haaretz.com
 haber7.com
@@ -38025,7 +38026,6 @@ hscollectedforms.net
 hse.gov.uk
 hse.ru
 hsforms.com
-hsforms.net
 hsprotect.net
 hsselite.com
 hstgr.cloud
@@ -38115,7 +38115,6 @@ icio.us
 icloud-content.com
 icloud.com
 icloud.com.cn
-icm.edu.pl
 icndns.net
 ico.org.uk
 iconify.design
@@ -38320,7 +38319,6 @@ insee.fr
 insidehighered.com
 insider.com
 insightexpressai.com
-insops.net
 inss.gov.br
 insta-stories-viewer.com
 insta360.com
@@ -38719,6 +38717,7 @@ klarna.net
 klarnaservices.com
 klaviyo.com
 klaviyodns.com
+klaviyomail.com
 kleinanzeigen.de
 kleinisd.net
 klevu.com
@@ -38738,6 +38737,7 @@ ko-fi.com
 kobo.com
 kochava.com
 kohls.com
+kolesa.kz
 kolkataff.tv
 komect.com
 komikindo.ch
@@ -38765,6 +38765,7 @@ krakow.pl
 kremlin.ru
 kriesi.at
 krikya11.live
+krillion.io
 krisp.ai
 kroger.com
 krone.at
@@ -38827,7 +38828,6 @@ l.ink
 la.lv
 labanquepostale.fr
 labour.gov.za
-labs.google
 lachainemeteo.com
 lacuerda.net
 ladbrokes.com
@@ -38854,6 +38854,7 @@ laravel-news.com
 laravel.com
 larazon.es
 larksuite.com
+lasprovincias.es
 last.fm
 lastampa.it
 lastpass.com
@@ -39031,6 +39032,7 @@ livedoor.jp
 livehindustan.com
 liveintent.com
 liveinternet.ru
+livejasmin.com
 livejournal.com
 livekit.cloud
 livemint.com
@@ -39051,6 +39053,7 @@ llnl.gov
 lloydsbank.co.uk
 lmu.de
 ln-msedge.net
+lne.es
 lngtd.com
 lnk.to
 lnkd.in
@@ -39103,7 +39106,6 @@ loteriadehoy.com
 loteriasdominicanas.com
 loteriasyapuestas.es
 lothar.com
-lotoven.com
 lotterypost.com
 lottomatica.it
 loudecho.ai
@@ -39191,7 +39193,6 @@ makemytrip.com
 makerworld.com
 makeuseof.com
 mako.co.il
-malayalamkambikathakal.xyz
 malwarebytes.com
 mam.dev
 mamastar.jp
@@ -39556,6 +39557,7 @@ mobilefuse.com
 mobilegamestats.com
 mobileiron.com
 mobilelegends.com
+mobilevikings.be
 mobilexh.live
 mobilityware.com
 mobirise.com
@@ -39594,7 +39596,6 @@ monash.edu
 monday.com
 mondosanita.it
 moneta.ru
-monetixads.com
 money.pl
 moneycontrol.com
 moneyforward.com
@@ -40161,7 +40162,6 @@ nukistream.com
 nunuporn.com
 nus.edu.sg
 nustargame.com
-nutanix.com
 nv.gov
 nv.ua
 nvidia.com
@@ -40194,7 +40194,6 @@ oaistatic.com
 oaistatsig.com
 oaiusercontent.com
 oantagonista.com.br
-oasisnet.app
 oath.cloud
 oath.com
 obihai.com
@@ -40356,6 +40355,7 @@ opentable.com
 opentext.com
 openweathermap.org
 openwebmp.com
+openwrt.org
 openx.net
 openxcdn.net
 opera-api.com
@@ -40543,6 +40543,7 @@ paycomonline.net
 payhip.com
 paylocity.com
 paymaya.com
+paymetrust.net
 paypal.com
 paypal.me
 paypalobjects.com
@@ -40642,7 +40643,6 @@ pinklion.io
 pinterest.co.uk
 pinterest.com
 pinterest.net
-piojm.tech
 pipedrive.com
 pipopay.com
 pippio.com
@@ -40676,7 +40676,6 @@ plala.or.jp
 planalto.gov.br
 planetminecraft.com
 planetwin365.it
-planfix.ru
 platform.linkedin.com
 platinmods.com
 platorelay.com
@@ -40771,6 +40770,7 @@ pornobrasil.com
 pornocarioca.com
 pornogratisdiario.com
 pornohirsch.net
+pornokk.com
 pornolab.net
 pornolandia.xxx
 pornone.com
@@ -41250,6 +41250,7 @@ rockstargames.com
 roeye.com
 roeyecdn.com
 rogers.com
+rokt-api.com
 rokt.com
 roku.com
 rokuapi.net
@@ -41394,6 +41395,7 @@ samqaicongen.com
 samr.gov.cn
 samsara.com
 samsclub.com
+samsung-gamelauncher.com
 samsung.com
 samsungacr.com
 samsungads.com
@@ -41563,6 +41565,7 @@ seg-social.pt
 segment.com
 segment.io
 sejda.com
+seks.ws
 selcdn.net
 selcloud.ru
 selectel.ru
@@ -41690,6 +41693,7 @@ shop-apotheke.com
 shop-pro.jp
 shop-shimamura.com
 shop.app
+shop.com
 shopch.jp
 shopee.co.id
 shopee.co.th
@@ -41794,7 +41798,6 @@ skylinewebcams.com
 skynet.be
 skype.com
 skypeassets.com
-skyrock.net
 skyscanner.co.in
 skyscanner.es
 skyscanner.it
@@ -41895,6 +41898,7 @@ solitaired.com
 solitairegrandharvest.com
 solopornoitaliani.xxx
 sondakika.com
+songai.ru
 sonicwall.com
 sonobi.com
 sonos.com
@@ -41910,6 +41914,7 @@ sorrisi.com
 sosalkino.app
 sotwe.com
 soundcloud.com
+soundestlink.com
 sourceforge.io
 sourceforge.net
 southernliving.com
@@ -42353,6 +42358,7 @@ telcel.com
 telecid.ru
 telecinco.es
 telecomitalia.it
+telecomsvc.com
 telefonica.com
 telefonica.de
 telegra.ph
@@ -42368,7 +42374,6 @@ telekom.de
 telekom.hu
 telekom.net
 telenet.be
-telenor.se
 telephony.goog
 teleport.media
 telesco.pe
@@ -42428,7 +42433,6 @@ theatlantic.com
 theaustralian.com.au
 thebalancemoney.com
 theblowers.com
-thecas.xyz
 theconversation.com
 thecut.com
 thedailybeast.com
@@ -42717,7 +42721,6 @@ trouble-free.net
 trovaprezzi.it
 trpcdn.net
 trs-dns.com
-trs-dns.info
 trs-dns.net
 trtcube-license.cn
 truecaller.com
@@ -42782,7 +42785,6 @@ tudogostoso.com.br
 tue.nl
 tufts.edu
 tui.co.uk
-tujugada.com.ar
 tukif.porn
 tukrd.com
 tum.de
@@ -42939,7 +42941,6 @@ uipath.com
 uisp.com
 uitm.edu.my
 uiuc.edu
-uk-sirius.ru
 uk.com
 uk.net
 ukdevilz.com
@@ -42969,7 +42970,6 @@ umingle.com
 umkaplay.ru
 umn.edu
 umontreal.ca
-umt.edu
 un.org
 unam.mx
 unc.edu
@@ -42997,7 +42997,6 @@ uni-koeln.de
 uni-leipzig.de
 uni-muenchen.de
 uni-muenster.de
-uni-regensburg.de
 uni-stuttgart.de
 uni-tuebingen.de
 unian.ua
@@ -43097,6 +43096,7 @@ usercentrics.eu
 usercontent.goog
 usercontent.microsoft
 userreport.com
+usersporn.com
 usertrust.com
 uservoice.com
 userway.org
@@ -43317,7 +43317,6 @@ volcgtm.com
 volcmcdn3.com
 volkskrant.nl
 volkswagen.de
-voltaxam.com
 volvocars.com
 vonedge.com
 voodoo-gaming.io
@@ -43397,6 +43396,7 @@ wavebrowserbase.com
 wayfair.com
 wayground.com
 waze.com
+wb.com
 wb.gov.in
 wb.ru
 wbbasket.ru
@@ -43484,6 +43484,7 @@ whoop.com
 wi.gov
 widen.net
 widgetable.net
+wien.at
 wiki-masters.com
 wiki.gg
 wikia.com
@@ -43766,7 +43767,6 @@ xs4all.nl
 xserver.jp
 xskt.com.vn
 xsmn.mobi
-xsuboo.com
 xswcloud.com
 xtracloud.cn
 xtracloud.net
@@ -44007,6 +44007,7 @@ zoomgov.com
 zoominfo.com
 zoomit.ir
 zoopla.co.uk
+zooplus.io
 zooplus.net
 zopim.com
 zotero.org
