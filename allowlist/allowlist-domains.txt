@@ -31,7 +31,6 @@
 1e100.net
 1geki.jp
 1goplus.com
-1jugarbet.com
 1mg.com
 1nto.com
 1password.com
@@ -370,7 +369,6 @@ afp.com
 afr.com
 afraid.org
 afribaba.com
-africa.com
 afrinic.net
 afrointroductions.com
 afternic.com
@@ -493,7 +491,6 @@ allegro.com
 allegro.cz
 allegro.hu
 allegro.pl
-allgabar.com
 allhen.online
 allianz.com
 allianz.de
@@ -866,7 +863,6 @@ auappservice.com
 auburn.edu
 aucey.com
 auchan.fr
-auckland.ac.nz
 auctollo.com
 audible.com
 audioeye.com
@@ -1110,6 +1106,7 @@ backblaze.com
 backblazeb2.com
 backlinko.com
 badoo.com
+badoocdn.com
 bahesab.ir
 bahn.de
 baidu.com
@@ -1197,6 +1194,7 @@ bcg.com
 bcv.org.ve
 bcvcdn.com
 bdcgslb.com
+bdstatic.com
 bdtelemetry.amazon
 bdurl.net
 bdydns.com
@@ -1237,7 +1235,6 @@ best-hit.tv
 bestbuy.com
 besthindiporn.com
 bestjavporn.com
-bet30.fans
 bet365.bet.ar
 bet365.com
 bet365.gr
@@ -1251,14 +1248,12 @@ betclic.ci
 betflag.it
 bethesda.net
 betika.com
-betjili365.vip
 betking.com
 betmexico.mx
 betpawa.cd
 betpawa.cm
 betpawa.co.ke
 betpawa.co.tz
-betpawa.co.zm
 betpawa.com
 betpawa.mw
 betpawa.ug
@@ -1296,7 +1291,6 @@ bidderstack.com
 bidease.com
 bidgx.com
 bidmachine.io
-bidmatic.io
 bidr.io
 bids.ws
 bidster.net
@@ -1368,7 +1362,6 @@ bl.uk
 blackberry.com
 blackberry.net
 blackboard.com
-blackhub.team
 blackmagicdesign.com
 blacknight.com
 blackrock.com
@@ -1705,6 +1698,7 @@ canonical.com
 canva.com
 canva.site
 canvas-user-content.com
+canvaslms.com
 capcom.com
 capcut.com
 capcutapi.com
@@ -1828,6 +1822,7 @@ ceneo.pl
 cengage.com
 censor.net
 census.gov
+centene.com
 centinel-analytica.com
 centos.org
 centraldasapostas.net
@@ -2103,6 +2098,7 @@ comcast.net
 comdirect.de
 cometchat.io
 comfrt.com
+comfy.ua
 comix.to
 commonlit.org
 commscope.com
@@ -2390,7 +2386,6 @@ dbankcloud.com
 dbankcloud.eu
 dbankcloud.ru
 dbankedge.cn
-dblife01.com
 dc-telemetry.net
 dc.services.visualstudio.com
 dcbprotect.com
@@ -2562,7 +2557,6 @@ dish.com
 dishtech.org
 disney.co.jp
 disney.com
-disneylandparis.com
 disneyplus.com
 disqus.com
 disquscdn.com
@@ -2606,7 +2600,6 @@ dns.google
 dns.it
 dns.jp
 dns.ne.jp
-dns.nl
 dns.pt
 dns.quad9.net
 dns2.co.za
@@ -2692,7 +2685,6 @@ doubao.com
 doubleclick.net
 doublelist.com
 doubleverify.com
-doujin-freee.cc
 doujin-lc.net
 douyin.com
 douyincdn.com
@@ -2768,6 +2760,7 @@ dv.tech
 dvr163.com
 dw.com
 dwcdn.net
+dwin1.com
 dxc.com
 dyingbirds.com
 dyn.com
@@ -3452,6 +3445,7 @@ freeporno.xxx
 freepornvideo.sex
 freepornvideos.xxx
 freeprivacypolicy.com
+freerepublic.com
 freesexkahani.com
 freetds.org
 freetype.org
@@ -3583,6 +3577,7 @@ garudalinux.org
 gasipedibexide.com
 gate.shop
 gatech.edu
+gauthmath.com
 gaymaletube.com
 gayporntube.com
 gays-cruising.com
@@ -3857,7 +3852,6 @@ google.ee
 google.es
 google.fi
 google.fr
-google.ge
 google.gm
 google.gr
 google.hn
@@ -4186,7 +4180,6 @@ homeadvisor.com
 homecenter.com.co
 homeconnecthca.com
 homedepot.com
-homegate.ch
 homeip.net
 homeoffice.gov.uk
 homes.co.jp
@@ -4259,6 +4252,7 @@ hscollectedforms.net
 hse.gov.uk
 hse.ru
 hsforms.com
+hsforms.net
 hsprotect.net
 hsselite.com
 hstgr.cloud
@@ -4928,7 +4922,6 @@ kickstarter.com
 kidoz.net
 kidsa-z.com
 kidshealth.org
-kidswebservices.com
 kijiji.ca
 kimi.com
 kinescopecdn.net
@@ -5088,7 +5081,6 @@ lagged.com
 lahuashanbx.com
 lalamasa.mobi
 lamoda.ru
-lamu.club
 lanacion.com.ar
 lanazione.it
 land.gov.bd
@@ -5101,6 +5093,7 @@ laracasts.com
 laravel-news.com
 laravel.com
 larazon.es
+laredoute.fr
 larksuite.com
 lasprovincias.es
 last.fm
@@ -5145,7 +5138,6 @@ leetcode.com
 lefigaro.fr
 leg.br
 legacy.com
-legalzoom.com
 leggo.it
 legifrance.gouv.fr
 legislation.gov.uk
@@ -5213,6 +5205,7 @@ libsyn.com
 licdn.com
 licelus.com
 lichess.org
+lider.cl
 lidl.com
 lidl.de
 liebertpub.com
@@ -5442,6 +5435,8 @@ mailgun.com
 mailgun.net
 mailgun.org
 mailin.fr
+mailjet.com
+mailspike.net
 main.jp
 maine.gov
 mainichi.jp
@@ -5981,6 +5976,7 @@ mts.ru
 mtu.ru
 mtv.com
 mudah.my
+mufg.jp
 muji.com
 mulesoft.com
 mullvad.net
@@ -6096,7 +6092,6 @@ naijared.com
 nairaland.com
 nalog.ru
 namasha.com
-name-servers.gr
 name-services.com
 name.com
 namebright.com
@@ -6431,6 +6426,7 @@ nspk.ru
 nssvc.net
 nstld.com
 nsw.gov.au
+nt.technology
 nta.go.jp
 ntnu.no
 ntp-fireos.com
@@ -6445,13 +6441,13 @@ ntv.ru
 nu.com.br
 nu.nl
 nu.or.id
-nuance.com
 nubank.com.br
 nuevapasion.com
 nuget.org
 nuinvest.com.br
 nukistream.com
 nunuporn.com
+nuro.jp
 nus.edu.sg
 nustargame.com
 nuvemshop.com.br
@@ -6715,6 +6711,7 @@ ospserver.net
 osu.edu
 osym.gov.tr
 otakudesu.blog
+otempo.com.br
 otenet.gr
 otgpayidr.com
 otieu.com
@@ -6925,6 +6922,7 @@ phimsexsuong3x.net
 phncdn.com
 phonefactor.net
 phonepe.com
+phosagro.ru
 photoacompanhantes.com
 photobucket.com
 photofolio.com
@@ -7094,7 +7092,6 @@ pornobrasil.com
 pornocarioca.com
 pornogratisdiario.com
 pornohirsch.net
-pornokk.com
 pornolab.net
 pornolandia.xxx
 pornone.com
@@ -7142,6 +7139,7 @@ prajavani.net
 pravda.com.ua
 pravda.ru
 pravda.sk
+prebid-server.com
 prefeitura.sp.gov.br
 premierbet.co.ao
 premierbet.com
@@ -7408,7 +7406,6 @@ raspberrypi.org
 raspitova.com
 rat.xxx
 rateyourmusic.com
-ratkojat.fi
 ravelry.com
 ravm.tv
 raw.githubusercontent.com
@@ -7548,7 +7545,6 @@ richaudience.com
 rico.com.vc
 ricoh.com
 ricta.org.rw
-ridewithvia.com
 ridibooks.com
 ridigital.org.br
 rightmove.co.uk
@@ -7772,7 +7768,6 @@ samsungrs.com
 samsungweather.com
 sandai.net
 sandiegouniontribune.com
-sangtacviet.app
 sanity.io
 sankei.com
 sankhya.com.br
@@ -7957,6 +7952,7 @@ seriouseats.com
 serpro.gov.br
 servatmandi.com
 servedbyadbutler.com
+servedbyopenx.org
 servenobid.com
 server-he.de
 serverbid.com
@@ -8069,6 +8065,7 @@ shopify.com
 shopifyapps.com
 shopifycdn.com
 shopifycloud.com
+shopifynetwork.com
 shopifysvc.com
 shopmy.us
 shopsy.in
@@ -8195,6 +8192,7 @@ smartsheet.com
 smartthings.com
 smartytech.io
 smashingmagazine.com
+smbc-card.com
 smbcnikko.co.jp
 smh.com.au
 smi2.net
@@ -8226,6 +8224,7 @@ sniffies.com
 snigelweb.com
 snooguts.net
 snopes.com
+snowflake.app
 snowflake.com
 snowflakecomputing.com
 snssdk.com
@@ -8444,6 +8443,7 @@ state.gov
 statefarm.com
 statefarm.org
 static.microsoft
+staticdj.com
 staticflickr.com
 stationerybrazil.com
 statista.com
@@ -8528,7 +8528,6 @@ sudoku.com
 sudouest.fr
 sudrf.ru
 sueddeutsche.de
-suki-kira.com
 sulake.com
 sulamerica.com.br
 sumup.com
@@ -8578,6 +8577,7 @@ suse.com
 susercontent.com
 sushida.net
 suspilne.media
+sussybaka.org
 sussybaka.store
 suumo.jp
 svc.ms
@@ -8818,6 +8818,7 @@ theatlantic.com
 theaustralian.com.au
 thebalancemoney.com
 theblowers.com
+thecas.xyz
 theconversation.com
 thecut.com
 thedailybeast.com
@@ -9100,6 +9101,7 @@ tripadvisor.es
 tripadvisor.fr
 tripadvisor.it
 tripcdn.com
+tripgslb.com
 tripledotapi.com
 triplinkintl.com
 tripo3d.ai
@@ -9178,7 +9180,6 @@ tui.co.uk
 tukif.porn
 tukrd.com
 tum.de
-tuma.jp
 tumbex.com
 tunein.com
 tuoitre.vn
@@ -9262,7 +9263,6 @@ ubc.ca
 ubembed.com
 uber.com
 ubereats.com
-uberinternal.com
 ubi.com
 ubiquiti.com
 ubisoft.com
@@ -9491,6 +9491,7 @@ usercentrics.eu
 usercontent.goog
 usercontent.microsoft
 userede.com.br
+userpilot.io
 userreport.com
 usersporn.com
 usertrust.com
@@ -9728,6 +9729,7 @@ voskhod.ru
 vox.com
 voxicheck.com
 voximplant.com
+vozpopuli.com
 vpsvc.com
 vr.com.br
 vrbo.com
@@ -9847,7 +9849,6 @@ webroot.com
 webrootanywhere.com
 webrootcloudav.com
 webs.com
-webshare.io
 website-files.com
 websitewelcome.com
 webstaurantstore.com
@@ -9894,6 +9895,7 @@ whoop.com
 wi.gov
 widen.net
 widgetable.net
+wien.at
 wiki-masters.com
 wiki.gg
 wikia.com
@@ -10117,7 +10119,6 @@ xhlink.blog
 xhmediacdn.com
 xhname.com
 xhopen.com
-xhpingcdn.com
 xhplus.live
 xhscdn.com
 xhsocial.com
@@ -10389,7 +10390,6 @@ zeturf.fr
 zg-api.com
 zhaopin.com
 zhihu.com
-zhqidown.cn
 ziare.com
 ziggo.nl
 zijieapi.com
