@@ -3802,6 +3802,7 @@
 15.232.0.0/16
 15.232.192.0/22
 15.233.0.0/16
+15.233.42.0/23
 15.236.0.0/15
 15.236.80.0/23
 15.236.155.192/26
@@ -4013,6 +4014,10 @@
 16.18.95.128/25
 16.18.164.0/22
 16.19.0.0/16
+16.21.96.0/22
+16.21.100.0/22
+16.21.104.0/22
+16.21.108.0/22
 16.22.0.0/16
 16.22.41.144/28
 16.22.41.160/27
@@ -4259,6 +4264,7 @@
 17.7.72.0/24
 17.7.74.0/23
 17.7.80.0/24
+17.7.82.0/24
 17.7.114.0/23
 17.7.116.0/24
 17.7.120.0/21
@@ -5721,7 +5727,6 @@
 17.250.112.0/20
 17.250.120.0/21
 17.250.124.0/23
-17.250.160.0/22
 17.251.128.0/22
 17.251.132.0/22
 17.251.153.0/24
@@ -8266,6 +8271,7 @@
 23.38.190.0/24
 23.38.191.0/24
 23.38.192.0/23
+23.38.194.0/24
 23.38.196.0/24
 23.38.197.0/24
 23.39.44.0/23
@@ -8373,6 +8379,7 @@
 23.43.104.0/22
 23.43.120.0/24
 23.43.121.0/24
+23.43.122.0/24
 23.43.123.0/24
 23.43.161.0/24
 23.43.164.0/24
@@ -25318,6 +25325,7 @@
 95.101.228.0/23
 95.101.230.0/23
 95.101.232.0/24
+95.101.233.0/24
 95.101.234.0/24
 95.101.235.0/24
 95.101.236.0/24
@@ -40945,6 +40953,8 @@
 2600:f0fb:c804::/48
 2600:f0fb:c805::/48
 2600:f0fb:c806::/48
+2600:f0fb:c807::/48
+2600:f0fb:c808::/48
 2600:f0fb:c900::/52
 2600:f0fb:c900:1000::/52
 2600:f0fb:c900:2000::/52
@@ -44575,6 +44585,7 @@
 2620:12c:90c1::/48
 2620:135:6000::/40
 2620:135:6004::/48
+2620:135:6006::/48
 2620:135:6007::/48
 2620:135:6008::/48
 2620:135:6009::/48
@@ -44681,6 +44692,7 @@
 2620:149:987::/48
 2620:149:98a::/48
 2620:149:9a0::/48
+2620:149:9b0::/48
 2620:149:9c0::/48
 2620:149:9c1::/48
 2620:149:9c2::/48
@@ -46166,6 +46178,7 @@
 2a02:e980:321::/48
 2a02:e980:322::/48
 2a02:e980:323::/48
+2a02:e980:324::/48
 2a02:e980:327::/48
 2a02:e981:3::/48
 2a02:e981:4::/48
@@ -47333,7 +47346,6 @@
 20minutes.fr
 20minutos.es
 21vek.by
-22.cn
 23.in-addr.arpa
 24.hu
 247sports.com
@@ -47780,6 +47792,7 @@ allegro.com
 allegro.cz
 allegro.hu
 allegro.pl
+allegro.sk
 allhen.online
 allianz.com
 allianz.de
@@ -48326,6 +48339,7 @@ awsdns-52.net
 awsdns-53.com
 awsdns-53.net
 awsdns-54.com
+awsdns-55.co.uk
 awsdns-55.com
 awsdns-55.net
 awsdns-56.com
@@ -48438,7 +48452,6 @@ bankier.pl
 bankofamerica.com
 bankrate.com
 banrisul.com.br
-bantubet.co.ao
 banvenez.com
 baomoi.com
 barchart.com
@@ -48454,6 +48467,7 @@ basecamp.com
 basf.com
 bash.com
 bassthalk.com
+bata.com
 batch.com
 battle.net
 battlemetrics.com
@@ -48606,6 +48620,7 @@ bilimclass.kz
 bilivideo.com
 bill.com
 billboard.com
+billengaz.net
 binance.com
 binance.info
 bing-pe.com
@@ -48675,6 +48690,7 @@ blick.ch
 blikk.hu
 bling.com.br
 blink.com
+blinkdrama.life
 blinkit.com
 blismedia.com
 blizzard.com
@@ -48800,7 +48816,6 @@ brawlstarsgame.com
 braze-images.com
 braze.com
 braze.eu
-brdtest.com
 brdtnet.com
 breitbart.com
 brevo.com
@@ -48894,7 +48909,6 @@ buzzsprout.com
 buzzvil.com
 bvfcdn.com
 bw9iawxl.com
-bwinners.gm
 bx-dc-msedge.net
 bx-msedge.net
 bxcdn.net
@@ -48987,7 +49001,6 @@ canonical.com
 canva.com
 canva.site
 canvas-user-content.com
-canvaslms.com
 capcom.com
 capcut.com
 capcutapi.com
@@ -49054,7 +49067,6 @@ cbsnews.com
 cbssports.cloud
 cbssports.com
 cc-ecdn.net
-ccb.com
 ccc.de
 ccgateway.net
 ccs.login.microsoftonline.com
@@ -49172,7 +49184,6 @@ chime.aws
 chimpstatic.com
 china.com
 china.com.cn
-chinacloudapi.cn
 chinadaily.com.cn
 chinamobile.com
 chinanews.com
@@ -49461,7 +49472,6 @@ core.ac.uk
 core.microsoft
 corel.com
 cornell.edu
-cornelsen.de
 corpinter.net
 correio24horas.com.br
 correiobraziliense.com.br
@@ -49610,6 +49620,7 @@ cygwin.com
 cylance.com
 cymru.com
 cyon.ch
+cypfer.io
 czbooks.net
 d-53.jp
 d-deltanet.com
@@ -49784,7 +49795,6 @@ dhnet.be
 dhs.gov
 di.se
 diabetes.org
-dialmyapp.com
 diamond.jp
 dian.gov.co
 dianomi.com
@@ -50101,6 +50111,7 @@ easytrader.ir
 eater.com
 eatingwell.com
 eaton.com
+eba.gov.tr
 ebay.ca
 ebay.co.uk
 ebay.com
@@ -50276,6 +50287,8 @@ epson.com
 epson.com.br
 eqoe.cn
 eqtv.io
+equant.net
+equifax.com
 eredmenyek.com
 ericsson.com
 ero-video.net
@@ -50412,6 +50425,7 @@ f-secure.com
 f-sos.net
 f2pool.com
 f5.com
+f66bb40e63ff29fa38e44455664927a3.com
 f95zone.to
 faa.gov
 faberlic.com
@@ -50507,7 +50521,6 @@ fdj.fr
 fdown.net
 fdownloader.net
 featureassets.org
-featurespace.co.uk
 febraban.org.br
 federalregister.gov
 federalreserve.gov
@@ -50828,7 +50841,6 @@ game8.jp
 gameanalytics.com
 gamebanana.com
 gameforge.com
-gameinstaller.ru
 gameloft.com
 gamemania.co.ke
 gamepass.com
@@ -51078,6 +51090,7 @@ google.at
 google.az
 google.be
 google.bg
+google.bi
 google.bs
 google.by
 google.ca
@@ -51116,6 +51129,7 @@ google.com.gh
 google.com.gt
 google.com.hk
 google.com.jm
+google.com.mt
 google.com.mx
 google.com.my
 google.com.na
@@ -51362,6 +51376,7 @@ hdporncomics.com
 hdslb.com
 hdtube.porn
 he.net
+headspace.com
 headtopics.com
 healow.com
 health.com
@@ -51449,6 +51464,7 @@ history.com
 hites.com
 hitmanpro.com
 hitomi.la
+hiwaifu.com
 hiyaapi.com
 hkjc.com
 hku.hk
@@ -51469,6 +51485,7 @@ homeadvisor.com
 homecenter.com.co
 homeconnecthca.com
 homedepot.com
+homegate.ch
 homeip.net
 homeoffice.gov.uk
 homes.co.jp
@@ -51542,7 +51559,6 @@ hse.gov.uk
 hse.ru
 hsforms.com
 hsforms.net
-hsprotect.net
 hsselite.com
 hstgr.cloud
 hstgr.net
@@ -51795,6 +51811,7 @@ inditex.com
 indoav.com
 indown.io
 indriverapp.com
+inep.gov.br
 inet.fi
 infineon.com
 infobae.com
@@ -51874,6 +51891,7 @@ internetwarriors.net
 interno.gov.it
 interpals.net
 intersport.fr
+intimissimi.com
 intsig.net
 intuit.com
 inven.co.kr
@@ -52052,7 +52070,6 @@ jivox.com
 jjgirls.com
 jkanime.net
 jma.go.jp
-jmty.jp
 jnj.com
 jobbmintatv.pro
 jobcan.jp
@@ -52432,7 +52449,6 @@ legifrance.gouv.fr
 legislation.gov.uk
 lego.com
 leiniao.com
-lekton.io
 lel.asia
 lemonde.fr
 lencr.org
@@ -52531,7 +52547,6 @@ linksynergy.com
 linksys.com
 linkvertise.com
 linode.com
-linodeusercontent.com
 linorg.usp.br
 linternaute.com
 linuxfoundation.org
@@ -52549,6 +52564,7 @@ litboom.ru
 liteapks.com
 literotica.com
 litix.io
+litlife.club
 litmarket.ru
 litnet.com
 litres.ru
@@ -53276,6 +53292,7 @@ mundodeportivo.com
 muni.cz
 muscache.com
 muse.ai
+museagent.com
 musescore.com
 musical.ly
 musicaldown.com
@@ -53284,7 +53301,6 @@ musics-fa.com
 musicviral.ir
 musixmatch.com
 muslima.com
-muumuu-domain.com
 mux.com
 muzofond.fm
 mv-video.cloud
@@ -53299,12 +53315,9 @@ mxpnl.com
 mxptint.net
 mxtoolbox.com
 my-imcloud.com
-my-lightning-container.com
 my-personaltrainer.it
 my-salesforce-community-builder.com
 my-salesforce-community-live-preview.com
-my-salesforce-community-preview.com
-my-salesforce-hub.com
 my.com
 my.games
 my.gov.ir
@@ -53630,7 +53643,6 @@ njavtv.com
 njtzzrvg0lwj3bsn.info
 njuskalo.hr
 nla.gov.au
-nlcbplaywhelotto.com
 nlnetlabs.nl
 nmap.org
 nme.com
@@ -54585,6 +54597,7 @@ qcomgeo2.com
 qeseh.net
 qfilm.tv
 qh-cdn.com
+qh-lb.com
 qianwen.com
 qianxun.com
 qihucdn.com
@@ -55015,7 +55028,6 @@ salesforceliveagent.com
 salesmartly.com
 salon.com
 salonboard.com
-samagra.gov.in
 samarth.edu.in
 samba.tv
 sambad.com
@@ -55028,6 +55040,7 @@ samqaicongen.com
 samr.gov.cn
 samsara.com
 samsclub.com
+samsung-gamelauncher.com
 samsung.com
 samsungacr.com
 samsungads.com
@@ -55389,7 +55402,6 @@ simontokx.asia
 simpcity.cr
 simperium.com
 simplecast.com
-simplepart.net
 simplevoip.us
 simpli.fi
 simplisafe.com
@@ -55465,7 +55477,6 @@ slideshare.net
 sliide.cloud
 sling.com
 slobodnadalmacija.hr
-sm.cn
 smaato.net
 smadex.com
 smailru.net
@@ -55606,6 +55617,7 @@ specbench.org
 spectrum.com
 spectrum.net
 spectrumvoip.com
+speechify.com
 speedcurve.com
 speedostream1.com
 speedtest.net
@@ -55657,7 +55669,6 @@ spotify.com
 spotify.dev
 spotify.net
 spotifycdn.com
-spotv24.com
 spov-msedge.net
 spreaker.com
 sprig.com
@@ -56073,6 +56084,7 @@ tendawifi.com
 tenjin.com
 tenki.jp
 tenor.com
+tensor.ru
 tensorflow.org
 terabox.app
 terabox.com
@@ -56107,7 +56119,6 @@ theatlantic.com
 theaustralian.com.au
 thebalancemoney.com
 theblowers.com
-thecas.xyz
 theconversation.com
 thecut.com
 thedailybeast.com
@@ -56235,6 +56246,7 @@ tilda.cc
 tilda.ws
 tildacdn.com
 tile-api.com
+tilhempel.info
 tim.com.br
 tim.it
 time.com
@@ -56248,6 +56260,7 @@ timesonline.co.uk
 timewall.io
 timeweb.ru
 timotxt.com
+tinder.com
 tinkercad.com
 tinkoff.ru
 tiny.cc
@@ -56258,6 +56271,7 @@ tiscali.it
 tistory.com
 titan.co.in
 titan.email
+tivo.com
 tivoservice.com
 tizen.org
 tjk.org
@@ -56380,7 +56394,6 @@ trendyol.com
 trenitalia.com
 trezor.io
 tribalfusion.com
-tribunnews.com
 trilltrill.jp
 trimble.com
 trip.com
@@ -56449,7 +56462,6 @@ tu-berlin.de
 tu-chemnitz.de
 tu-dresden.de
 tuasaude.com
-tuazar.com
 tube8.com
 tube8.fr
 tubegalore.com
@@ -56552,6 +56564,7 @@ ubc.ca
 ubembed.com
 uber.com
 ubereats.com
+uberinternal.com
 ubi.com
 ubiquiti.com
 ubisoft.com
@@ -56561,6 +56574,7 @@ ubs.com
 ubuntu.com
 uc-share.com
 uc.cn
+uc.pt
 ucalgary.ca
 ucar.edu
 ucdavis.edu
@@ -56598,7 +56612,6 @@ ufileos.com
 ufl.edu
 ufmg.br
 ufstoryfun.com
-ufwindrun.com
 uga.edu
 ugent.be
 ugnas.com
@@ -56691,6 +56704,7 @@ unige.ch
 unimed.coop.br
 unimelb.edu.au
 unimi.it
+uninet.net.mx
 unioneeu.com
 uniqlo.com
 unirioja.es
@@ -56743,6 +56757,7 @@ ups.com
 upsdc.gov.in
 upskirt.tv
 upsssc.gov.in
+upstart.com
 uptimerobot.com
 uptodown.com
 uptune.ir
@@ -57058,6 +57073,7 @@ wac-msedge.net
 waipu.tv
 wakuhyfeserucu.com
 wal-mart.com
+walesonline.co.uk
 walgreens.com
 walkerplus.com
 walkme.com
@@ -57221,7 +57237,6 @@ windowsupdate.com
 windstream.net
 windy.com
 winner.bet
-winner.rw
 wipo.int
 wired.co.uk
 wired.com
@@ -57337,7 +57352,6 @@ wus-www.sway-extensions.com
 wustl.edu
 wusum.com
 wuytg.com
-wvu.edu
 wwd.com
 wwiops.io
 wwsga.me
@@ -57547,7 +57561,6 @@ yeastar.com
 yellowblue.io
 yellowpages.ca
 yelp.com
-yenibeygir.com
 yenicaggazetesi.com
 yesplay.bet
 yesporn.vip
