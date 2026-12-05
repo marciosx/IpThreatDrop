@@ -73,7 +73,6 @@
 35.in-addr.arpa
 360.cn
 360.com
-360buyimg.com
 360qhcdn.com
 360safe.com
 360totalsecurity.com
@@ -600,6 +599,7 @@ analog.com
 anandabazar.com
 ancestry.co.uk
 ancestry.com
+ancestry.com.au
 anchor.fm
 andersnoren.se
 andhrajyothy.com
@@ -834,6 +834,7 @@ atcpulsa.net
 atera.com
 aternity.com
 aternos.org
+atg.se
 athemes.com
 athena.io
 athenahealth.com
@@ -898,12 +899,10 @@ av-th.io
 av19t.com
 av380.net
 avaeduc.com.br
-avant.si
 avast.com
 avcdn.net
 avdbs.com
 avg.com
-avhcloud.com
 aviasales.com
 aviasales.ru
 avid.com
@@ -1003,6 +1002,7 @@ awsdns-35.net
 awsdns-36.com
 awsdns-36.net
 awsdns-37.com
+awsdns-37.net
 awsdns-38.com
 awsdns-38.net
 awsdns-39.com
@@ -1160,7 +1160,6 @@ barracudanetworks.com
 barrons.com
 bartleby.com
 basalam.com
-baseball-reference.com
 basecamp.com
 basf.com
 bash.com
@@ -1288,6 +1287,7 @@ biblegateway.com
 biblehub.com
 bibliaonline.com.br
 bibliocommons.com
+bid.cars
 bidderstack.com
 bidease.com
 bidgx.com
@@ -2170,7 +2170,6 @@ core.ac.uk
 core.microsoft
 corel.com
 cornell.edu
-corpinter.net
 correio24horas.com.br
 correiobraziliense.com.br
 correios.com.br
@@ -2213,7 +2212,6 @@ crazyegg.com
 crazygames.com
 crazymaplestudios.com
 crcdn.pro
-crcldu.com
 crealitycloud.com
 createjs.com
 creative-serving.com
@@ -2516,7 +2514,6 @@ digimedia.com
 digital.com
 digitalaudience.io
 digitalcaramel.com
-digitaleast.mobi
 digitalextremes.com
 digitallocker.gov.in
 digitalocean.com
@@ -2726,7 +2723,6 @@ dropboxstatic.com
 dropboxusercontent.com
 dropcam.com
 dropcatch.com
-dropgame.jp
 dropmms.com
 dropz-k.com
 drpc.org
@@ -3076,7 +3072,6 @@ evri.com
 ew.com
 ewaybillgst.gov.in
 ewg.org
-ewkdgcqce.cc
 ex.co
 exacttarget.com
 exame.com
@@ -3341,7 +3336,6 @@ flirtify.com
 flixbus.com
 flixcdn.com
 flow.microsoft.com
-flowapi.stream
 flowgpt.com
 fluig.com
 flurry.com
@@ -3564,11 +3558,13 @@ gannett-dns.com
 gao.gov
 gaohuaassetmanagement.cn
 gap.com
+gapgpt.app
 garant.ru
 garanteprivacy.it
 garena.com
 garenanow.com
 garmin.com
+garnstudio.com
 garotacomlocal.com
 garotocomlocal.com.br
 gartner.com
@@ -3878,6 +3874,7 @@ google.rs
 google.ru
 google.se
 google.sk
+google.sn
 google.tm
 google.tt
 google.us
@@ -3997,7 +3994,6 @@ gujarat.gov.in
 gulfnews.com
 gumgum.com
 gumroad.com
-gumtree.com
 gunbroker.com
 gupy.com.br
 gupy.io
@@ -4052,6 +4048,7 @@ harrahs.org
 harvard.edu
 harvardhealth.org
 hashicorp.com
+hasil.gov.my
 hasznaltauto.hu
 hatena.ne.jp
 hatenablog.com
@@ -4088,6 +4085,7 @@ hearstapps.com
 hearstnetworks.com
 heart.org
 heatmapcore.com
+heavy-r.com
 heavy.com
 heise.de
 hello.porn
@@ -4134,6 +4132,7 @@ heytapmobile.com
 heyvagroup.com
 heyzine.com
 hf.co
+hga027.com
 hgtv.com
 hh.ru
 hhs.gov
@@ -4590,6 +4589,7 @@ interno.gov.it
 interpals.net
 intersport.fr
 intimissimi.com
+intlscdn.com
 intsig.net
 intuit.com
 inven.co.kr
@@ -4603,7 +4603,6 @@ ioam.de
 ioe.vn
 ioh.co.id
 iol.co.za
-iol.pt
 iom.int
 ionos.com
 ionos.de
@@ -4844,6 +4843,7 @@ jwplayer.com
 jwpltx.com
 jwplyr.com
 jwpsrv.com
+jysk.de
 k-manga.jp
 k2.cloud
 k8s.io
@@ -5142,6 +5142,7 @@ leetcode.com
 lefigaro.fr
 leg.br
 legacy.com
+legalzoom.com
 leggo.it
 legifrance.gouv.fr
 legislation.gov.uk
@@ -5982,6 +5983,7 @@ mudah.my
 mufg.jp
 muji.com
 mulesoft.com
+mulewosizeseha.com
 mullvad.net
 multiscreensite.com
 multporn.net
@@ -6357,6 +6359,7 @@ nokia.com
 nomachine.com
 nomura.co.jp
 nonamesec.com
+nongnu.org
 nontonanimeid.boats
 nontondrama.my
 noodlemagazine.com
@@ -6672,7 +6675,6 @@ optidigital.com
 optimizely.com
 optimonk.com
 optimove.net
-optimum.net
 optimumdesk.com
 optum.com
 ora.com
@@ -6894,6 +6896,7 @@ perchance.org
 perf1.com
 perfdrive.com
 perfectgirls.xxx
+perfops.net
 perimeterx.net
 perl.com
 perl.org
@@ -6967,7 +6970,6 @@ pix.bcb.gov.br
 pixabay.com
 pixad.com.tr
 pixai.art
-pixeldrain.com
 pixels.com
 pixhost.to
 pixiepuff.ru
@@ -7298,7 +7300,9 @@ qh-cdn.com
 qh-lb.com
 qianwen.com
 qianxun.com
+qidian.com
 qihucdn.com
+qiita.com
 qiniudns.com
 qlivecdn.com
 qlogo.cn
@@ -7586,6 +7590,7 @@ roche.com
 rochester.edu
 rocket-cdn.com
 rockstargames.com
+rockwellautomation.com
 rockylinux.org
 roeye.com
 roeyecdn.com
@@ -7718,7 +7723,6 @@ sail-personalize.com
 sainsburys.co.uk
 sakshi.com
 sakura.ne.jp
-salesforce-dns.com
 salesforce-scrt.com
 salesforce-sites.com
 salesforce.com
@@ -8731,7 +8735,6 @@ techspot.com
 techtarget.com
 tecnomat.it
 ted.com
-tedms.com
 teenxy.com
 teepublic.com
 tektorg.ru
@@ -9039,7 +9042,6 @@ totalbattle.com
 totogaming.am
 totvs.com
 toutiao.com
-towardsdatascience.com
 toyhou.se
 toyota.com
 tp-link.com
@@ -9073,6 +9075,7 @@ transip.nl
 translate.goog
 transmit.live
 transsion-os.com
+travel-train.cc
 travelandleisure.com
 travelaudience.com
 traveloka.com
@@ -9206,7 +9209,6 @@ tv2.no
 tv3.lt
 tv9telugu.com
 tvazteca.com
-tvguia.es
 tvinteractive.tv
 tvmon1.com
 tvn24.pl
@@ -9221,7 +9223,6 @@ tvtropes.org
 tw1.ru
 twc.com
 twilio.com
-twilioinfra.com
 twimg.com
 twingate.com
 twinrdengine.com
@@ -9239,6 +9240,7 @@ twtrdns.net
 twword.com
 txlivecdn.com
 txnhh.com
+tyc.edu.tw
 tycsports.com
 tynt.com
 typeform.com
@@ -9624,7 +9626,6 @@ videosxgays.com
 videotron.ca
 videoxx.com
 videy.co
-videy.design
 vidio.com
 vidiq.com
 vidkud.com
@@ -10316,6 +10317,7 @@ ytimg.com
 ytmp3.gl
 yts.gg
 yubico.com
+yuga.ru
 yum.oracle.com
 yummyani.me
 yumpu.com
