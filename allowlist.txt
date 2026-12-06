@@ -30,6 +30,7 @@
 1.178.64.0/24
 1.178.65.0/24
 1.178.72.0/21
+1.178.86.0/24
 1.178.88.0/24
 1.178.89.0/24
 1.178.90.0/24
@@ -11227,7 +11228,6 @@
 37.244.10.0/24
 37.244.13.0/24
 37.244.14.0/24
-37.244.15.0/24
 37.244.16.0/24
 37.244.17.0/24
 37.244.19.0/24
@@ -19430,6 +19430,7 @@
 57.144.24.0/23
 57.144.26.0/23
 57.144.32.0/23
+57.144.34.0/23
 57.144.36.0/23
 57.144.38.0/23
 57.144.42.0/23
@@ -22063,7 +22064,6 @@
 74.116.255.0/24
 74.117.19.0/24
 74.119.76.0/22
-74.119.196.0/22
 74.119.199.0/24
 74.125.0.0/16
 74.144.0.0/12
@@ -31352,7 +31352,6 @@
 158.101.160.0/19
 158.101.192.0/19
 158.101.224.0/19
-158.115.192.0/23
 158.115.194.0/23
 158.115.196.0/23
 158.115.198.0/24
@@ -35084,7 +35083,6 @@
 189.25.163.0/24
 189.25.164.0/24
 189.25.165.0/24
-189.25.166.0/24
 189.48.0.0/16
 189.49.128.0/17
 189.70.0.0/15
@@ -36916,6 +36914,7 @@
 205.251.250.0/23
 205.251.252.0/23
 205.251.254.0/24
+206.41.52.0/24
 206.47.132.0/24
 206.47.184.0/24
 206.63.200.0/22
@@ -41051,6 +41050,7 @@
 2602:fc4e::/48
 2602:fc4e:2::/48
 2602:fc4e:43::/48
+2602:fc4e:300::/48
 2602:fc4e:f10::/48
 2602:fd5e:1::/63
 2602:fd5e:1:2::/64
@@ -45364,6 +45364,7 @@
 2a01:b740:6f00::/48
 2a01:b747::/32
 2a01:b747:109::/48
+2a01:b747:186::/48
 2a01:b747:428::/48
 2a01:b747:429::/48
 2a01:b747:4f1::/48
@@ -46522,6 +46523,7 @@
 2a03:2880:f330::/48
 2a03:2880:f331::/48
 2a03:2880:f332::/48
+2a03:2880:f333::/48
 2a03:2880:f334::/48
 2a03:2880:f335::/48
 2a03:2880:f337::/48
@@ -47407,8 +47409,6 @@
 5movierulz.green
 5movierulz.recipes
 5movierulz.solutions
-5movierulz.university
-5movierulz.ventures
 5movierulz.works
 69shuba.com
 69shuba.tw
@@ -47603,6 +47603,7 @@ adobelogin.com
 adobesc.com
 adobess.com
 adobestats.io
+adorocinema.com
 adotmob.com
 adp.com
 adp.com.br
@@ -48439,8 +48440,10 @@ bank.in
 banki.ru
 bankier.pl
 bankofamerica.com
+bankofengland.co.uk
 bankrate.com
 banrisul.com.br
+bantubet.co.ao
 banvenez.com
 baomoi.com
 barchart.com
@@ -48514,7 +48517,6 @@ bell-labs.com
 bell.ca
 bell.net
 bellemaison.jp
-bendingspoons.com
 benesse.ne.jp
 bentley.com
 benzinga.com
@@ -48660,7 +48662,6 @@ blacknight.com
 blackrock.com
 blackrussia.online
 blackspider.com
-blacktoon421.com
 blacktoon423.com
 blacktoon424.com
 blacktoon425.com
@@ -48731,7 +48732,6 @@ boingboing.net
 bokephot.net
 bokepi.com
 bol.com
-bollyflix.af
 bolt.eu
 boltdns.net
 bom.gov.au
@@ -49048,6 +49048,7 @@ cbl.gov.ly
 cbp.gov
 cbr.com
 cbr.ru
+cbre.com
 cbrpay.ru
 cbs.com
 cbsivideo.com
@@ -49119,7 +49120,6 @@ centraldasapostas.net
 centralnic.net
 centrastage.net
 centris.ca
-centrum.cz
 centrum24.pl
 centurygame.com
 cern.ch
@@ -49280,7 +49280,6 @@ cloud.com
 cloud.google.com
 cloud.microsoft
 cloud.sap
-cloud86.nl
 cloudamqp.com
 cloudapp.net
 cloudappsecurity.com
@@ -49359,7 +49358,6 @@ codeium.com
 codepen.io
 codeplex.com
 coe.int
-cogeco.ca
 cognitivlabs.com
 coinbase.com
 coindesk.com
@@ -49461,6 +49459,7 @@ core.ac.uk
 core.microsoft
 corel.com
 cornell.edu
+cornelsen.de
 correio24horas.com.br
 correiobraziliense.com.br
 correios.com.br
@@ -49730,6 +49729,7 @@ delltechnologies.com
 deloitte.com
 delta-executor.com
 delta.com
+deltamath.com
 deltaork.com
 demandbase.com
 demandware.net
@@ -49994,6 +49994,7 @@ dpreview.com
 dr.dk
 draftkings.com
 dramaboxdb.com
+drcedirect.com
 dreame.tech
 dreamhost.com
 dreammail.jp
@@ -50014,6 +50015,7 @@ dropboxstatic.com
 dropboxusercontent.com
 dropcam.com
 dropcatch.com
+dropgame.jp
 dropmms.com
 dropz-k.com
 drpc.org
@@ -50076,7 +50078,6 @@ e2ro.com
 e5.sk
 e621.net
 ea.com
-eagleeyenetworks.com
 eagllwin.com
 eapteka.ru
 earnin.com
@@ -50170,7 +50171,6 @@ eia.gov
 eiga.com
 eitaa.com
 eitaa.ir
-ekatox.com
 ekitan.com
 eksisozluk.com
 ekstrabladet.dk
@@ -50210,6 +50210,7 @@ eltiempo.com
 eltiempo.es
 eluniversal.com.mx
 emag.ro
+emailvision.net
 emaktab.uz
 emarketer.com
 emarsys.net
@@ -50538,7 +50539,6 @@ filmeri.com
 filmexxx.live
 filmix.gg
 filmmakinesi.to
-filmshut.com
 filmstarts.de
 filmweb.pl
 filmyfly.army
@@ -50548,10 +50548,6 @@ filmyfly.care
 filmyfly.church
 filmyfly.family
 filmyfly.sale
-filmyzilla65.com
-filmyzilla67.com
-filmyzilla68.com
-filmyzilla69.com
 filmyzilla70.com
 filmyzilla74.com
 filmyzilla76.com
@@ -50628,11 +50624,13 @@ flixbus.com
 flixcdn.com
 flow.microsoft.com
 flowgpt.com
+floxis.tech
 fluig.com
 flurry.com
 flvcdn.net
 flysleep.cn
 fmkorea.com
+fmt-stream.com
 fn-pz.com
 fnac.com
 fngml.com
@@ -50754,7 +50752,6 @@ frontiernet.net
 frontiersin.org
 fsapi.com
 fsf.org
-fsiblogxx.com
 fsolver.fr
 fsrv.io
 fstr.rocks
@@ -50975,7 +50972,6 @@ git-scm.com
 gitbook.com
 gitbook.io
 gitea.com
-gitea.io
 gitee.com
 github.blog
 github.com
@@ -51124,7 +51120,6 @@ google.com.pe
 google.com.pg
 google.com.ph
 google.com.pk
-google.com.py
 google.com.sa
 google.com.sg
 google.com.tr
@@ -51600,6 +51595,7 @@ hyperliquid.xyz
 hypernode.io
 hyperotics.com
 hypixel.net
+hypnotube.com
 hyprmx.com
 hyros.com
 hyundai.com
@@ -51647,6 +51643,7 @@ icrc.org
 ics-vpn.de
 id.me
 id5-sync.com
+id5-tech.io
 idaho.gov
 idc.com
 iddaa.com
@@ -51781,7 +51778,6 @@ independent.ie
 index.hr
 index.hu
 indexww.com
-india.com
 indiamart.com
 indiana.edu
 indianexpress.com
@@ -52000,6 +51996,7 @@ jamb.gov.ng
 jamfcloud.com
 jampp.com
 janeapp.com
+jang.com.pk
 janitorai.com
 japanet.co.jp
 japanpost.jp
@@ -52082,6 +52079,7 @@ jotform.com
 journaldemontreal.com
 journaldesfemmes.fr
 journeymv.com
+jovempan.com.br
 jovencitas.gratis
 joyclub.de
 joyn.de
@@ -52376,6 +52374,7 @@ lagged.com
 lahuashanbx.com
 lalamasa.mobi
 lamoda.ru
+lamu.club
 lanacion.com.ar
 lanazione.it
 land.gov.bd
@@ -52807,6 +52806,7 @@ mastercard.com.br
 masteredu.ai
 mastodon.social
 mat6tube.com
+matalan.co.uk
 match.com
 matchtv.ru
 mathplayground.com
@@ -52944,7 +52944,6 @@ merkur.de
 merlincdn.net
 merriam-webster.com
 meshok.net
-mesibaza.com
 meslibertines.com
 mesrs.dz
 messefrankfurt.com
@@ -53308,7 +53307,6 @@ mxtoolbox.com
 my-imcloud.com
 my-personaltrainer.it
 my-salesforce-community-builder.com
-my-salesforce-community-live-preview.com
 my.com
 my.games
 my.gov.ir
@@ -53634,6 +53632,7 @@ njavtv.com
 njtzzrvg0lwj3bsn.info
 njuskalo.hr
 nla.gov.au
+nlcbplaywhelotto.com
 nlnetlabs.nl
 nmap.org
 nme.com
@@ -53655,6 +53654,7 @@ nontonanimeid.boats
 nontondrama.my
 noodlemagazine.com
 noon.com
+noor-book.com
 nordkurier.de
 nordpass.com
 nordstrom.com
@@ -53976,7 +53976,6 @@ orange.com
 orange.es
 orange.fr
 orange.mg
-orange.pl
 orangelogic.com
 oray.com
 orcid.org
@@ -54093,6 +54092,7 @@ paheal.net
 paho.org
 pair.com
 pajak.go.id
+palcloset.jp
 palm.tech
 palmettostatearmory.com
 palmplaystore.com
@@ -54105,7 +54105,6 @@ pangle-b.io
 pangle.io
 pango-cloud.com
 pantheonsite.io
-pantip.com
 papercut.com
 parade.com
 paradoxplaza.com
@@ -54840,6 +54839,7 @@ richaudience.com
 rico.com.vc
 ricoh.com
 ricta.org.rw
+ridewithvia.com
 ridibooks.com
 ridigital.org.br
 rightmove.co.uk
@@ -54854,6 +54854,7 @@ riotgames.com
 riovagas.com.br
 rip.ie
 ripe.net
+ripley.cl
 ripn.net
 riskified.com
 rit.edu
@@ -54881,7 +54882,6 @@ roche.com
 rochester.edu
 rocket-cdn.com
 rockstargames.com
-rockwellautomation.com
 rockylinux.org
 roeye.com
 roeyecdn.com
@@ -54912,6 +54912,7 @@ routledge.com
 rovio.com
 royalbank.com
 royalcaribbean.com
+royaleapi.com
 royalmail.com
 royalroad.com
 royalsocietypublishing.org
@@ -54939,6 +54940,7 @@ rtb.mx
 rtbcdn.ru
 rtbf.be
 rtbhouse.com
+rtbscale.com
 rtbwise.com
 rtcfront.net
 rte.ie
@@ -54994,7 +54996,6 @@ s-microsoft.com
 s-msedge.net
 s-onetag.com
 s7.ru
-sa.com
 saacon.net
 saasexch.com
 saasprotection.com
@@ -55168,13 +55169,13 @@ sdna.gr
 se-platform.com
 se-video.com
 se.com
-seaart.ai
 seagate.com
 search-redirect.com
 search-start.org
 searchenginejournal.com
 searchengineland.com
 searchspring.io
+seasonvar.ru
 seattletimes.com
 sebrae.com.br
 sec.gov
@@ -55234,6 +55235,7 @@ sendinblue.com
 sendsay.ru
 sengokuixa.jp
 senior.com.br
+senkodns.net
 sensic.net
 sentinelone.com
 sentinelone.net
@@ -55424,7 +55426,6 @@ sixt.com
 sjtu.edu.cn
 sjv.io
 skai.gr
-skcrtxr.com
 skechers.com
 skelbiu.lt
 sketchfab.com
@@ -55440,7 +55441,6 @@ skroutz.gr
 sky.com
 sky.com.br
 sky.it
-skybridge.click
 skycdn.it
 skyhigh.cloud
 skylark.co.jp
@@ -55553,6 +55553,7 @@ solarwinds.com
 solides.com.br
 solitaired.com
 solitairegrandharvest.com
+solodeportes.com.ar
 solopornoitaliani.xxx
 soluti.com.br
 sonarsource.com
@@ -55728,7 +55729,6 @@ starmakerstudios.com
 startappservice.com
 startech.com.bd
 startribune.com
-starzmanga.com
 staseraintv.com
 stat.ripe.net
 statcounter.com
@@ -56148,6 +56148,7 @@ theonion.com
 thepaper.cn
 thepioneerwoman.com
 thepiratebay.org
+theplanet.com
 theplatform.com
 thepoizon.ru
 theporndude.com
@@ -56249,6 +56250,7 @@ timeout.com
 timeshighereducation.com
 timesofisrael.com
 timesonline.co.uk
+timestables.com
 timewall.io
 timeweb.ru
 timotxt.com
@@ -56460,6 +56462,7 @@ tubegalore.com
 tubemogul.com
 tubepussy.org
 tubesafari.com
+tubev.sex
 tubi.io
 tubi.video
 tubidy.cool
@@ -56500,6 +56503,7 @@ tv2.no
 tv3.lt
 tv9telugu.com
 tvazteca.com
+tvguia.es
 tvinteractive.tv
 tvmon1.com
 tvn24.pl
@@ -56990,7 +56994,6 @@ vkusvill.ru
 vkvideo-cdn.ru
 vkvideo.ru
 vlr.gg
-vlxx.phd
 vmailru.net
 vmware.com
 vnexpress.net
@@ -57061,7 +57064,6 @@ wa.me
 wac-dc-msedge.net
 wac-msedge.net
 waipu.tv
-wakuhyfeserucu.com
 wal-mart.com
 walesonline.co.uk
 walgreens.com
@@ -57199,6 +57201,7 @@ wikicv.org
 wikidata.org
 wikidot.com
 wikihow.com
+wikiloc.com
 wikimapia.org
 wikimedia.org
 wikipedia.com
@@ -57227,6 +57230,7 @@ windowsupdate.com
 windstream.net
 windy.com
 winner.bet
+winner.rw
 wipo.int
 wired.co.uk
 wired.com
@@ -57444,10 +57448,7 @@ xn--mgbkt9eckr.net
 xn--ngstr-lra8j.com
 xn--pckua2a7gp15o89zb.com
 xnalgas.com
-xnhau.cab
-xnhau.city
 xnhau.foo
-xnhau.free
 xnhau.pub
 xnxtt.com
 xnxx-aflam.com
@@ -57551,6 +57552,7 @@ yeastar.com
 yellowblue.io
 yellowpages.ca
 yelp.com
+yenibeygir.com
 yenicaggazetesi.com
 yesplay.bet
 yesporn.vip
