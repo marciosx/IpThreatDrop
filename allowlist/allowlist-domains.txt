@@ -39,6 +39,7 @@
 1rx.io
 1tv.ru
 1und1.de
+1win.com
 1wtz.com
 20min.ch
 20minutes.fr
@@ -78,6 +79,7 @@
 360totalsecurity.com
 360yield.com
 365scores.com
+37games.com
 3bmeteo.com
 3ds.com
 3gppnetwork.org
@@ -111,11 +113,8 @@
 5movierulz.academy
 5movierulz.delivery
 5movierulz.directory
-5movierulz.fitness
-5movierulz.forex
 5movierulz.green
 5movierulz.recipes
-5movierulz.solutions
 5movierulz.works
 69shuba.com
 69shuba.tw
@@ -833,7 +832,6 @@ atcpulsa.net
 atera.com
 aternity.com
 aternos.org
-atg.se
 athemes.com
 athena.io
 athenahealth.com
@@ -848,11 +846,9 @@ atom.com
 atomex.net
 atomile.com
 atptour.com
-atsenergo.ru
 att-idns.net
 att.com
 att.net
-attdns.com
 attentivemobile.com
 attheraces.com
 attn.tv
@@ -1755,7 +1751,6 @@ cbl.gov.ly
 cbp.gov
 cbr.com
 cbr.ru
-cbre.com
 cbrpay.ru
 cbs.com
 cbsivideo.com
@@ -1821,6 +1816,7 @@ cengage.com
 censor.net
 census.gov
 centene.com
+centertel.pl
 centinel-analytica.com
 centos.org
 centraldasapostas.net
@@ -2093,6 +2089,7 @@ comdirect.de
 cometchat.io
 comfrt.com
 comfy.ua
+comic-walker.com
 comix.to
 commonlit.org
 commscope.com
@@ -2303,6 +2300,7 @@ cv666.net
 cve.org
 cvent.com
 cvs.com
+cvut.cz
 cwa.gov.tw
 cwi.nl
 cxense.com
@@ -2414,6 +2412,7 @@ deepl-cdn.com
 deepl.com
 deepmind.google
 deepseek.com
+deere.co
 deere.com
 deezer.com
 def.br
@@ -2570,6 +2569,7 @@ dm.de
 dmac-solutions.net
 dmca.com
 dmcdn.net
+dmitriy-mevedev-tor.top
 dmm.co.jp
 dmm.com
 dmoz.org
@@ -2645,7 +2645,6 @@ domain.com
 domain.com.au
 domaincontrol.com
 domaindetails.com
-domainnamedns.com
 domaintools.com
 dome9.com
 domedns.net
@@ -2694,14 +2693,12 @@ dpbossnet.me
 dpbosssattamatka.com
 dpbossss.com
 dpbossss.net
-dpbosssss.mobi
 dpbossx.net
 dpdns.org
 dpreview.com
 dr.dk
 draftkings.com
 dramaboxdb.com
-drcedirect.com
 dreame.tech
 dreamhost.com
 dreammail.jp
@@ -2758,6 +2755,7 @@ dxc.com
 dyingbirds.com
 dyn.com
 dynadot.com
+dynamic-m.com
 dynamics.com
 dynamicyield.com
 dynatrace.com
@@ -2862,6 +2860,7 @@ education.ne.jp
 eduvulcan.pl
 edx.org
 eenadu.net
+eeoc.gov
 eepurl.com
 eeroup.com
 eeroupdate.com
@@ -2909,6 +2908,7 @@ elmundo.es
 elo.com.br
 eloqua.com
 elpais.com
+elpalaciodehierro.com
 elperiodico.com
 elsevier.com
 elstc.co
@@ -2916,6 +2916,7 @@ elster.de
 eltiempo.com
 eltiempo.es
 eluniversal.com.mx
+elvebredd.com
 emag.ro
 emailvision.net
 emaktab.uz
@@ -3233,6 +3234,7 @@ fgov.be
 fgv.br
 ficbook.net
 fidelity.com
+fieldlabeling.com
 fifa.com
 figma.com
 fikfap.com
@@ -3249,13 +3251,10 @@ filmmakinesi.to
 filmstarts.de
 filmweb.pl
 filmyfly.army
-filmyfly.bingo
 filmyfly.broker
 filmyfly.care
 filmyfly.church
 filmyfly.family
-filmyfly.sale
-filmyzilla70.com
 filmyzilla74.com
 filmyzilla76.com
 finalfantasyxiv.com
@@ -3335,7 +3334,6 @@ floxis.tech
 fluig.com
 flurry.com
 flvcdn.net
-flysleep.cn
 fmkorea.com
 fmt-stream.com
 fn-pz.com
@@ -3543,7 +3541,6 @@ gamewith.jp
 gamifyspace.com
 gaming-sdk.com
 gamma.app
-gammaplatform.com
 gamoshi.io
 ganamosbet.net
 ganamosonline.com
@@ -3868,6 +3865,7 @@ google.ru
 google.se
 google.sk
 google.sn
+google.sr
 google.tm
 google.tt
 google.us
@@ -4073,7 +4071,6 @@ healthcare.gov
 healthline.com
 healthychildren.org
 heap-api.com
-heapanalytics.com
 hearstapps.com
 hearstnetworks.com
 heart.org
@@ -4163,7 +4160,6 @@ hltv.org
 hm.com
 hobbylobby.com
 hochi.news
-hofgarten-heiligenhafen.de
 hola.com
 hola.org
 hollywoodbets.net
@@ -4245,10 +4241,10 @@ hs-banner.com
 hs-scripts.com
 hsadspixel.net
 hscollectedforms.net
+hse.de
 hse.gov.uk
 hse.ru
 hsforms.com
-hsforms.net
 hsselite.com
 hstgr.cloud
 hstgr.net
@@ -4421,6 +4417,7 @@ ilovepdf.com
 ilrestodelcarlino.it
 ilsole24ore.com
 iltalehti.fi
+ilya-melnikov.ru
 im-apps.net
 imagefap.com
 imagemagick.com
@@ -4547,7 +4544,6 @@ insee.fr
 insidehighered.com
 insider.com
 insightexpressai.com
-insops.net
 inss.gov.br
 insta-stories-viewer.com
 insta360.com
@@ -4906,6 +4902,7 @@ ketchcdn.com
 ketchjs.com
 keydelivery.mediaservices.windows.net
 kff.org
+kfintech.com
 kgirls.net
 kgns1.com
 kgns3.com
@@ -4987,7 +4984,6 @@ kompas.com
 kompoz2.com
 konami.com
 konami.net
-konghq.com
 konicaminolta.com
 kontur.ru
 kooora.com
@@ -5063,6 +5059,7 @@ ky.gov
 kyivstar.ua
 kyocera.com
 kyoto-u.ac.jp
+kytira.cc
 kzhi.tech
 l-tike.com
 l.ink
@@ -5081,7 +5078,6 @@ lagged.com
 lahuashanbx.com
 lalamasa.mobi
 lamoda.ru
-lamu.club
 lanacion.com.ar
 lanazione.it
 land.gov.bd
@@ -5126,7 +5122,6 @@ leaktube.net
 learncbse.in
 learnings.ai
 learnosity.com
-leavenworth-net.com
 leboncoin.fr
 lectio.dk
 lector-mangas.lat
@@ -5137,6 +5132,7 @@ ledger.com
 leeds.ac.uk
 leetcode.com
 lefigaro.fr
+lefties.com
 leg.br
 legacy.com
 legalzoom.com
@@ -5209,6 +5205,7 @@ lichess.org
 lider.cl
 lidl.com
 lidl.de
+lidl.es
 liebertpub.com
 liebherr.com
 life360.com
@@ -5226,6 +5223,7 @@ likee.video
 likeevideo.ru
 lilithgame.com
 lilly.com
+limitlesstcg.com
 lin.ee
 lindependant.fr
 line-apps.com
@@ -5234,6 +5232,7 @@ line.me
 linear.app
 linenshorts.ru
 linewize.net
+linguee.com
 link.me
 linkedin.com
 linkmake.in
@@ -5460,8 +5459,10 @@ manga18.club
 mangabuff.ru
 mangadex.org
 mangafire.to
+mangafreak.me
 mangago.me
 mangakakalot.gg
+mangalib.me
 mangalik.net
 mangatown.com
 mangavyvy.com
@@ -5762,6 +5763,7 @@ mintmanga.com
 minutemedia-prebid.com
 mioffice.cn
 miraheze.org
+mirakl.net
 miro.com
 mirror.aarnet.edu.au
 mirror.co.uk
@@ -5825,6 +5827,7 @@ mn.gov
 mncdn.com
 mo.co
 mo.gov
+mob.com
 mobalytics.gg
 mobcup.fm
 mobile-tracker-free.com
@@ -5891,6 +5894,7 @@ moodle.org
 mookie1.com
 moomoo.com
 moonactive.net
+moonpay.com
 moonton.com
 mooo.com
 moovitapp.com
@@ -5920,10 +5924,8 @@ moviespage.xyz
 moviessda.com
 movieswood.cloud
 movieweb.com
-moviezda.com
 moviezda.me
 moviezda.net
-moviezwap.best
 moviezwap.codes
 moz.com
 mozgcp.net
@@ -6394,6 +6396,7 @@ novelfull.com
 novell.com
 novelphoenix.com
 novelpia.com
+novelping.com
 novelupdates.com
 novinhabucetuda.com
 novinky.cz
@@ -6593,7 +6596,6 @@ oneclient.sfx.ms
 onedio.com
 onedrive.com
 onefootball.com
-oneidrive.org
 oneindia.com
 onelink.me
 onelogin.com
@@ -7798,7 +7800,6 @@ sattadpbossmatka.com
 sattakalyanmatka.net
 sattamatka.email
 sattamatkajodi.com
-sattamatkajodi.net
 sattamatkano1.me
 saveclip.app
 savefrom.co.id
@@ -7867,6 +7868,7 @@ screenconnect.com
 screener.in
 screenrant.com
 scribd.com
+scribdassets.com
 scribehow.com
 script.ac
 scryfall.com
@@ -8255,7 +8257,6 @@ soinluck.com
 sojern.com
 sokmil.com
 solana.com
-solaredge.com
 solarwinds.com
 solides.com.br
 solitaired.com
@@ -8494,7 +8495,6 @@ streamable.com
 streaming.mediaservices.windows.net
 streamlabs.com
 streamrail.com
-streamrizz.com
 streamtheworld.com
 stretchoid.com
 strip2.co
@@ -8608,6 +8608,7 @@ sync.com
 syncingbridge.com
 syncthing.net
 syndicatedsearch.goog
+syndigo.com
 synology.com
 synology.me
 syosetu.com
@@ -9095,6 +9096,7 @@ trendyol.com
 trenitalia.com
 trezor.io
 tribalfusion.com
+tribuneindia.com
 trilltrill.jp
 trimble.com
 trip.com
@@ -9455,6 +9457,7 @@ upi.com
 uplynk.com
 upm.es
 upmusics.com
+upravel.com
 ups.com
 upsdc.gov.in
 upskirt.tv
@@ -9497,7 +9500,6 @@ usercentrics.eu
 usercontent.goog
 usercontent.microsoft
 userede.com.br
-userpilot.io
 userreport.com
 usersporn.com
 usertrust.com
@@ -9594,6 +9596,7 @@ verizon.net
 verizonwireless.com
 verkada-lan.com
 verkada.com
+vertbaudet.fr
 vervegroup.cloud
 vervegroupinc.net
 very.co.uk
@@ -9630,10 +9633,8 @@ videoxx.com
 videy.co
 vidio.com
 vidiq.com
-vidkud.com
 vidmate-official.com
 vidmateapp.com
-vidmonstr.com
 vidoomy.com
 vidssave.com
 vidverto.io
@@ -9723,7 +9724,6 @@ volcgtm.com
 volcmcdn3.com
 volkskrant.nl
 volkswagen.de
-voltaxam.com
 volvocars.com
 vonedge.com
 voodoo-gaming.io
@@ -10129,7 +10129,6 @@ xhsocial.com
 xhspot.com
 xhstream.com
 xhtotal.com
-xhtv.live
 xhwebsite.com
 xhwide.com
 xhzone.live
@@ -10177,6 +10176,7 @@ xp.com.br
 xpaja.net
 xpi.com.br
 xpinvestimentos.com.br
+xporn.tv
 xs4all.nl
 xserver.jp
 xskt.com.vn
@@ -10248,7 +10248,6 @@ yaoiscan.com
 yapigames.com
 yaplakal.com
 yastatic.net
-yasyadong02.tv
 yasyadong03.tv
 yasyadong04.tv
 yccdn.ru
