@@ -8,7 +8,7 @@
   "duracao_seg": 124.7,
   "duracao_hms": "00:02:04",
   "tempos_seg": {
-    "coleta": 175.9,
+    "coleta": 199.4,
     "transferencia": 0.0,
     "allowlist": 14.7,
     "upload": 0.3,
@@ -16,7 +16,7 @@
     "agregacao": 73.1
   },
   "memoria_pico_mb": 2592.0,
-  "config_sha256": "1b6eec623a1d7b414bffeeb6f0bcffbf0e80ac4df5b50101d743a809569b581e",
+  "config_sha256": "9f0af7fc760b50747b9508b64e49ae7b04c91ebec825be1f3f831be0782cc165",
   "linhas_arquivo": 218878,
   "linhas_anteriores": 218843,
   "entradas_novas": 116,
