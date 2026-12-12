@@ -1,48 +1,48 @@
-IpThreatDrop v5.7.5 - resumo da compilação
-Compilado em 12/12/2026 11:36:38 (123.0 s)
+IpThreatDrop v5.8.0 - resumo da compilação
+Compilado em 12/12/2026 17:02:03 (112.1 s)
 
-IPs ativos      : 2.036.499  (alto 561.743 | médio 411.936 | baixo 1.062.820)
-  IPv4 / IPv6   : 2.036.499 / 0
-Domínios ativos : 1.233.847  (malicious 998.551, ads 187.160, phishing 150.414, c2 497)
-Hashes ativos   : 883.534
+IPs ativos      : 1.141.484  (alto 513.995 | médio 141.411 | baixo 486.078)
+  IPv4 / IPv6   : 1.141.484 / 0
+Domínios ativos : 293.951  (malicious 152.240, phishing 149.937, ads 93.808, c2 415)
+Hashes ativos   : 864.458
 
-Allowlist       : barrou 49.401 itens | mantidos bloqueados (abuso) 3.108 | CIDR recortados 1.029 | CIDR grandes descartados 4.825
-Limpeza         : coletado 6.312.728 | duplicados 2.104.622 | únicos 4.208.106 | inválidos 15.110
+Allowlist       : barrou 39.676 itens | mantidos bloqueados (abuso) 3.108 | CIDR recortados 1.030 | CIDR grandes descartados 9
+Limpeza         : coletado 4.449.275 | duplicados 2.109.697 | únicos 2.339.578 | inválidos 17.181
 
 Saídas
 nome                      tipo         entradas   mudança  teto
-ipv4-high                 ip            420.615      +487  -
-ipv4-medium               ip            395.793      -119  -
-ipv4-high-medium          ip            799.937      +361  -
-ipv4-low                  ip            685.302      +119  -
+ipv4-high                 ip            389.851    -30764  -
+ipv4-medium               ip            395.793        +0  -
+ipv4-high-medium          ip            799.937        +0  -
+ipv4-low                  ip            871.536   +186234  -
 ipv6-high                 ip                  0        +0  -
 ipv6-all                  ip                  0        +0  -
-domains-high              domain         18.464        +0  -
+domains-high              domain         29.572    +11108  -
 domains-malicious         domain        998.551        +0  -
-domains-phishing          domain        150.414        +0  -
-domains-c2                domain            497      -696  -
+domains-phishing          domain        149.937      -477  -
+domains-c2                domain            415       -82  -
 domains-ads               domain        187.160        +0  -
 adguard-ads               domain        188.444        +0  -
 domains-all               domain      1.233.847        +0  -
-fortinet-domains          domain         78.282        +0  110.000
-adguard-domains           domain         78.282        +0  250.000
-allow-ipthreatdrop        ip             16.701       +20  -
+fortinet-domains          domain         93.021    +14739  110.000
+adguard-domains           domain         93.021    +14739  250.000
+allow-ipthreatdrop        ip             14.431     -2270  -
 hashes-fortinet           hash          140.000        +0  140.000
 hashes-top                hash           15.000        +0  15.000
-iptreatdrop-final         ip            223.371      +144  300.000
+iptreatdrop-final         ip            223.444       +73  300.000
 hash-top-m-dio            hash          140.000        +0  140.000
 
 Principais fontes (valores exclusivos)
 fonte                                 únicas     total  peso
-Lobsec SHA256                        752.062   752.970  3 -> 2.4
-AlienVault OTX · Domínios            744.966   752.530  2 -> 1.61
-IpInsightsBlocklist                  285.208   673.002  1 -> 1.05
-GitHub · juergen2025sys/NETSHIEL     272.318   273.964  1 -> 0.79
-GitHub · romainmarcoux/malicious     205.024   300.000  3 -> 2.86
-BlackShield malicious IPs            186.599   276.437  2 -> 1.79
-NETSHIELD;Active IP Blacklist –      174.013   462.641  1 -> 1.08
-StopForumSpam;Forum Spammer          129.632   166.005  1 -> 0.91
+Lobsec SHA256                        752.095   752.970  3 -> 2.4
+IpInsightsBlocklist                  279.502   669.003  1 -> 1.05
+BlackShield malicious IPs            186.656   276.437  2 -> 1.79
+Amit Malicious IP                     73.897   100.000  3 -> 2.56
+Phishing Army                         71.295   150.392  1 -> 1.05
+RomainMarcoux SHA256                  63.065    81.934  1 -> 0.92
+Threat Intelligence Feeds, mini       61.432   128.475  1 -> 1.05
+StevenBlack hosts                     58.593    87.678  1 -> 0.95
 
 Fontes com erro: URLhaus (domínios)
 
-Fontes redundantes: Spamhaus DROP v4 (100% em XFeeds alta confiança), Blocklist.de (all) (90% em IpInsightsBlocklist), CINS Army (99% em NETSHIELD;Active IP Blacklist – Score ≥65), Emerging Threats compromised (100% em GitHub · romainmarcoux/malicious-outgoing-ip/full-outgoing-ip-aa.txt), GreenSnow (95% em NETSHIELD;Active IP Blacklist – Score ≥65), Binary Defense banlist (100% em GitHub · romainmarcoux/malicious-outgoing-ip/full-outgoing-ip-aa.txt), IPsum nível 3+ (100% em IpInsightsBlocklist), OpenPhish (97% em Phishing Army), 40k Outbound (98% em IpInsightsBlocklist), AbuseIPDB blacklist (98% em IpInsightsBlocklist), Blocklist.de bots (97% em Blocklist.de (all)), Blocklist.de bruteforce (98% em Blocklist.de (all)), BlocklistDeStrongIps (99% em Data-Shield IPv4), Cyber Crime Osint (99% em botnet-filter), Data-Shield IPv4 (99% em IpInsightsBlocklist), Emerging Threats Block IPs (98% em Ziyadnz), Mhearsh threat-intel IPs (99% em IpInsightsBlocklist), MyIP.ms;Web bot IPs (100% em IpInsightsBlocklist), OffSeq Mirage top10k (91% em IpInsightsBlocklist), OpenDBL Tor exit (97% em IpInsightsBlocklist), ThreatFox (hashes, API) (100% em AlienVault OTX · Hashes), ThreatFox IOC IPs (espelho) (100% em IpInsightsBlocklist), TweetFeed (semana) (98% em TweetFeed blocklist), stopforumspam_7d (97% em StopForumSpam;Forum Spammer)
+Fontes redundantes: Spamhaus DROP v4 (100% em Emerging Threats Block IPs), Blocklist.de (all) (98% em IpInsightsBlocklist), CINS Army (99% em IpInsightsBlocklist), Emerging Threats compromised (99% em GitHub · romainmarcoux/malicious-outgoing-ip/full-outgoing-ip-aa.txt), GreenSnow (96% em NETSHIELD;Active IP Blacklist – Score ≥65), Binary Defense banlist (100% em GitHub · romainmarcoux/malicious-outgoing-ip/full-outgoing-ip-aa.txt), IPsum nível 3+ (100% em IpInsightsBlocklist), OpenPhish (100% em Phishing Army), MalwareBazaar (hashes recentes, 48 h) (100% em RomainMarcoux SHA256), 40k Outbound (100% em GitHub · romainmarcoux/malicious-outgoing-ip/full-outgoing-ip-aa.txt), AbuseIPDB blacklist (98% em IpInsightsBlocklist), Blocklist.de bots (98% em Blocklist.de (all)), Blocklist.de bruteforce (98% em Blocklist.de (all)), BlocklistDeStrongIps (99% em Data-Shield IPv4), Cyber Crime Osint (99% em botnet-filter), Data-Shield IPv4 (99% em IpInsightsBlocklist), Emerging Threats Block IPs (98% em Ziyadnz), Mhearsh threat-intel IPs (98% em IpInsightsBlocklist), MyIP.ms;Web bot IPs (100% em IpInsightsBlocklist), OffSeq Mirage top10k (91% em IpInsightsBlocklist), OpenDBL Tor exit (97% em IpInsightsBlocklist), Stalkerware indicators (SHA-256) (100% em Lobsec SHA256), ThreatFox (hashes, API) (96% em AlienVault OTX · Hashes), ThreatFox IOC IPs (espelho) (100% em IpInsightsBlocklist), TweetFeed (semana) (97% em TweetFeed blocklist), TweetFeed SHA-256 (100% em TweetFeed IOCs (ano)), stopforumspam_7d (97% em StopForumSpam;Forum Spammer)
