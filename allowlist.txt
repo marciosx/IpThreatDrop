@@ -30,6 +30,7 @@
 1.178.64.0/24
 1.178.65.0/24
 1.178.72.0/21
+1.178.86.0/24
 1.178.88.0/24
 1.178.89.0/24
 1.178.90.0/24
@@ -5703,6 +5704,7 @@
 17.248.183.0/24
 17.248.184.0/21
 17.248.190.0/24
+17.248.195.0/24
 17.248.199.0/24
 17.248.201.0/24
 17.248.207.0/24
@@ -20164,6 +20166,7 @@
 64.40.143.0/24
 64.41.0.0/18
 64.52.107.0/24
+64.57.36.0/24
 64.57.182.0/24
 64.62.156.10/32
 64.62.156.11/32
@@ -35192,12 +35195,12 @@
 190.120.230.7/32
 191.0.128.0/17
 191.2.0.0/15
-191.22.71.54/32
 191.40.128.0/17
 191.44.128.0/17
 191.45.128.0/17
 191.46.0.0/15
 191.166.0.0/16
+191.211.135.11/32
 191.212.0.0/15
 191.216.128.0/17
 191.218.0.0/17
@@ -35402,6 +35405,7 @@
 192.173.113.0/24
 192.173.114.0/24
 192.173.115.0/24
+192.173.116.0/24
 192.173.126.0/24
 192.178.0.0/15
 192.189.197.0/24
@@ -44487,6 +44491,7 @@
 2607:fb10:73a0::/44
 2607:fb10:7401::/48
 2607:fb10:7410::/44
+2607:fb10:7422::/48
 2607:fb10:9020::/44
 2607:fb10:9021::/48
 2607:fb10:9022::/48
@@ -44843,6 +44848,7 @@
 2620:149:1205::/48
 2620:149:1206::/48
 2620:149:1207::/48
+2620:149:1208::/48
 2620:149:1209::/48
 2620:149:120a::/48
 2620:149:120b::/48
@@ -47396,6 +47402,7 @@
 2c0f:f248::/32
 2c0f:fb50::/32
 2c0f:fc00:b011::/48
+025qiche.com
 0lin.com
 0xrpc.io
 100.app
@@ -47511,9 +47518,13 @@
 5ch.io
 5movierulz.academy
 5movierulz.delivery
+5movierulz.dentist
+5movierulz.diamonds
 5movierulz.directory
 5movierulz.green
+5movierulz.holdings
 5movierulz.recipes
+5movierulz.supplies
 5movierulz.works
 69shuba.com
 69shuba.tw
@@ -48011,7 +48022,6 @@ angi.com
 aniagotuje.pl
 anichin.moe
 anikoto.cz
-anikototv.to
 animanch.com
 anime-sama.to
 animedekho.tv
@@ -48170,7 +48180,6 @@ arduino.cc
 arena.ai
 arena.net
 arenaplus.ph
-argenprop.com
 argentina.gob.ar
 argos.co.uk
 argotunnel.com
@@ -48353,7 +48362,6 @@ awsdns-12.co.uk
 awsdns-12.com
 awsdns-12.net
 awsdns-13.com
-awsdns-13.net
 awsdns-14.com
 awsdns-14.net
 awsdns-15.com
@@ -48465,6 +48473,7 @@ ay.delivery
 ay267.com
 ayhal.com
 aylanetworks.com
+aysgtj.com
 az24.vn
 azbyka.ru
 azcentral.com
@@ -48497,7 +48506,6 @@ b3.com.br
 b92.net
 babepedia.com
 babesource.com
-babu88q.com
 bac.com
 backblaze.com
 backblazeb2.com
@@ -48850,6 +48858,7 @@ booklive.jp
 bookmark.xxx
 bookmyshow.com
 bookshop.org
+booksy.com
 boomplaymusic.com
 boomtrain.com
 boosty.to
@@ -49122,7 +49131,6 @@ carnival.com
 carrefour.es
 carrefour.fr
 cars.com
-cars24.com
 carsensor.net
 cartacapital.com.br
 carvana.com
@@ -49151,7 +49159,6 @@ cbl.gov.ly
 cbp.gov
 cbr.com
 cbr.ru
-cbre.com
 cbrpay.ru
 cbs.com
 cbsivideo.com
@@ -49215,6 +49222,7 @@ ceneo.pl
 cengage.com
 censor.net
 census.gov
+census.gov.in
 centene.com
 centertel.pl
 centinel-analytica.com
@@ -49439,6 +49447,7 @@ cnn.io
 cnnamador.com
 cnnbrasil.com.br
 cnnindonesia.com
+cnr.cn
 cnr.it
 cnrs.fr
 cnstrc.com
@@ -49489,7 +49498,6 @@ comdirect.de
 cometchat.io
 comfrt.com
 comfy.ua
-comic-walker.com
 comix.to
 commonlit.org
 commscope.com
@@ -49725,7 +49733,6 @@ dagbladet.no
 dagospia.com
 daily.co.jp
 dailyinnovation.biz
-dailykos.com
 dailymail.co.uk
 dailymail.com
 dailymotion.com
@@ -50312,7 +50319,6 @@ elster.de
 eltiempo.com
 eltiempo.es
 eluniversal.com.mx
-elvebredd.com
 emag.ro
 emailvision.net
 emaktab.uz
@@ -50580,7 +50586,6 @@ fastlydns.net
 fastpanel.direct
 fastpic.org
 fastvideosave.net
-fastwebnet.it
 fatalmodel.com
 fattoincasadabenedetta.it
 fau.de
@@ -50632,6 +50637,7 @@ fieldlabeling.com
 fifa.com
 figma.com
 fikfap.com
+filecoster.com
 filedownload-csw-lenovo.com
 filesdl.top
 filesusr.com
@@ -50649,6 +50655,8 @@ filmyfly.broker
 filmyfly.care
 filmyfly.church
 filmyfly.family
+filmyfly.gift
+filmyfly.haus
 filmyzilla74.com
 filmyzilla76.com
 finalfantasyxiv.com
@@ -50728,6 +50736,7 @@ floxis.tech
 fluig.com
 flurry.com
 flvcdn.net
+fmb.la
 fmkorea.com
 fmt-stream.com
 fn-pz.com
@@ -50757,7 +50766,6 @@ foreflight.com
 foreignaffairs.com
 foreignpolicy.com
 forexfactory.com
-forgecdn.net
 formstack.com
 formula1.com
 forocoches.com
@@ -50846,6 +50854,7 @@ freshsexvideos.com
 freshworks.com
 freshworksapi.com
 frhiys.com
+friendscout24.com
 friv.com
 fronius.com
 frontapp.com
@@ -51024,7 +51033,6 @@ gerencianet.com.br
 gesetze-im-internet.de
 gestiondecuenta.com
 getadblock.com
-getbeamer.com
 getbootstrap.com
 getbynder.com
 getcomposer.org
@@ -51131,6 +51139,7 @@ go-mpulse.net
 go-vip.net
 go.com
 go.dev
+go.link
 go.microsoft.com
 go2cloud.org
 goal.com
@@ -51437,6 +51446,7 @@ harpersbazaar.com
 harvard.edu
 harvardhealth.org
 hashicorp.com
+hashnode.dev
 hasil.gov.my
 hasznaltauto.hu
 hatena.ne.jp
@@ -51757,7 +51767,6 @@ idealista.pt
 idealo.de
 ident.me
 identrust.com
-idlixku.com
 idnes.cz
 idnscloud.com
 idokep.hu
@@ -51773,7 +51782,6 @@ ietf.org
 ifconfig.co
 ifconfig.me
 ifeng.com
-ifilo.net
 ifit.com
 ifixit.com
 ifood.com.br
@@ -51914,6 +51922,7 @@ infomaniak.ch
 infomaniak.com
 infomart.co.jp
 infomoney.com.br
+infoq.com
 informationprotection.azure.com
 informationprotection.hosting.portal.azure.net
 informer.com
@@ -52097,7 +52106,6 @@ jamb.gov.ng
 jamfcloud.com
 jampp.com
 janeapp.com
-jang.com.pk
 janitorai.com
 jansatta.com
 japanet.co.jp
@@ -52402,7 +52410,6 @@ kremlin.ru
 kriesi.at
 krikya11.live
 krillion.io
-krisp.ai
 kroger.com
 krone.at
 krushmedia.com
@@ -52464,7 +52471,6 @@ kytira.cc
 kzhi.tech
 l-tike.com
 l.ink
-la.lv
 labanquepostale.fr
 labour.gov.za
 lachainemeteo.com
@@ -52623,7 +52629,6 @@ likee.video
 likeevideo.ru
 lilithgame.com
 lilly.com
-limitlesstcg.com
 lin.ee
 lindependant.fr
 line-apps.com
@@ -52867,7 +52872,6 @@ mangafreak.me
 mangago.me
 mangalib.me
 mangalik.net
-mangatown.com
 mangavyvy.com
 mango-office.ru
 mango.com
@@ -53116,7 +53120,6 @@ microsoftazuread-sso.com
 microsoftcasualgames.com
 microsoftonline-p.com
 microsoftonline.com
-microsoftonline.us
 microsoftpersonalcontent.com
 microsoftusercontent.com
 microworkers.com
@@ -53316,8 +53319,10 @@ movetv.com
 movie-box.co
 movieboxpro.app
 moviesda.ski
+moviesda36.com
 moviespage.xyz
 movieweb.com
+moviezda.co
 moviezda.me
 moviezda.net
 moviezwap.codes
@@ -53468,6 +53473,7 @@ mywellness.com
 myworkday.com
 myworkdayjobs.com
 mywot.com
+myxh.blog
 mzansipornvideos.com
 mzstatic.com
 n-able.com
@@ -53622,7 +53628,6 @@ news.com.au
 news18.com
 news24.com
 newsbeast.gr
-newsbomb.gr
 newsbreak.com
 newscientist.com
 newsday.com
@@ -53667,6 +53672,7 @@ ngic.com
 nginx.com
 nginx.org
 ngl.link
+ngrok-agent.com
 ngrok.com
 ngtv.io
 ngxcld.com
@@ -54169,6 +54175,7 @@ packagecloud.io
 packagist.org
 packzy.com
 pacloudflare.com
+paddle.com
 paddypower.com
 padlet.com
 paessler.com
@@ -54317,7 +54324,6 @@ php.net
 phpbb.com
 phpmyadmin.net
 phys.org
-physiology.org
 pi7.org
 piano.io
 piccoma.com
@@ -54388,6 +54394,7 @@ playfootball.games
 playground.ru
 playhop.com
 playinboss.com
+playinmatch88.com
 playlostark.com
 playmods.net
 plaync.com
@@ -54504,6 +54511,7 @@ posthog.com
 postimg.cc
 postman.com
 postrelease.com
+postscript.io
 powerapps.com
 powerautomate.com
 powerbi.com
@@ -54517,6 +54525,7 @@ pp.ru
 pp.ua
 pphosted.com
 ppomppu.co.kr
+pppaid.com
 pr.social
 practo.com
 pracuj.pl
@@ -54783,6 +54792,7 @@ rapidedge.io
 rapidgator.net
 rapidssl.com
 rappi.com.br
+rapt-i-i-1.net
 raptive.com
 rarlab.com
 raspberrypi.com
@@ -54801,7 +54811,6 @@ razerapi.com
 razersynapse.com
 razerzone.com
 razorpay.com
-rb.gy
 rbc.com
 rbc.ru
 rbstsystems.live
@@ -54810,7 +54819,6 @@ rd.com
 rdstation.com
 rdstation.com.br
 react.dev
-readingplus.com
 readli.net
 readthedocs.io
 readthedocs.org
@@ -54970,7 +54978,6 @@ roblox.com
 roblox.net
 robloxlabs.com
 roborock.com
-roboxquiz.com
 roche.com
 rochester.edu
 rocket-cdn.com
@@ -55196,7 +55203,6 @@ savefrom.co.id
 savefrom.net
 savvasrealize.com
 savvis.net
-sayouth.mobi
 sba.gov
 sbb.ch
 sbb.rs
@@ -55294,6 +55300,7 @@ sedoparking.com
 seedtag.com
 seek.com
 seekingalpha.com
+seel.com
 seesaa.net
 sef.sc.gov.br
 sefan.ru
@@ -55712,7 +55719,6 @@ specbench.org
 spectrum.com
 spectrum.net
 spectrumvoip.com
-speechify.com
 speedcurve.com
 speedostream1.com
 speedtest.net
@@ -55734,7 +55740,6 @@ spokeo.com
 sponichi.co.jp
 spoprod-a.akamaihd.net
 sporcle.com
-sport-express.ru
 sport-fm.gr
 sport.cz
 sport.de
@@ -55967,6 +55972,7 @@ susercontent.com
 sushida.net
 suspilne.media
 sussybaka.info
+sussybaka.online
 sussybaka.org
 sussybaka.store
 suumo.jp
@@ -56103,7 +56109,6 @@ tds.net
 teachable.com
 teacherease.com
 teacherspayteachers.com
-teachtci.com
 teads.tv
 tealiumiq.com
 teams.cloud.microsoft
@@ -56192,6 +56197,7 @@ test-cdn-kkk.com
 test-uz.ru
 test.com
 testbook.com
+testnav.com
 texas.gov
 tf1.fr
 tf1info.fr
@@ -56405,7 +56411,6 @@ togetter.com
 tohotheater.jp
 tokopedia.com
 tokubai.co.jp
-tokyo-sports.co.jp
 tokyo.lg.jp
 tokyodisneyresort.jp
 tokyomotion.net
@@ -56488,7 +56493,6 @@ trendyol.com
 trenitalia.com
 trezor.io
 tribalfusion.com
-tribuneindia.com
 trilltrill.jp
 trimble.com
 trip.com
@@ -56516,7 +56520,6 @@ trueconf.com
 trueconf.net
 truefitcorp.com
 truepeoplesearch.com
-truist.com
 trulia.com
 truoptik.com
 truper.com
@@ -56604,7 +56607,6 @@ tv2.no
 tv3.lt
 tv9telugu.com
 tvazteca.com
-tvguia.es
 tvinteractive.tv
 tvmon1.com
 tvn24.pl
@@ -56753,7 +56755,6 @@ umd.edu
 umeng.com
 umich.edu
 umingle.com
-umkaplay.ru
 umn.edu
 umontreal.ca
 umt.edu
@@ -56856,6 +56857,7 @@ upravel.com
 ups.com
 upsdc.gov.in
 upskirt.tv
+upstart.com
 uptimerobot.com
 uptodown.com
 uptune.ir
@@ -56874,6 +56876,7 @@ us.com
 us.org
 usa.gov
 usaa.com
+usablenet.com
 usask.ca
 usatoday.com
 usbank.com
@@ -56885,7 +56888,6 @@ usda.gov
 useinsider.com
 usel.pro
 usembassy.gov
-usemessages.com
 usenix.org
 userapi.com
 usercentrics.eu
@@ -56942,7 +56944,6 @@ v0cdn.net
 va.gov
 vagas.com.br
 vagrantup.com
-valmo.in
 value-domain.com
 valve.net
 valvesoftware.com
@@ -57233,6 +57234,7 @@ web.dev
 web.nhk
 webaim.org
 webassign.net
+webasterix.com
 webcontentassessor.com
 webdav.org
 webdramaturkey2.com
@@ -57310,7 +57312,6 @@ wikidata.org
 wikidot.com
 wikihow.com
 wikiloc.com
-wikimapia.org
 wikimedia.org
 wikipedia.com
 wikipedia.org
@@ -57520,8 +57521,11 @@ xhcdn.com
 xhco.live
 xhfanclub.com
 xhfuck.com
+xhit.life
+xhmedia.today
 xhmediacdn.com
 xhname.com
+xhonline.live
 xhopen.com
 xhorno.com
 xhplus.live
@@ -57532,6 +57536,7 @@ xhstream.com
 xhtotal.com
 xhwebsite.com
 xhwide.com
+xhworks.live
 xhzone.life
 xhzone.live
 xi-rutor.top
@@ -57557,6 +57562,7 @@ xn--mgbkt9eckr.net
 xn--ngstr-lra8j.com
 xn--pckua2a7gp15o89zb.com
 xnhau.foo
+xnhau.pink
 xnhau.pub
 xnxtt.com
 xnxx-aflam.com
