@@ -383,6 +383,7 @@ afun.mx
 agenciatributaria.gob.es
 agenteimmobiliare.info
 agenziaentrate.gov.it
+ageverif.com
 agkn.com
 agoda.com
 agones.gr
@@ -818,7 +819,7 @@ asm.org
 asos.com
 asp.net
 aspnetcdn.com
-asriran.com
+assemblee-nationale.fr
 assets-yammer.com
 assetsconfigcdn.org
 assoass.com
@@ -897,6 +898,7 @@ auvik.com
 av-th.io
 av19t.com
 av380.net
+avada.io
 avaeduc.com.br
 avast.com
 avcdn.net
@@ -931,14 +933,12 @@ aws.com
 aws.dev
 awsapprunner.com
 awsdns-00.com
-awsdns-00.net
 awsdns-01.com
 awsdns-02.com
 awsdns-02.net
 awsdns-03.com
 awsdns-03.net
 awsdns-04.com
-awsdns-04.net
 awsdns-05.com
 awsdns-05.net
 awsdns-06.com
@@ -1012,7 +1012,6 @@ awsdns-43.com
 awsdns-43.net
 awsdns-44.com
 awsdns-44.net
-awsdns-45.co.uk
 awsdns-45.com
 awsdns-45.net
 awsdns-46.com
@@ -1148,6 +1147,7 @@ bankofamerica.com
 bankofengland.co.uk
 bankrate.com
 banrisul.com.br
+bantubet.co.ao
 banvenez.com
 baomoi.com
 barchart.com
@@ -1182,7 +1182,6 @@ bbc.com
 bbcgoodfood.com
 bbci.co.uk
 bblaa.com
-bbox.fr
 bbtec.net
 bbva.mx
 bc.edu
@@ -1229,6 +1228,7 @@ berlin.de
 berliner-zeitung.de
 besoccer.com
 best-hit.tv
+bestbuy.ca
 bestbuy.com
 besthindiporn.com
 bestjavporn.com
@@ -2138,7 +2138,6 @@ controlid.com.br
 controlup.com
 convenia.com.br
 convertexperiments.com
-convertkit.com
 conviva.com
 cookieadmin.net
 cookiebot.com
@@ -2153,6 +2152,7 @@ cootlogix.com
 copart.com
 cope.es
 copernicus.eu
+copernicus.org
 copilot.com
 coppel.com
 copper6.com
@@ -2364,9 +2364,9 @@ davivienda.com
 dawn.com
 daycoval.com.br
 dayforcehcm.com
-dayunlinks.cn
 dazn.com
 db.com
+dba.dk
 dbankcdn.cn
 dbankcdn.com
 dbankcloud.asia
@@ -2428,6 +2428,7 @@ delhivery.com
 delicious.com
 delish.com
 delishkitchen.tv
+delivrfy.cloud
 dell.com
 delltechnologies.com
 deloitte.com
@@ -2484,6 +2485,7 @@ dhnet.be
 dhs.gov
 di.se
 diabetes.org
+dialmyapp.com
 diamond.jp
 dian.gov.co
 dianomi.com
@@ -2638,7 +2640,6 @@ dol.gov
 dola.com
 dolynkcloud.com
 domain.com
-domain.com.au
 domaincontrol.com
 domaindetails.com
 domaintools.com
@@ -2725,6 +2726,7 @@ druva.com
 drweb.com
 dssedge.com
 dssott.com
+dtag.de
 dtdc.com
 dtignite.com
 dto.jp
@@ -2766,6 +2768,7 @@ dzeninfra.ru
 dzexams.com
 dziennik.pl
 e-hentai.org
+e-i.com
 e-jumbo.gr
 e-msedge.net
 e-planning.net
@@ -2796,7 +2799,6 @@ easytrader.ir
 eater.com
 eatingwell.com
 eaton.com
-eba.gov.tr
 ebay.ca
 ebay.co.uk
 ebay.com
@@ -2808,6 +2810,7 @@ ebaycdn.net
 ebayimg.com
 ebaystatic.com
 ebc.com.br
+ebird.org
 ebsco.com
 ebscohost.com
 ec-lyon.fr
@@ -3112,6 +3115,7 @@ f-secure.com
 f-sos.net
 f2pool.com
 f5.com
+f6.security
 f66bb40e63ff29fa38e44455664927a3.com
 f95zone.to
 faa.gov
@@ -3303,7 +3307,6 @@ flashscore.es
 flashscore.fr
 flashscore.gr
 flashscore.mobi
-flashscore.ninja
 flashscore.pe
 flashscore.pl
 flashscore.ro
@@ -3333,6 +3336,7 @@ floxis.tech
 fluig.com
 flurry.com
 flvcdn.net
+fmb.la
 fmkorea.com
 fmt-stream.com
 fn-pz.com
@@ -3570,7 +3574,6 @@ garudalinux.org
 gasipedibexide.com
 gate.shop
 gatech.edu
-gauthmath.com
 gaymaletube.com
 gayporntube.com
 gays-cruising.com
@@ -3701,6 +3704,7 @@ glassdoor.com
 glbimg.com
 glddns.com
 gldn.net
+glean.com
 glip.com
 global-e.com
 global.fujitsu
@@ -4021,7 +4025,6 @@ hadronid.net
 hai8g.com
 hakunaymatata.com
 hal.science
-halodoc.com
 hamyar.me
 handelsblatt.com
 handle.net
@@ -4203,7 +4206,6 @@ hosteurope.de
 hostgator.com
 hostgator.com.br
 hostgator.mx
-hostifi.com
 hostinger.com
 hostingersite.com
 hostingradio.ru
@@ -4319,7 +4321,6 @@ iamwebbing.com
 iana.org
 iastate.edu
 iata.org
-iau.ir
 ib-game.jp
 ibb.co
 ibiblio.org
@@ -5189,7 +5190,6 @@ lgtvcommon.com
 lgtviot.com
 lgtvsdp.com
 liadm.com
-libbyapp.com
 libbyshelf.com
 liberation.fr
 libero.it
@@ -5581,7 +5581,6 @@ mediago.io
 mediagotechnology.com
 mediamarkt.de
 mediamelon.com
-mediaplex.com
 mediarithmics.com
 mediaset.it
 mediatek.com
@@ -5747,6 +5746,7 @@ milliyet.com.tr
 mimecast.com
 mindbodyonline.com
 mindbox.ru
+mine.nu
 minecraft-services.net
 minecraft.net
 minecraftservices.com
@@ -5763,7 +5763,6 @@ mintmanga.com
 minutemedia-prebid.com
 mioffice.cn
 miraheze.org
-mirakl.net
 miro.com
 mirror.aarnet.edu.au
 mirror.co.uk
@@ -5893,6 +5892,7 @@ moodle.org
 mookie1.com
 moomoo.com
 moonactive.net
+moonpay.com
 moonton.com
 mooo.com
 moovitapp.com
@@ -5962,13 +5962,13 @@ msftstatic.com
 msi.com
 msidentity.com
 msk.ru
+msn.cn
 msn.com
 msnbc.com
 msocdn.com
 msport.com
 msu.edu
 msu.ru
-mtb.com
 mtch.com
 mtgglobals.com
 mts.ru
@@ -5988,7 +5988,6 @@ muscache.com
 muse.ai
 museagent.com
 musescore.com
-musical.ly
 musicaldown.com
 musicdel.ir
 musics-fa.com
@@ -6160,6 +6159,7 @@ nebo.mobi
 nefes.com.tr
 nefisyemektarifleri.com
 neilpatel.com
+neimanmarcus.com
 nejm.org
 nekopoi.care
 nel.goog
@@ -6426,7 +6426,6 @@ ntnu.no
 ntp-fireos.com
 ntp.br
 ntp.org
-ntp.org.cn
 ntppool.org
 ntt.net
 ntu.edu.tw
@@ -6472,7 +6471,6 @@ o365weve.com
 oab.org.br
 oaed.gr
 oaistatic.com
-oaistatsig.com
 oaiusercontent.com
 oantagonista.com.br
 oasisnet.app
@@ -6578,6 +6576,7 @@ ondemand.com
 ondigitalocean.app
 ondigitalocean.com
 ondisk.co.kr
+one.audi
 one.com
 one.one
 one.one.one.one
@@ -6640,7 +6639,6 @@ openssl.org
 openstreetmap.org
 opensuse.org
 opentable.com
-opentext.com
 openvpn.net
 openwall.com
 openweathermap.org
@@ -7224,6 +7222,7 @@ public-dns.info
 public-trust.com
 publicnode.com
 publicrecordsapi.com
+publitas.com
 pubmatic.com
 pubmnet.com
 pubnative.net
@@ -7376,6 +7375,7 @@ rakuten-card.co.jp
 rakuten-sec.co.jp
 rakuten.co.jp
 rakuten.com
+rakuten.tv
 rambler.ru
 rand.org
 rapid7.com
@@ -8108,6 +8108,7 @@ sina.com.cn
 sinaedge.com
 sinaimg.cn
 sinajs.cn
+sinch.com
 singaporeair.com
 singular.net
 sinoptik.bg
@@ -8462,7 +8463,6 @@ stickyadstv.com
 stihi.ru
 stingray.com
 stipepay.com
-stirileprotv.ro
 stlouisfed.org
 stockx.com
 stoiximan.gr
@@ -8585,7 +8585,6 @@ swiftkey.com
 swiftycdn.net
 swiggy.com
 swishapps.ai
-swisscom.ch
 swissinfo.ch
 swr.de
 swrve.com
@@ -8597,6 +8596,7 @@ symantecliveupdate.com
 symcb.com
 symcd.com
 symfony.com
+sympla.com.br
 sync.com
 syncingbridge.com
 syncthing.net
@@ -8628,7 +8628,6 @@ tabelog.com
 tableau.com
 tabletcaptiveportal.com
 tabletki.ua
-tabnak.ir
 taboola.com
 taboolanews.com
 tabor.ru
@@ -8960,6 +8959,7 @@ timesonline.co.uk
 timestables.com
 timewall.io
 timeweb.ru
+timmehosting.de
 timotxt.com
 tinder.com
 tinkercad.com
@@ -8983,7 +8983,6 @@ tld-servers.ru
 tlivecdn.com
 tlivepush.com
 tlivesdk.com
-tlivesource.com
 tm-azurefd.net
 tmall.com
 tmdb.org
@@ -9017,6 +9016,7 @@ tomsguide.com
 tomshardware.com
 tomtom.com
 toolmatrix.plus
+toomics.com
 toongod.org
 topdns.com
 topdns.me
@@ -9259,7 +9259,6 @@ uba.ar
 ubc.ca
 uber.com
 ubereats.com
-uberinternal.com
 ubi.com
 ubiquiti.com
 ubisoft.com
@@ -9704,7 +9703,6 @@ vnexpress.net
 vnsextop1.com
 vntsm.com
 voanews.com
-vocabulary.com
 vodafone-ip.de
 vodafone.com
 vodafone.de
@@ -10433,6 +10431,7 @@ zougla.gr
 zozo.jp
 zpath.net
 zpatwo.net
+zproxy.org
 zscaler.com
 zscaler.net
 zscalerthree.net
