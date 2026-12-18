@@ -81,6 +81,7 @@
 360totalsecurity.com
 360yield.com
 365scores.com
+37games.com
 3bmeteo.com
 3ds.com
 3gppnetwork.org
@@ -123,6 +124,7 @@
 5movierulz.recipes
 5movierulz.supplies
 5movierulz.works
+66lottery.vip
 69shuba.com
 69shuba.tw
 6sc.co
@@ -362,7 +364,6 @@ aeolservice.es
 aepd.es
 aeroflot.ru
 aetna.com
-aexp.com
 af.mil
 afafb.com
 affec.tv
@@ -648,6 +649,7 @@ anses.gob.ar
 ansible.com
 answers.com
 antarvasna3.com
+antena3.com
 antena3.ro
 anthropic.com
 anticheatexpert.com
@@ -961,7 +963,6 @@ awsdns-13.com
 awsdns-14.com
 awsdns-15.com
 awsdns-16.com
-awsdns-16.net
 awsdns-17.com
 awsdns-18.com
 awsdns-18.net
@@ -1008,11 +1009,9 @@ awsdns-42.com
 awsdns-42.net
 awsdns-43.co.uk
 awsdns-43.com
-awsdns-43.net
 awsdns-44.com
 awsdns-44.net
 awsdns-45.com
-awsdns-45.net
 awsdns-46.com
 awsdns-47.com
 awsdns-47.net
@@ -1086,6 +1085,7 @@ azurefd.net
 azuregov-dns.us
 azurerms.com
 azureserv.com
+azurestaticapps.net
 b-cdn.net
 b-msedge.net
 b2c.com
@@ -1181,6 +1181,7 @@ bbc.com
 bbcgoodfood.com
 bbci.co.uk
 bblaa.com
+bbox.fr
 bbtec.net
 bbva.mx
 bc.edu
@@ -1222,6 +1223,7 @@ belluna.jp
 benesse.ne.jp
 bentley.com
 benzinga.com
+bere.al
 berkeley.edu
 berlin.de
 berliner-zeitung.de
@@ -1239,7 +1241,6 @@ bet9ja.com
 betano.bet.ar
 betano.pe
 betanosports.com
-betcity.ru
 betclic.ci
 betflag.it
 bethesda.net
@@ -1649,6 +1650,7 @@ caddyserver.com
 cadenaser.com
 cadent.com
 caesars.com
+caf.fr
 cafe24.com
 cafebazaar.ir
 cafef.vn
@@ -1721,7 +1723,6 @@ carrefour.es
 carrefour.fr
 cars.com
 carsensor.net
-cartacapital.com.br
 carvana.com
 carview.co.jp
 carwale.com
@@ -2211,7 +2212,6 @@ credit-agricole.fr
 creditkarma.com
 creditmutuel.fr
 credly.com
-cretaforce.gr
 crex.com
 cri.cn
 cribl.cloud
@@ -2363,7 +2363,6 @@ daycoval.com.br
 dayforcehcm.com
 dazn.com
 db.com
-dba.dk
 dbankcdn.cn
 dbankcdn.com
 dbankcloud.asia
@@ -2721,6 +2720,7 @@ drugs.com
 drupal.org
 druva.com
 drweb.com
+dsp-redirect.com
 dssedge.com
 dssott.com
 dtag.de
@@ -2971,6 +2971,7 @@ epicgamescdn.com
 epichosted.com
 episerver.net
 epluscdn.com
+epoq.de
 eporner.com
 eprocure.gov.bd
 epson.com
@@ -3517,6 +3518,7 @@ gaana.com
 gacvpn.site
 gaijin.net
 gaijinent.com
+gajukogyxywahu.com
 gala.de
 gala.fr
 galaxy-cdn.com
@@ -3653,6 +3655,7 @@ ggpht.com
 ghanaweb.com
 ghcr.io
 ghe.com
+ghost.io
 ghost.org
 ghostery.com
 ghostery.net
@@ -3701,7 +3704,6 @@ glassdoor.com
 glbimg.com
 glddns.com
 gldn.net
-glean.com
 glip.com
 global-e.com
 global.fujitsu
@@ -4209,6 +4211,7 @@ hostnet.nl
 hostpoint.ch
 hot-sex-tube.com
 hotebonytube.com
+hotelkit.net
 hotels.com
 hotjar.com
 hotjar.io
@@ -4217,7 +4220,6 @@ hotmart.com
 hotnews.ro
 hotpepper.jp
 hotpic.cc
-hotpic2.cc
 hotpornphotos.com
 hotstar.com
 hottopic.com
@@ -4257,7 +4259,6 @@ hstgr.net
 html-load.cc
 html-load.com
 html5up.net
-htsc.com
 httpbin.org
 httpwg.org
 htzq.com.cn
@@ -4283,6 +4284,7 @@ huffingtonpost.com
 huffpost.com
 hugedomains.com
 huggingface.co
+huk-coburg.cloud
 hulu.com
 humblebundle.com
 humeysha.com
@@ -4370,7 +4372,6 @@ iea.org
 ieee.org
 iefimerida.gr
 ielove.jp
-iesdev.com
 ietf.org
 ifconfig.co
 ifconfig.me
@@ -4608,7 +4609,6 @@ ip-api.com
 ip.sb
 ipapi.co
 ipcc.ch
-ipcheckerapi.com
 ipecho.net
 ipify.org
 ipinfo.io
@@ -5082,7 +5082,6 @@ lalamasa.mobi
 lamoda.ru
 lamu.club
 lanacion.com.ar
-lanazione.it
 land.gov.bd
 landingsite.ai
 languagetoolplus.com
@@ -5195,6 +5194,7 @@ libguides.com
 libp2p.direct
 libpng.org
 libramemoria.com
+library.link
 librarything.com
 libreoffice.org
 librus.pl
@@ -5423,6 +5423,7 @@ magalu.com
 magazineluiza.com.br
 magerta.ir
 magicbricks.com
+magicline.com
 magnific.com
 magnit.ru
 magnite.com
@@ -5747,7 +5748,6 @@ mine.nu
 minecraft-services.net
 minecraft.net
 minecraftservices.com
-minecraftskins.com
 minhngoc.net.vn
 miniclip.com
 miniclippt.com
@@ -5835,7 +5835,6 @@ mobilefuse.com
 mobilegamestats.com
 mobileiron.com
 mobilelegends.com
-mobilevikings.be
 mobilexh.live
 mobilityware.com
 mobirise.com
@@ -6394,6 +6393,7 @@ novinhabucetuda.com
 novinky.cz
 novosti.rs
 nownodes.io
+nowtv.com
 nowtv.com.tr
 npci.org.in
 npmjs.com
@@ -6698,7 +6698,6 @@ ospserver.net
 osu.edu
 osym.gov.tr
 otakudesu.blog
-otempo.com.br
 otenet.gr
 otieu.com
 otm-r.com
@@ -6916,6 +6915,7 @@ php.net
 phpbb.com
 phpmyadmin.net
 phys.org
+pi-asp.de
 pi7.org
 piano.io
 piccoma.com
@@ -6971,6 +6971,7 @@ planetminecraft.com
 planetwin365.it
 planfix.ru
 platform.linkedin.com
+platformsh.site
 platinmods.com
 platorelay.com
 plausible.io
@@ -7498,6 +7499,7 @@ restream-media.net
 resultadofacil.com.br
 reuters.com
 revcontent.com
+revenuecat-static.com
 revenuecat.com
 reverb.com
 reverbnation.com
@@ -7572,7 +7574,6 @@ roche.com
 rochester.edu
 rocket-cdn.com
 rockstargames.com
-rockwellautomation.com
 rockylinux.org
 roeye.com
 roeyecdn.com
@@ -7615,7 +7616,6 @@ rozmusic.com
 rp-online.de
 rp.pl
 rpi.edu
-rpp.pe
 rqtrk.eu
 rr.com
 rrbapply.gov.in
@@ -7647,7 +7647,6 @@ rtl.nl
 rtmark.net
 rtve.es
 rtvslo.si
-ru.actor
 ru.com
 rubiconproject.com
 rubika.ir
@@ -7898,7 +7897,6 @@ sedoparking.com
 seedtag.com
 seek.com
 seekingalpha.com
-seel.com
 seesaa.net
 sef.sc.gov.br
 sefan.ru
@@ -7931,6 +7929,7 @@ sendbird.com
 senderscore.com
 sendgrid.com
 sendgrid.net
+sendibm1.com
 sendinblue.com
 sendsay.ru
 sengokuixa.jp
@@ -8006,6 +8005,7 @@ sfile.co
 sfmc-content.com
 sfmc-marketing.com
 sfndns.cn
+sform.ru
 sfr.fr
 sfr.net
 sfu.ca
@@ -8166,7 +8166,6 @@ slackb.com
 slashdot.org
 slate.com
 sleepfoundation.org
-sleepnumber.com
 sleepycat.com
 slickdeals.net
 slideshare.net
@@ -8219,7 +8218,6 @@ snaptube.com
 sndcdn.com
 sng.link
 sniffies.com
-snigelweb.com
 snooguts.net
 snopes.com
 snowflake.app
@@ -8234,7 +8232,6 @@ soccervital.com
 soccerway.com
 socdm.com
 socialmediagirls.com
-socure.io
 sodexobeneficios.com.br
 sodimac.cl
 sofascore.com
@@ -8314,6 +8311,7 @@ sparteo.com
 spb.ru
 spbycdn.com
 spdns.de
+spdns.org
 speakerdeck.com
 spec.org
 specbench.org
@@ -8358,6 +8356,7 @@ sports.kz
 sports.ru
 sportschau.de
 sportskeeda.com
+sportsplus.ph
 sportybet.co.za
 sportybet.com
 sporx.com
@@ -8733,6 +8732,7 @@ tedms.com
 teenxy.com
 teepublic.com
 tektorg.ru
+telangana.gov.in
 telcel.com
 telecid.ru
 telecinco.es
@@ -8743,7 +8743,6 @@ telefonica.com.br
 telefonica.de
 telegra.ph
 telegraaf.nl
-telegraf.rs
 telegram.com
 telegram.me
 telegram.org
@@ -8908,6 +8907,7 @@ thriftbooks.com
 thrtle.com
 thscore5.com
 thscore99.com
+thumbtack.com
 thunderbird.net
 thuvienphapluat.vn
 ti.com
@@ -9019,6 +9019,7 @@ tomshardware.com
 tomtom.com
 toolmatrix.plus
 toomics.com
+toon-y.com
 toongod.org
 topdns.com
 topdns.me
@@ -9060,6 +9061,7 @@ tradeinn.com
 tradingeconomics.com
 tradingview.com
 tradplusad.com
+trafficjunky.com
 trafficjunky.net
 tranche.finance
 tranplanet.com
@@ -9156,7 +9158,6 @@ tu-berlin.de
 tu-chemnitz.de
 tu-darmstadt.de
 tu-dresden.de
-tuasaude.com
 tube8.com
 tube8.fr
 tubegalore.com
@@ -9239,6 +9240,7 @@ twtrdns.net
 twword.com
 txlivecdn.com
 txnhh.com
+tybacogytygogi.com
 tycsports.com
 tynt.com
 typeform.com
@@ -9310,7 +9312,6 @@ uga.edu
 ugent.be
 ugnas.com
 ugr.es
-ugtelset.ru
 uh.edu
 uhc.com
 ui-dns.com
@@ -9453,6 +9454,7 @@ upravel.com
 ups.com
 upsdc.gov.in
 upskirt.tv
+upstart.com
 uptimerobot.com
 uptodown.com
 uptune.ir
@@ -9648,6 +9650,7 @@ vinted.de
 vinted.es
 vinted.fr
 vinted.it
+vinted.lt
 vinted.nl
 vinted.pl
 violity.com
@@ -9755,11 +9758,9 @@ vulture.com
 vungle.com
 vvidonline.com
 vwg-connect.com
-vwgroup.com
 vzwwo.com
 w-x.co
 w.org
-w2rt6byl5nf1opmc-a.com
 w3.org
 w3schools.com
 w4nkr.com
