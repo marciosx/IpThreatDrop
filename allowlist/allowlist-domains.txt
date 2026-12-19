@@ -124,7 +124,6 @@
 5movierulz.recipes
 5movierulz.supplies
 5movierulz.works
-66lottery.vip
 69shuba.com
 69shuba.tw
 6sc.co
@@ -951,7 +950,6 @@ awsdns-08.com
 awsdns-08.net
 awsdns-09.co.uk
 awsdns-09.com
-awsdns-09.net
 awsdns-10.com
 awsdns-10.net
 awsdns-11.com
@@ -1163,6 +1161,7 @@ basspro.com
 bassthalk.com
 bata.com
 batch.com
+bathandbodyworks.com
 battle.net
 battlemetrics.com
 battlenet.com
@@ -1285,7 +1284,6 @@ biblegateway.com
 biblehub.com
 bibliaonline.com.br
 bibliocommons.com
-bid.cars
 bidderstack.com
 bidease.com
 bidmachine.io
@@ -1316,7 +1314,6 @@ bilicdn1.com
 bilimclass.kz
 bilivideo.com
 billboard.com
-billengaz.net
 binance.com
 binance.info
 bing-pe.com
@@ -1589,7 +1586,6 @@ but.fr
 buumal.com
 buydomains.com
 buyee.jp
-buyhatke.com
 buymeacoffee.com
 buzzarab.com
 buzzfeed.com
@@ -1802,6 +1798,7 @@ cdnvideo.network
 cdnvideo.ru
 cdnwidget.com
 cdprojektred.com
+ce.cn
 cell.com
 cellphones.com.vn
 celsius.com
@@ -1911,6 +1908,7 @@ cimanow.cc
 cimpress.io
 cimri.com
 cinemahq.app
+cinemark.com
 cio.com
 cisa.gov
 cisco.com
@@ -1919,6 +1917,7 @@ cisf.gov.in
 citapreviadnie.es
 citex.info
 citi.com
+citigroup.com
 citrix.com
 citrixonline.com
 citrixworkspacesapi.net
@@ -2399,6 +2398,7 @@ decathlon.in
 decathlon.it
 deccanherald.com
 decipherinc.com
+decodo.com
 decolar.com
 dedeman.ro
 deepin.org
@@ -2723,11 +2723,11 @@ drweb.com
 dsp-redirect.com
 dssedge.com
 dssott.com
+dstat.li
 dtag.de
 dtdc.com
 dtignite.com
 dto.jp
-dtscdn.com
 dtscout.com
 dtvce.com
 dual-s-dc-msedge.net
@@ -3206,6 +3206,7 @@ fcinter1908.it
 fcomet.com
 fda.gov
 fdating.com
+fdic.gov
 fdj.fr
 fdown.net
 fdownloader.net
@@ -3287,6 +3288,7 @@ fischipedia.org
 fitbit.com
 fitgirl-repacks.site
 fiu.edu
+five64dmv.com
 fivecdm.com
 fivem.net
 fiverr.com
@@ -3790,6 +3792,7 @@ google.ca
 google.ch
 google.cl
 google.cn
+google.co.ao
 google.co.bw
 google.co.id
 google.co.il
@@ -3936,7 +3939,6 @@ granola.ai
 grapee.jp
 graph.microsoft.com
 graph.windows.net
-grass.io
 gravatar.com
 gravitational.io
 gree-apps.net
@@ -4393,6 +4395,7 @@ iherb.com
 ihg.com
 ihk.de
 ihrhls.com
+iii.com
 iiko.it
 iinet.net.au
 iionads.com
@@ -4532,6 +4535,7 @@ ingresso.com
 inkscape.org
 inkuai.com
 inleed.net
+inmarsat.com
 inmobi-choice.io
 inmobi.com
 inmobicdn.net
@@ -4875,6 +4879,7 @@ kaspersky-labs.com
 kaspersky.com
 kaspi.kz
 kasserver.com
+katorsex.me
 kaufland.de
 kavak.com
 kayak.com
@@ -5031,7 +5036,6 @@ kugou.com
 kugou.net
 kuiniuca.com
 kuleuven.be
-kulichki.net
 kumanga.com
 kunlunaq.com
 kunluncan.com
@@ -5676,7 +5680,7 @@ metoffice.gov.uk
 metro.co.uk
 metroopinion.com
 metropoles.com
-meusitehostgator.com.br
+mevblocker.io
 mexc.com
 mext.go.jp
 mfadsrvr.com
@@ -5974,7 +5978,6 @@ mtu.ru
 mtv.com
 mudah.my
 mufg.jp
-muji.com
 mulewosizeseha.com
 mullvad.net
 multiscreensite.com
@@ -6391,7 +6394,6 @@ novelping.com
 novelupdates.com
 novinhabucetuda.com
 novinky.cz
-novosti.rs
 nownodes.io
 nowtv.com
 nowtv.com.tr
@@ -6622,6 +6624,7 @@ opaque.net
 open-meteo.com
 open.ac.uk
 openai.com
+openart.ai
 opencode.ai
 opendns.com
 openedition.org
@@ -6671,6 +6674,7 @@ orange.com
 orange.es
 orange.fr
 orange.mg
+orange.pl
 orangelogic.com
 oray.com
 orcid.org
@@ -7159,7 +7163,6 @@ prmutv.co
 prnewswire.com
 pro-market.net
 procore.com
-procyclingstats.com
 prodigygame.com
 prodoctorov.ru
 prodregistryv2.org
@@ -7471,6 +7474,7 @@ relateiq.com
 relevant-digital.com
 reliancedigital.in
 reliefweb.int
+remax.com
 remitly.com
 remotepc.com
 remotewd.com
@@ -7508,6 +7512,7 @@ revjet.com
 revolut.com
 revolve.com
 revparts.net
+rewe.de
 rexporn.sex
 reyrey.net
 rezka.ag
@@ -7798,7 +7803,6 @@ savefrom.co.id
 savefrom.net
 savvasrealize.com
 savvis.net
-sayouth.mobi
 sba.gov
 sbb.ch
 sbb.rs
@@ -8356,7 +8360,6 @@ sports.kz
 sports.ru
 sportschau.de
 sportskeeda.com
-sportsplus.ph
 sportybet.co.za
 sportybet.com
 sporx.com
@@ -8486,7 +8489,6 @@ streamabc.link
 streamable.com
 streaming.mediaservices.windows.net
 streamlabs.com
-streamrail.com
 streamtheworld.com
 strip2.co
 stripchat.com
@@ -8737,7 +8739,6 @@ telcel.com
 telecid.ru
 telecinco.es
 telecomitalia.it
-telecomsvc.com
 telefonica.com
 telefonica.com.br
 telefonica.de
@@ -8922,7 +8923,6 @@ ticktick.com
 tidal.com
 tiempo.com
 tiendanube.com
-tiermaker.com
 tik.porn
 tiket.com
 tiktok-minis.us
@@ -9174,7 +9174,6 @@ tudelft.nl
 tudogostoso.com.br
 tue.nl
 tufts.edu
-tui.co.uk
 tujugada.com.ar
 tukif.porn
 tukrd.com
@@ -9207,7 +9206,6 @@ tv2.dk
 tv2.no
 tv9telugu.com
 tvazteca.com
-tvguia.es
 tvinteractive.tv
 tvmon1.com
 tvn24.pl
@@ -9324,6 +9322,7 @@ uidai.gov.in
 uidapi.com
 uio.no
 uiowa.edu
+uipath.com
 uisp.com
 uitm.edu.my
 uiuc.edu
@@ -9405,7 +9404,6 @@ unioneeu.com
 unipd.it
 uniqlo.com
 unirioja.es
-unisa.ac.za
 unisoc.com
 unisys.com
 united-domains.de
@@ -9417,6 +9415,7 @@ unity3dusercontent.com
 universityofcalifornia.edu
 univie.ac.at
 uniview.com
+univision.com
 unixtools.org
 unl.edu
 unm.edu
@@ -9602,7 +9601,6 @@ vesselfinder.com
 vestiairecollective.com
 vesync.com
 vewd.com
-vfsglobal.com
 vg.no
 vhlcentral.com
 vhx.tv
@@ -9758,6 +9756,7 @@ vulture.com
 vungle.com
 vvidonline.com
 vwg-connect.com
+vwgroup.com
 vzwwo.com
 w-x.co
 w.org
@@ -9896,6 +9895,7 @@ whitenw.net
 whitepages.com
 whiterabbitpress.com
 who.int
+wholefoodsmarket.com
 whoop.com
 wi.gov
 widen.net
@@ -10332,6 +10332,7 @@ zabbix.com
 zadn.vn
 zaiim.com
 zalan.do
+zalando.be
 zalando.de
 zalando.es
 zalando.fr
@@ -10401,7 +10402,6 @@ zillow.com
 zillowstatic.com
 zimbra.com
 zimperium.com
-zing.vn
 ziprecruiter.com
 zlib.net
 zmaal.net
