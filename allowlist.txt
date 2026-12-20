@@ -30,6 +30,7 @@
 1.178.64.0/24
 1.178.65.0/24
 1.178.72.0/21
+1.178.86.0/24
 1.178.88.0/24
 1.178.89.0/24
 1.178.90.0/24
@@ -5058,6 +5059,7 @@
 17.91.184.0/21
 17.91.200.0/21
 17.91.208.0/21
+17.91.224.0/21
 17.91.232.0/21
 17.91.248.0/22
 17.91.252.0/22
@@ -22501,6 +22503,7 @@
 78.14.116.0/23
 78.14.149.0/25
 78.14.176.0/22
+78.15.26.0/23
 78.46.190.63/32
 78.46.215.1/32
 78.47.98.55/32
@@ -32011,6 +32014,7 @@
 165.125.54.0/24
 165.125.55.0/24
 165.125.56.0/24
+165.125.58.0/24
 165.130.88.0/21
 165.130.253.0/24
 165.193.73.41/32
@@ -33167,6 +33171,7 @@
 180.163.57.0/25
 180.163.57.128/26
 182.24.0.0/14
+182.24.66.0/23
 182.28.0.0/16
 182.29.0.0/16
 182.30.0.0/16
@@ -44627,6 +44632,12 @@
 2a01:b740:13e6::/48
 2a01:b740:1400::/48
 2a01:b740:1600::/48
+2a01:b740:2408::/48
+2a01:b740:2409::/48
+2a01:b740:240e::/48
+2a01:b740:240f::/48
+2a01:b740:2604::/48
+2a01:b740:2607::/48
 2a01:b740:6000::/48
 2a01:b740:6004::/48
 2a01:b740:6008::/48
@@ -44641,7 +44652,6 @@
 2a01:b740:6100::/44
 2a01:b740:6f00::/48
 2a01:b747::/32
-2a01:b747:186::/48
 2a01:b747:1cc::/48
 2a01:b747:428::/48
 2a01:b747:429::/48
@@ -46903,6 +46913,7 @@ adotmob.com
 adp.com
 adp.com.br
 adplay.ru
+adprime.com
 adriver.ru
 adroll.com
 adrta.com
@@ -47565,7 +47576,6 @@ awsdns-30.net
 awsdns-31.com
 awsdns-32.com
 awsdns-33.com
-awsdns-33.net
 awsdns-34.com
 awsdns-34.net
 awsdns-35.com
@@ -47722,7 +47732,6 @@ bankofamerica.com
 bankofengland.co.uk
 bankrate.com
 banrisul.com.br
-bantubet.co.ao
 banvenez.com
 baomoi.com
 barchart.com
@@ -47879,7 +47888,6 @@ bigcommerce.com
 biglobe.ne.jp
 bigo.sg
 bigolive.tv
-bigpond.net.au
 bigthink.com
 bihar.gov.in
 bikedekho.com
@@ -48110,6 +48118,7 @@ brown.edu
 browser-intake-datadoghq.com
 browser-intake-datadoghq.eu
 browser-intake-us5-datadoghq.com
+browserleaks.net
 browserleaks.org
 browsiprod.com
 bs2.com
@@ -48721,6 +48730,7 @@ cookielaw.org
 cookieyes.com
 cookpad.com
 cool18.com
+coolblue.nl
 coolmathgames.com
 coolrom.com
 cootlogix.com
@@ -49517,6 +49527,7 @@ enacdn.net
 encyclopedia.com
 endeavouros.com
 eneba.com
+enerbank.com
 energy-ua.info
 energy.gov
 energystar.gov
@@ -49714,7 +49725,6 @@ falabella.com
 falabella.com.co
 falabella.com.pe
 falconnet.app
-famethemes.com
 familyclub.jp
 familysearch.org
 famosas.lat
@@ -50219,6 +50229,7 @@ getcomposer.org
 getdropbox.com
 getepic.com
 getgo.com
+getiantem.org
 getjobber.com
 getnet.com.br
 getpocket.com
@@ -50358,7 +50369,6 @@ goodreturns.in
 goodrx.com
 google-analytics.com
 google.ae
-google.am
 google.at
 google.az
 google.be
@@ -50436,8 +50446,6 @@ google.hr
 google.hu
 google.ie
 google.it
-google.jo
-google.kz
 google.lt
 google.lv
 google.mn
@@ -50491,7 +50499,6 @@ gotoassist.com
 gotomeeting.com
 gotoresolve.com
 gotowebinar.com
-gouv.qc.ca
 gov.br
 gov.uz
 govdelivery.com
@@ -50518,7 +50525,6 @@ grapee.jp
 graph.microsoft.com
 graph.windows.net
 gravatar.com
-gravitational.io
 gree-apps.net
 gree-pf.net
 gree.jp
@@ -51316,7 +51322,6 @@ jecontacte.com
 jedolo.com
 jenkins.io
 jennymovies.com
-jetbrains.ai
 jetbrains.com
 jetpunk.com
 jeuxvideo.com
@@ -51457,7 +51462,6 @@ kaspersky-labs.com
 kaspersky.com
 kaspi.kz
 kasserver.com
-katorsex.me
 kaufland.de
 kavak.com
 kayak.com
@@ -51543,9 +51547,11 @@ klaviyodns.com
 klaviyomail.com
 kleinanzeigen.de
 kleinisd.net
+klerk.ru
 klevu.com
 klickpin.com
 klikbca.com
+kling.ai
 klingai.com
 klix.ba
 klook.com
@@ -51914,6 +51920,7 @@ logitechg.com
 logmein.com
 loigiaihay.com
 loilonote.app
+lojasrenner.com.br
 lokalise.com
 lokmat.com
 loksatta.com
@@ -52305,6 +52312,7 @@ midasplayer.cloud
 midea.com.cn
 midilibre.fr
 midjourney.com
+migoo.ai
 mihanwebhost.com
 mihoyo.com
 miibeian.gov.cn
@@ -52417,6 +52425,7 @@ mobilefuse.com
 mobilegamestats.com
 mobileiron.com
 mobilelegends.com
+mobilevikings.be
 mobilexh.live
 mobilityware.com
 mobirise.com
@@ -52567,6 +52576,7 @@ muscache.com
 muse.ai
 museagent.com
 musescore.com
+musical.ly
 musicaldown.com
 musicdel.ir
 musics-fa.com
@@ -53058,7 +53068,7 @@ oath.cloud
 oath.com
 obihai.com
 obilet.com
-oborozukp.vip
+obozrevatel.com
 obramat.es
 observeit.net
 observer.com
@@ -53313,7 +53323,6 @@ over-blog.com
 overdrive.com
 overheid.nl
 overleaf.com
-overseashost.ru
 overwolf.com
 ovh.com
 ovh.net
@@ -53448,7 +53457,6 @@ pdscrb.com
 peacocktv.com
 pearson-intl.com
 pearson.com
-pearsonprd.tech
 peatix.com
 pem-teads.tv
 pemsrv.com
@@ -53988,6 +53996,7 @@ rbc.ua
 rbstsystems.live
 rbxcdn.com
 rd.com
+rdap.org
 rdstation.com
 rdstation.com.br
 react.dev
@@ -54318,6 +54327,7 @@ samqaicongen.com
 samr.gov.cn
 samsara.com
 samsclub.com
+samsung-gamelauncher.com
 samsung.com
 samsungacr.com
 samsungads.com
@@ -54410,6 +54420,7 @@ scdn.co
 scene7.com
 sch.gr
 sched.com
+scheels.com
 schema.org
 schneevonmorgen.com
 schneider-electric.com
@@ -55185,6 +55196,7 @@ syndicatedsearch.goog
 syndigo.com
 synology.com
 synology.me
+synthesia.io
 syosetu.com
 syosetu.org
 syr.edu
@@ -55257,6 +55269,7 @@ tass.ru
 tatasteel.co.in
 tate.org.uk
 taw-bio.ir
+tawitter.com
 tawk.to
 tax.gov.ir
 taxssp.com
@@ -55597,7 +55610,6 @@ tomshardware.com
 tomtom.com
 toolmatrix.plus
 toomics.com
-toon-y.com
 toongod.org
 topdns.com
 topdns.me
@@ -55671,6 +55683,7 @@ trendyol.com
 trenitalia.com
 trezor.io
 tribalfusion.com
+trie-electronic.com
 trilltrill.jp
 trimble.com
 trip.com
@@ -55756,7 +55769,6 @@ tujugada.com.ar
 tukif.porn
 tukrd.com
 tum.de
-tuma.jp
 tumadouga.jp
 tumbex.com
 tunein.com
@@ -55835,7 +55847,6 @@ uakinogo.io
 ualberta.ca
 uasd.edu.do
 ub.edu
-uba.ar
 ubc.ca
 uber.com
 ubereats.com
@@ -55848,7 +55859,6 @@ ubs.com
 ubuntu.com
 uc-share.com
 uc.cn
-uc.pt
 ucalgary.ca
 ucar.edu
 ucdavis.edu
@@ -55888,6 +55898,7 @@ uga.edu
 ugent.be
 ugnas.com
 ugr.es
+ugtelset.ru
 uh.edu
 uhc.com
 ui-dns.com
@@ -56299,6 +56310,7 @@ volkskrant.nl
 volkswagen.de
 volvocars.com
 vonedge.com
+voodoo-adn.com
 voodoo-gaming.io
 voodoo-tech.io
 vorwerk-digital.com
@@ -56334,7 +56346,6 @@ vulture.com
 vungle.com
 vvidonline.com
 vwg-connect.com
-vwgroup.com
 vzwwo.com
 w-x.co
 w.org
@@ -56764,7 +56775,6 @@ xskt.com.vn
 xsmn.mobi
 xsrv.jp
 xsuboo.com
-xswcloud.com
 xtracloud.cn
 xtracloud.net
 xumo.com
@@ -56996,7 +57006,6 @@ zonatmo.org
 zone-turf.fr
 zoneedit.com
 zoom.com
-zoom.earth
 zoom.us
 zoomgov.com
 zoominfo.com
