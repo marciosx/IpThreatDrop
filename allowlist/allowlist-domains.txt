@@ -249,6 +249,7 @@ activity.windows.com
 activtrak.net
 actu.fr
 acuityplatform.com
+acuityscheduling.com
 ad-contents.jp
 ad-delivery.net
 ad-score.com
@@ -1036,7 +1037,6 @@ awsdns-58.com
 awsdns-59.com
 awsdns-59.net
 awsdns-60.com
-awsdns-60.net
 awsdns-61.com
 awsdns-61.net
 awsdns-62.com
@@ -1083,7 +1083,6 @@ azurefd.net
 azuregov-dns.us
 azurerms.com
 azureserv.com
-azurestaticapps.net
 b-cdn.net
 b-msedge.net
 b2c.com
@@ -1223,6 +1222,7 @@ benesse.ne.jp
 bentley.com
 benzinga.com
 bere.al
+bergfex.at
 berkeley.edu
 berlin.de
 berliner-zeitung.de
@@ -1462,6 +1462,7 @@ boston.com
 bostonglobe.com
 boticario.com.br
 botinok.porn
+botslab.com
 boulanger.com
 bounceexchange.com
 bouncex.net
@@ -1534,6 +1535,7 @@ browser-intake-datadoghq.eu
 browser-intake-us5-datadoghq.com
 browserleaks.net
 browserleaks.org
+browserstack.com
 browsiprod.com
 bs2.com
 bsclink.cn
@@ -1557,6 +1559,7 @@ btttag.com
 bu.edu
 bucetaflix.com
 buchstaben.com
+buddyns.com
 budgetair.com
 buffalo.edu
 buffer.com
@@ -1777,7 +1780,6 @@ cdn20.com
 cdn20.info
 cdn77.icu
 cdn77.org
-cdnbasket.net
 cdnbuild.net
 cdnga.net
 cdngslb.com
@@ -1811,7 +1813,6 @@ cengage.com
 censor.net
 census.gov
 census.gov.in
-centene.com
 centertel.pl
 centinel-analytica.com
 centos.org
@@ -1919,7 +1920,6 @@ cisf.gov.in
 citapreviadnie.es
 citex.info
 citi.com
-citigroup.com
 citrix.com
 citrixonline.com
 citrixworkspacesapi.net
@@ -2004,7 +2004,6 @@ cloudhub.io
 cloudinary.com
 cloudlinks.cn
 cloudns.net
-cloudrc.ru
 cloudscdn.net
 cloudsink.net
 cloudsmith.io
@@ -2363,6 +2362,7 @@ davivienda.com
 dawn.com
 daycoval.com.br
 dayforcehcm.com
+dayunlinks.cn
 dazn.com
 db.com
 dbankcdn.cn
@@ -2393,6 +2393,7 @@ deakin.edu.au
 dealer.com
 dealerinspire.com
 deavita.com
+debenhams.com
 debian.net
 debian.org
 decathlon.es
@@ -2472,7 +2473,6 @@ dexcom.com
 dexscreener.com
 dezeen.com
 dfn.de
-dfn.nl
 dg-datenschutz.de
 dgps.support.microsoft.com
 dhgate.com
@@ -2755,7 +2755,6 @@ dynamic-m.com
 dynamics.com
 dynamicyield.com
 dynatrace.com
-dyndns.com
 dyndns.info
 dyndns.org
 dyndns.tv
@@ -3082,6 +3081,7 @@ example.org
 exblog.jp
 excite.co.jp
 exelator.com
+exeter.ac.uk
 exhentai.org
 exitgames.com
 exitlag.net
@@ -3124,7 +3124,6 @@ faa.gov
 faberlic.com
 fabguys.com
 fabswingers.com
-fabulous.com
 facebook-hardware.com
 facebook.com
 facebook.net
@@ -3169,6 +3168,7 @@ farlightgames.com
 farming-simulator.com
 farpost.ru
 fas.org
+fashionnova.com
 fast.com
 fastcgi.com
 fastclick.net
@@ -3272,6 +3272,7 @@ findlaw.com
 findmykids.org
 fineartamerica.com
 finn.no
+finnair.com
 finra.org
 firebasedatabase.app
 firebaseio.com
@@ -3353,7 +3354,6 @@ fojik.com
 fojik.site
 fon.bet
 fontawesome.com
-fonts.net
 foodandwine.com
 foodnetwork.com
 fool.com
@@ -4115,6 +4115,7 @@ hetzner.com
 heute.at
 hextom.com
 hexun.com
+heygen.com
 heylink.me
 heytapdl.com
 heytapdownload.com
@@ -4175,6 +4176,7 @@ home.pl
 homeadvisor.com
 homecenter.com.co
 homeconnecthca.com
+homedepot.ca
 homedepot.com
 homegate.ch
 homeip.net
@@ -4260,7 +4262,6 @@ html-load.com
 html5up.net
 httpbin.org
 httpwg.org
-htzq.com.cn
 hu-berlin.de
 hu.net
 huangguoai.com
@@ -4625,7 +4626,6 @@ ipv4only.arpa
 ipwho.is
 ipxserve.com
 iq.com
-iqair.com
 iqiyi.com
 iqm.com
 irancell.ir
@@ -4637,6 +4637,7 @@ irecommend.ru
 irishtimes.com
 irna.ir
 iroh.link
+irosig.io
 irs.gov
 is.fi
 isaidub.green
@@ -4978,6 +4979,7 @@ knt9.xyz
 ko-fi.com
 kobo.com
 kochava.com
+kohlr.com
 kohls.com
 kolesa.kz
 kolkataff.tv
@@ -5043,7 +5045,6 @@ kurashiru.com
 kurier.at
 kurir.rs
 kurnik.pl
-kurohaneq.vip
 kuronekoyamato.co.jp
 kustomerapp.com
 kvs.gov.in
@@ -5094,6 +5095,7 @@ laravel.com
 larazon.es
 laredoute.fr
 larksuite.com
+lasexta.com
 lasprovincias.es
 last.fm
 lastampa.it
@@ -5355,7 +5357,6 @@ lotoven.com
 lotterypost.com
 lotto-italia.it
 lottomatica.it
-loudecho.ai
 louisvuitton.com
 louvre.fr
 lovable.app
@@ -5367,7 +5368,6 @@ lowes.com
 loxonecloud.com
 lpga.or.jp
 lpsg.com
-lpsnmedia.net
 lpu.in
 lsapp.eu
 lse.ac.uk
@@ -5432,6 +5432,7 @@ mahabhumi.gov.in
 mahaonline.gov.in
 maharashtra.gov.in
 mai.ru
+mail-archive.com
 mail.com
 mail.protection.outlook.com
 mail.ru
@@ -5473,7 +5474,6 @@ mangalib.me
 mangalik.net
 mangavyvy.com
 manghaha.com
-mango-office.ru
 mango.com
 mangosip.ru
 manhuagui.com
@@ -5481,6 +5481,7 @@ manhwa-online.com
 manhwaread.com
 manhwaweb.com
 manjaro.org
+manomano.fr
 manoramaonline.com
 manual.canon
 manualslib.com
@@ -5505,6 +5506,7 @@ marmiton.org
 marphezis.com
 marriott.com
 marthastewart.com
+martinfowler.com
 marutisuzuki.com
 marvel.com
 marxists.org
@@ -5531,6 +5533,7 @@ matomo.cloud
 matomo.org
 matrix.org
 mattel.com
+mattermost.com
 matterport.com
 maturetube.com
 maven.org
@@ -5760,7 +5763,6 @@ mintmanga.com
 minutemedia-prebid.com
 mioffice.cn
 miraheze.org
-mirakl.net
 miro.com
 mirror.aarnet.edu.au
 mirror.co.uk
@@ -5876,7 +5878,6 @@ moneta.ru
 money.pl
 moneycontrol.com
 moneyforward.com
-mongabay.com
 mongodb.com
 mongodb.net
 monkeytype.com
@@ -5884,7 +5885,6 @@ monopolygo.com
 monotaro.com
 monsnode.com
 monster.com
-montevideo.com.uy
 moodle.com
 moodle.org
 mookie1.com
@@ -5966,6 +5966,7 @@ msocdn.com
 msport.com
 msu.edu
 msu.ru
+mtb.com
 mtch.com
 mtgglobals.com
 mts.ru
@@ -6426,6 +6427,7 @@ ntp.br
 ntp.org
 ntppool.org
 ntt.net
+nttpc.ne.jp
 ntu.edu.tw
 ntv.co.jp
 ntv.ru
@@ -6725,7 +6727,6 @@ outlook.office.com
 outlook.office365.com
 outlookindia.com
 outlookmobile.com
-outreach.io
 outsideonline.com
 ov1o.com
 over-blog.com
@@ -7486,6 +7487,7 @@ research.google
 researchgate.net
 researchnow.com
 reserved.com
+reservix.de
 resetdigital.co
 reshak.ru
 resheba.top
@@ -7548,6 +7550,7 @@ ripley.cl
 ripn.net
 riskified.com
 rit.edu
+rituals.com
 rivian.com
 rixengine.com
 riyasewana.com
@@ -7793,12 +7796,12 @@ sattadpbossmatka.com
 sattamatka.email
 sattamatkajodi.com
 sattamatkano1.me
+savana.com
 saveclip.app
 savefrom.co.id
 savefrom.net
 savvasrealize.com
 savvis.net
-sayouth.mobi
 sba.gov
 sbb.ch
 sbb.rs
@@ -8012,6 +8015,7 @@ sfr.net
 sfu.ca
 sfx.ms
 sgvps.net
+sh-tencentclb.com
 sh.gov.cn
 shaalaa.com
 shahrekhabar.com
@@ -8283,7 +8287,6 @@ sorrisi.com
 sosalkino.app
 soton.ac.uk
 sotwe.com
-soufun.com
 soundcloud.com
 soundestlink.com
 sourcefire.com
@@ -8476,7 +8479,6 @@ storiesig.info
 storm.mg
 storyblok.com
 storygize.net
-storyreel.life
 storysaver.net
 stradivarius.com
 straitstimes.com
@@ -8627,6 +8629,7 @@ t.me
 t0x.net
 t13.io
 t2.ru
+t3coderelay.com
 tabelog.com
 tableau.com
 tabletcaptiveportal.com
@@ -8716,7 +8719,6 @@ teams.live.com
 teams.microsoft.com
 teamstoday.com
 teamviewer.com
-tec.mx
 techcrunch.com
 techlab-cdn.com
 technet.microsoft.com
@@ -9094,7 +9096,6 @@ trendyol.com
 trenitalia.com
 trezor.io
 tribalfusion.com
-trie-electronic.com
 trilltrill.jp
 trimble.com
 trip.com
@@ -9307,6 +9308,7 @@ ufl.edu
 ufmg.br
 uga.edu
 ugent.be
+ugg.com
 ugnas.com
 ugr.es
 ugtelset.ru
@@ -9943,7 +9945,6 @@ wireshark.org
 wisc.edu
 wise.com
 wiselg.com
-wish.com
 wishlink.com
 wistia.com
 wistia.net
@@ -10217,7 +10218,6 @@ xxxmovies.life
 xxxpostpic.org
 xxxshame.com
 xxxvideo.link
-xyyh.com.cn
 y2mate.gs
 ya.ru
 yad2.co.il
@@ -10343,7 +10343,6 @@ zalo.me
 zaloapp.com
 zani64.com
 zapier.com
-zapimoveis.com.br
 zappos.com
 zara.com
 zazzle.com
@@ -10444,6 +10443,7 @@ ztomy.com
 zuimeitianqi.com
 zuoan966.com
 zus.pl
+zvuk.com
 zwyr157wwiu6eior.com
 zxcs.nl
 zynga.com
