@@ -362,6 +362,7 @@ adweek.com
 adx.ws
 adyen.com
 adzerk.net
+ae.com
 aemet.es
 aeolservice.es
 aepd.es
@@ -461,6 +462,7 @@ alchemer.com
 alchemy.com
 alcmpn.com
 alcopa-auction.fr
+aldat.online
 alelo.com.br
 alerts.in.ua
 alexa.com
@@ -1207,6 +1209,7 @@ beehiiv.com
 beeline.ru
 beforward.jp
 beget.com
+beget.pro
 beget.ru
 beget.tech
 behance.net
@@ -1284,6 +1287,7 @@ biblegateway.com
 biblehub.com
 bibliaonline.com.br
 bibliocommons.com
+biccamera.com
 bidderstack.com
 bidease.com
 bidmachine.io
@@ -1552,7 +1556,6 @@ bt.com
 bt.dk
 btgpactual.com
 btgpactualdigital.com
-btinternet.com
 btloader.com
 bttrack.com
 btttag.com
@@ -1606,7 +1609,6 @@ bxcdn.net
 bybanking.com
 bybit.com
 byd.com
-byjus.com
 bynder.com
 bysexnew.name
 byspotify.com
@@ -1780,6 +1782,7 @@ cdn20.com
 cdn20.info
 cdn77.icu
 cdn77.org
+cdnbasket.net
 cdnbuild.net
 cdnga.net
 cdngslb.com
@@ -3272,7 +3275,6 @@ findlaw.com
 findmykids.org
 fineartamerica.com
 finn.no
-finnair.com
 finra.org
 firebasedatabase.app
 firebaseio.com
@@ -3393,7 +3395,6 @@ fortune.com
 fortunebusinessinsights.com
 fotmob.com
 fotocasa.es
-fotoscapes.com
 fotostrana.ru
 found.io
 foundationapi.com
@@ -3547,7 +3548,6 @@ gamersclub.com.br
 gamerxyt.com
 gamespot.com
 gamesradar.com
-gamestar.de
 gamestop.com
 gamewith.jp
 gamifyspace.com
@@ -3754,7 +3754,6 @@ goal7.co
 gobid.co.za
 gobiernodecanarias.org
 godaddy.com
-godaddysites.com
 goethe.de
 gofile.io
 gofundme.com
@@ -3909,7 +3908,6 @@ goskope.com
 gosuslugi.ru
 gotinder.com
 goto.com
-gotoassist.com
 gotomeeting.com
 gotoresolve.com
 gotowebinar.com
@@ -4481,7 +4479,6 @@ ind.xxx
 indazn.com
 indeed.com
 indeed.net
-indeed.tech
 independent.co.uk
 independent.ie
 index.hr
@@ -4634,6 +4631,7 @@ iranlms.ir
 irctc.co.in
 irdeto.com
 irecommend.ru
+ireps.gov.in
 irishtimes.com
 irna.ir
 iroh.link
@@ -4698,6 +4696,7 @@ jagran.com
 jailatm.com
 jal.co.jp
 jalan.net
+jalf.com
 jamanetwork.com
 jamb.gov.ng
 jamfcloud.com
@@ -4783,7 +4782,6 @@ joporn.name
 jorudan.co.jp
 josporn.red
 jotform.com
-journaldemontreal.com
 journaldesfemmes.fr
 journeymv.com
 jovencitas.gratis
@@ -4979,7 +4977,6 @@ knt9.xyz
 ko-fi.com
 kobo.com
 kochava.com
-kohlr.com
 kohls.com
 kolesa.kz
 kolkataff.tv
@@ -5311,7 +5308,6 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
-loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -5368,6 +5364,7 @@ lowes.com
 loxonecloud.com
 lpga.or.jp
 lpsg.com
+lpsnmedia.net
 lpu.in
 lsapp.eu
 lse.ac.uk
@@ -5448,6 +5445,7 @@ mailspike.net
 main.jp
 maine.gov
 mainichi.jp
+majhinaukri.in
 make.com
 makemytrip.com
 makerworld.com
@@ -5474,6 +5472,7 @@ mangalib.me
 mangalik.net
 mangavyvy.com
 manghaha.com
+mango-office.ru
 mango.com
 mangosip.ru
 manhuagui.com
@@ -6104,7 +6103,6 @@ narto-drama.com
 narvar.com
 nasa.gov
 nasdaq.com
-natalie.mu
 nate.com
 nationalacademies.org
 nationalarchives.gov.uk
@@ -6672,7 +6670,6 @@ orange.com
 orange.es
 orange.fr
 orange.mg
-orange.pl
 orangelogic.com
 oray.com
 orcid.org
@@ -7670,7 +7667,6 @@ runescape.com
 runescape.wiki
 runnerspace.com
 runnetchevvy.cyou
-runnr.in
 runsignup.com
 runwayml.com
 rusoska.live
@@ -7802,6 +7798,7 @@ savefrom.co.id
 savefrom.net
 savvasrealize.com
 savvis.net
+sayouth.mobi
 sba.gov
 sbb.ch
 sbb.rs
@@ -8009,7 +8006,6 @@ sfile.co
 sfmc-content.com
 sfmc-marketing.com
 sfndns.cn
-sform.ru
 sfr.fr
 sfr.net
 sfu.ca
@@ -8030,6 +8026,7 @@ share.google
 shareasale.com
 sharepoint.us
 sharepointonline.com
+sharesdns.com
 sharethis.com
 sharethrough.com
 shaw.ca
@@ -8513,7 +8510,6 @@ su89-cdn.net
 subito.it
 substack.com
 substackcdn.com
-subway.com
 successfactors.com
 successfactors.eu
 sucursalelectronica.com
@@ -8869,6 +8865,7 @@ therapynotes.com
 therealreal.com
 theregister.co.uk
 theregister.com
+theresanaiforthat.com
 thermofisher.com
 thesaurus.com
 thescore.com
@@ -9208,6 +9205,7 @@ tv2.dk
 tv2.no
 tv9telugu.com
 tvazteca.com
+tvguia.es
 tvinteractive.tv
 tvmon1.com
 tvn24.pl
@@ -9487,6 +9485,7 @@ useinsider.com
 usel.pro
 usembassy.gov
 usenix.org
+userapi.co.uk
 userapi.com
 usercentrics.eu
 usercontent.goog
@@ -9498,7 +9497,6 @@ usertrust.com
 uservoice.com
 userway.org
 usf.edu
-usg.edu
 usgovcloud.microsoft
 usgovcloudapi.net
 usgovtrafficmanager.net
@@ -10174,6 +10172,7 @@ xorgasmo.com
 xorza.vip
 xoso.com.vn
 xosodaiphat.com
+xosothantai.mobi
 xossipy.com
 xp.com.br
 xpaja.net
@@ -10218,6 +10217,7 @@ xxxmovies.life
 xxxpostpic.org
 xxxshame.com
 xxxvideo.link
+xxxza.com
 y2mate.gs
 ya.ru
 yad2.co.il
@@ -10260,6 +10260,7 @@ yclients.cloud
 ycombinator.com
 yealink.com
 yeastar.com
+yedxjav.com
 yellowblue.io
 yellowpages.ca
 yelp.com
@@ -10370,7 +10371,6 @@ zeffy.com
 zefrdata.com
 zeit.de
 zellbury.com
-zemanta.com
 zend.com
 zendesk.com
 zenecn.net

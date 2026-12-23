@@ -170,7 +170,6 @@
 2.16.207.0/24
 2.16.216.0/22
 2.16.224.0/22
-2.16.228.0/22
 2.16.236.0/24
 2.16.237.0/24
 2.16.238.0/24
@@ -5641,6 +5640,7 @@
 17.200.223.0/24
 17.201.0.0/22
 17.201.4.0/24
+17.201.16.0/22
 17.207.48.0/24
 17.207.49.0/24
 17.209.75.0/24
@@ -10894,6 +10894,7 @@
 32.202.236.0/23
 32.203.32.0/23
 32.203.36.0/23
+32.203.38.0/23
 32.232.0.0/16
 32.236.0.0/15
 32.236.146.128/25
@@ -13371,6 +13372,7 @@
 45.57.114.0/24
 45.57.115.0/24
 45.57.116.0/24
+45.57.117.0/24
 45.57.120.0/24
 45.57.121.0/24
 45.57.124.0/24
@@ -33167,7 +33169,6 @@
 179.60.195.0/24
 179.67.0.0/17
 179.69.128.0/17
-179.84.14.94/32
 179.193.128.0/17
 179.199.0.0/17
 180.163.57.0/25
@@ -35416,6 +35417,7 @@
 191.45.128.0/17
 191.46.0.0/15
 191.166.0.0/16
+191.211.153.0/32
 191.212.0.0/15
 191.216.128.0/17
 191.218.0.0/17
@@ -35984,6 +35986,7 @@
 193.187.72.0/24
 193.189.114.0/23
 193.221.113.0/24
+193.221.121.0/24
 193.227.135.0/24
 194.5.216.0/24
 194.5.217.0/24
@@ -41362,8 +41365,6 @@
 2602:fc4e:2::/48
 2602:fc4e:4::/48
 2602:fc4e:43::/48
-2602:fc4e:300::/48
-2602:fc4e:301::/48
 2602:fc4e:f10::/48
 2602:fc4e:f11::/48
 2602:fd5e:1::/63
@@ -44315,6 +44316,7 @@
 2a00:86c0:2114::/48
 2a00:86c0:2115::/48
 2a00:86c0:2116::/48
+2a00:86c0:2117::/48
 2a00:86c0:39bc::/48
 2a00:86c0:39bd::/48
 2a00:86c0:8000::/40
@@ -46563,6 +46565,7 @@
 2a14:67c2:510::/48
 2a14:67c2:575::/48
 2a14:7583:e1a0::/48
+2a14:7641::/48
 2a14:d300:3::/48
 2a14:f180:1307::/48
 2a14:f180:130b::/48
@@ -46951,6 +46954,7 @@ adweek.com
 adx.ws
 adyen.com
 adzerk.net
+ae.com
 aemet.es
 aeolservice.es
 aepd.es
@@ -47050,6 +47054,7 @@ alchemer.com
 alchemy.com
 alcmpn.com
 alcopa-auction.fr
+aldat.online
 alelo.com.br
 alerts.in.ua
 alexa.com
@@ -47796,6 +47801,7 @@ beehiiv.com
 beeline.ru
 beforward.jp
 beget.com
+beget.pro
 beget.ru
 beget.tech
 behance.net
@@ -47873,6 +47879,7 @@ biblegateway.com
 biblehub.com
 bibliaonline.com.br
 bibliocommons.com
+biccamera.com
 bidderstack.com
 bidease.com
 bidmachine.io
@@ -48141,7 +48148,6 @@ bt.com
 bt.dk
 btgpactual.com
 btgpactualdigital.com
-btinternet.com
 btloader.com
 bttrack.com
 btttag.com
@@ -48195,7 +48201,6 @@ bxcdn.net
 bybanking.com
 bybit.com
 byd.com
-byjus.com
 bynder.com
 bysexnew.name
 byspotify.com
@@ -48369,6 +48374,7 @@ cdn20.com
 cdn20.info
 cdn77.icu
 cdn77.org
+cdnbasket.net
 cdnbuild.net
 cdnga.net
 cdngslb.com
@@ -49861,7 +49867,6 @@ findlaw.com
 findmykids.org
 fineartamerica.com
 finn.no
-finnair.com
 finra.org
 firebasedatabase.app
 firebaseio.com
@@ -49982,7 +49987,6 @@ fortune.com
 fortunebusinessinsights.com
 fotmob.com
 fotocasa.es
-fotoscapes.com
 fotostrana.ru
 found.io
 foundationapi.com
@@ -50136,7 +50140,6 @@ gamersclub.com.br
 gamerxyt.com
 gamespot.com
 gamesradar.com
-gamestar.de
 gamestop.com
 gamewith.jp
 gamifyspace.com
@@ -50343,7 +50346,6 @@ goal7.co
 gobid.co.za
 gobiernodecanarias.org
 godaddy.com
-godaddysites.com
 goethe.de
 gofile.io
 gofundme.com
@@ -50498,7 +50500,6 @@ goskope.com
 gosuslugi.ru
 gotinder.com
 goto.com
-gotoassist.com
 gotomeeting.com
 gotoresolve.com
 gotowebinar.com
@@ -51070,7 +51071,6 @@ ind.xxx
 indazn.com
 indeed.com
 indeed.net
-indeed.tech
 independent.co.uk
 independent.ie
 index.hr
@@ -51223,6 +51223,7 @@ iranlms.ir
 irctc.co.in
 irdeto.com
 irecommend.ru
+ireps.gov.in
 irishtimes.com
 irna.ir
 iroh.link
@@ -51287,6 +51288,7 @@ jagran.com
 jailatm.com
 jal.co.jp
 jalan.net
+jalf.com
 jamanetwork.com
 jamb.gov.ng
 jamfcloud.com
@@ -51372,7 +51374,6 @@ joporn.name
 jorudan.co.jp
 josporn.red
 jotform.com
-journaldemontreal.com
 journaldesfemmes.fr
 journeymv.com
 jovencitas.gratis
@@ -51568,7 +51569,6 @@ knt9.xyz
 ko-fi.com
 kobo.com
 kochava.com
-kohlr.com
 kohls.com
 kolesa.kz
 kolkataff.tv
@@ -51900,7 +51900,6 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
-loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -51957,6 +51956,7 @@ lowes.com
 loxonecloud.com
 lpga.or.jp
 lpsg.com
+lpsnmedia.net
 lpu.in
 lsapp.eu
 lse.ac.uk
@@ -52037,6 +52037,7 @@ mailspike.net
 main.jp
 maine.gov
 mainichi.jp
+majhinaukri.in
 make.com
 makemytrip.com
 makerworld.com
@@ -52063,6 +52064,7 @@ mangalib.me
 mangalik.net
 mangavyvy.com
 manghaha.com
+mango-office.ru
 mango.com
 mangosip.ru
 manhuagui.com
@@ -52693,7 +52695,6 @@ narto-drama.com
 narvar.com
 nasa.gov
 nasdaq.com
-natalie.mu
 nate.com
 nationalacademies.org
 nationalarchives.gov.uk
@@ -53261,7 +53262,6 @@ orange.com
 orange.es
 orange.fr
 orange.mg
-orange.pl
 orangelogic.com
 oray.com
 orcid.org
@@ -54259,7 +54259,6 @@ runescape.com
 runescape.wiki
 runnerspace.com
 runnetchevvy.cyou
-runnr.in
 runsignup.com
 runwayml.com
 rusoska.live
@@ -54391,6 +54390,7 @@ savefrom.co.id
 savefrom.net
 savvasrealize.com
 savvis.net
+sayouth.mobi
 sba.gov
 sbb.ch
 sbb.rs
@@ -54598,7 +54598,6 @@ sfile.co
 sfmc-content.com
 sfmc-marketing.com
 sfndns.cn
-sform.ru
 sfr.fr
 sfr.net
 sfu.ca
@@ -54619,6 +54618,7 @@ share.google
 shareasale.com
 sharepoint.us
 sharepointonline.com
+sharesdns.com
 sharethis.com
 sharethrough.com
 shaw.ca
@@ -55102,7 +55102,6 @@ su89-cdn.net
 subito.it
 substack.com
 substackcdn.com
-subway.com
 successfactors.com
 successfactors.eu
 sucursalelectronica.com
@@ -55458,6 +55457,7 @@ therapynotes.com
 therealreal.com
 theregister.co.uk
 theregister.com
+theresanaiforthat.com
 thermofisher.com
 thesaurus.com
 thescore.com
@@ -55797,6 +55797,7 @@ tv2.dk
 tv2.no
 tv9telugu.com
 tvazteca.com
+tvguia.es
 tvinteractive.tv
 tvmon1.com
 tvn24.pl
@@ -56076,6 +56077,7 @@ useinsider.com
 usel.pro
 usembassy.gov
 usenix.org
+userapi.co.uk
 userapi.com
 usercentrics.eu
 usercontent.goog
@@ -56087,7 +56089,6 @@ usertrust.com
 uservoice.com
 userway.org
 usf.edu
-usg.edu
 usgovcloud.microsoft
 usgovcloudapi.net
 usgovtrafficmanager.net
@@ -56763,6 +56764,7 @@ xorgasmo.com
 xorza.vip
 xoso.com.vn
 xosodaiphat.com
+xosothantai.mobi
 xossipy.com
 xp.com.br
 xpaja.net
@@ -56807,6 +56809,7 @@ xxxmovies.life
 xxxpostpic.org
 xxxshame.com
 xxxvideo.link
+xxxza.com
 y2mate.gs
 ya.ru
 yad2.co.il
@@ -56849,6 +56852,7 @@ yclients.cloud
 ycombinator.com
 yealink.com
 yeastar.com
+yedxjav.com
 yellowblue.io
 yellowpages.ca
 yelp.com
@@ -56959,7 +56963,6 @@ zeffy.com
 zefrdata.com
 zeit.de
 zellbury.com
-zemanta.com
 zend.com
 zendesk.com
 zenecn.net
