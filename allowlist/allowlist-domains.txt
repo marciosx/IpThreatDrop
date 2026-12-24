@@ -1,6 +1,5 @@
 025qiche.com
 0lin.com
-0xrpc.io
 100.app
 10086.cn
 1024tera.com
@@ -30,6 +29,7 @@
 1drv.com
 1e100.net
 1geki.jp
+1go.plus
 1goplus.com
 1jugarbet.com
 1mg.com
@@ -230,7 +230,6 @@ acint.net
 aclu.org
 acm.org
 acompli.net
-acorns.com
 acoustic-adm.com
 acrobat.com
 acronis.com
@@ -486,6 +485,7 @@ aliexpress.ru
 aliexpress.us
 alikunlun.com
 alikunlun.net
+alinyambo.fun
 alipay.com
 alipaydns.com
 alipayobjects.com
@@ -911,6 +911,7 @@ avdbs.com
 avg.com
 aviasales.com
 aviasales.ru
+aviationweather.gov
 avid.com
 avidreaders.ru
 aviny.com
@@ -1085,6 +1086,7 @@ azurefd.net
 azuregov-dns.us
 azurerms.com
 azureserv.com
+azurestaticapps.net
 b-cdn.net
 b-msedge.net
 b2c.com
@@ -1111,7 +1113,6 @@ baji999.in
 bakecaincontrii.com
 bakusai.com
 bale.ai
-balena-cloud.com
 baltimoresun.com
 bama.ir
 bamboohr.com
@@ -1181,7 +1182,6 @@ bbc.com
 bbcgoodfood.com
 bbci.co.uk
 bblaa.com
-bbox.fr
 bbtec.net
 bbva.mx
 bc.edu
@@ -1216,6 +1216,7 @@ behance.net
 beian.gov.cn
 beijing.gov.cn
 belgium.be
+belk.com
 belkin.com
 bell-labs.com
 bell.ca
@@ -1539,7 +1540,6 @@ browser-intake-datadoghq.eu
 browser-intake-us5-datadoghq.com
 browserleaks.net
 browserleaks.org
-browserstack.com
 browsiprod.com
 bs2.com
 bsclink.cn
@@ -1736,7 +1736,6 @@ casasbahia.com.br
 case-battle.moe
 case-battle.tax
 case.edu
-cash.app
 cashify.in
 casinoplus.com.ph
 casio.com
@@ -1816,6 +1815,7 @@ cengage.com
 censor.net
 census.gov
 census.gov.in
+centene.com
 centertel.pl
 centinel-analytica.com
 centos.org
@@ -2368,6 +2368,7 @@ dayforcehcm.com
 dayunlinks.cn
 dazn.com
 db.com
+dba.dk
 dbankcdn.cn
 dbankcdn.com
 dbankcloud.asia
@@ -2709,7 +2710,6 @@ drift.com
 drikpanchang.com
 drive2.ru
 drmgms.com
-drmobjayy.com
 drogasil.com.br
 drom.ru
 dropbox-dns.com
@@ -2726,7 +2726,6 @@ drugs.com
 drupal.org
 druva.com
 drweb.com
-dsp-redirect.com
 dssedge.com
 dssott.com
 dstat.li
@@ -2972,7 +2971,6 @@ epfl.ch
 epfo.gov.in
 epicgames.com
 epicgames.dev
-epicgamescdn.com
 epichosted.com
 episerver.net
 epluscdn.com
@@ -3092,7 +3090,6 @@ exlibrisgroup.com
 exodus.io
 exp-tas.com
 expedia.com
-expediapartnercentral.com
 experian.com
 expireddomains.com
 expo.dev
@@ -3356,6 +3353,7 @@ fojik.com
 fojik.site
 fon.bet
 fontawesome.com
+fonts.net
 foodandwine.com
 foodnetwork.com
 fool.com
@@ -3372,7 +3370,6 @@ foreflight.com
 foreignaffairs.com
 foreignpolicy.com
 forexfactory.com
-forgecdn.net
 formstack.com
 formula1.com
 forocoches.com
@@ -3582,7 +3579,6 @@ gayporntube.com
 gays-cruising.com
 gazeta.pl
 gazeta.ru
-gazetadopovo.com.br
 gazprombank.ru
 gazzetta.gr
 gazzetta.it
@@ -3717,7 +3713,6 @@ globalcdn.co
 globalconnetct.com
 globalnews.ca
 globalsign.com
-globalso.com
 globaltimes.cn
 globalvisionad.com
 globenewswire.com
@@ -4087,6 +4082,7 @@ helm.sh
 helpshift.com
 helsinki.fi
 hely.tech
+hema.nl
 henry.com.br
 hentai.name
 hentai20.io
@@ -4430,7 +4426,6 @@ imdb.com
 imedia.cz
 imf.org
 imganalytics.com
-imgflip.com
 imgix.net
 imgsmail.ru
 imgsrc.ru
@@ -4478,7 +4473,6 @@ ind.sex
 ind.xxx
 indazn.com
 indeed.com
-indeed.net
 independent.co.uk
 independent.ie
 index.hr
@@ -4743,6 +4737,7 @@ jfrog.io
 jftechws.com
 jharkhand.gov.in
 jhu.edu
+jiangmenkongyaji.com
 jianshu.com
 jigsawplanet.com
 jimdo.com
@@ -5237,7 +5232,6 @@ linkplay.com
 linkssp.ru
 linksynergy.com
 linksys.com
-linkvertise.com
 linode.com
 linorg.usp.br
 linternaute.com
@@ -5308,6 +5302,7 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
+loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -5480,7 +5475,6 @@ manhwa-online.com
 manhwaread.com
 manhwaweb.com
 manjaro.org
-manomano.fr
 manoramaonline.com
 manual.canon
 manualslib.com
@@ -5966,7 +5960,6 @@ msport.com
 msu.edu
 msu.ru
 mtb.com
-mtch.com
 mtgglobals.com
 mts.ru
 mtu.ru
@@ -6471,12 +6464,12 @@ oaed.gr
 oaistatic.com
 oaiusercontent.com
 oantagonista.com.br
-oar.net
 oasisnet.app
 oath.cloud
 oath.com
 obihai.com
 obilet.com
+oborozukp.vip
 obozrevatel.com
 obramat.es
 observeit.net
@@ -6662,6 +6655,7 @@ optimizely.com
 optimove.net
 optimumdesk.com
 optum.com
+optus.com.au
 ora.com
 oracle.com
 oraclecloud.com
@@ -6724,6 +6718,7 @@ outlook.office.com
 outlook.office365.com
 outlookindia.com
 outlookmobile.com
+outreach.io
 outsideonline.com
 ov1o.com
 over-blog.com
@@ -7958,7 +7953,6 @@ serverdata.net
 serveriai.lt
 servers.ac
 serverwatch.com
-service-mail.dev
 service-now.com
 service-public.fr
 service-public.gouv.fr
@@ -8040,6 +8034,7 @@ shellprod.msocdn.com
 shiabank.com
 shifen.com
 shinigami.asia
+shkola.in.ua
 shkolo.bg
 shodan.io
 shonenjumpplus.com
@@ -8525,10 +8520,10 @@ sumup.com
 sun.com
 sunat.gob.pe
 sundaysky.com
+suning.com
 suno.ai
 suno.com
 suntimes.com
-suntory.co.jp
 supabase.co
 supabase.com
 super.cz
@@ -8843,6 +8838,7 @@ themeisle.com
 themoscowtimes.com
 themoviebox.xyz
 themoviedb.org
+themsic.com
 thenai.org
 thenation.com
 thenationalnews.com
@@ -8918,6 +8914,7 @@ ticket.com.br
 ticketmaster.co.uk
 ticketmaster.com
 ticketnew.com
+ticketone.it
 tickettailor.com
 ticktick.com
 tidal.com
@@ -8969,6 +8966,7 @@ tinkoff.ru
 tiny.cc
 tinypass.com
 tinypic.com
+tippmix.hu
 tiqcdn.com
 tiscali.it
 tistory.com
@@ -9023,6 +9021,7 @@ toon-y.com
 toongod.org
 topdns.com
 topdns.me
+topgai.net
 topgirl.co
 topky.sk
 toptal.com
@@ -9472,7 +9471,6 @@ us.com
 us.org
 usa.gov
 usaa.com
-usablenet.com
 usask.ca
 usatoday.com
 usbank.com
@@ -9536,6 +9534,7 @@ uzh.ch
 uzmovi.net
 v-videoapp.com
 v0cdn.net
+v6dgine.com
 va.gov
 vagas.com.br
 vagrantup.com
@@ -10196,6 +10195,7 @@ xvideos-ar.com
 xvideos-cdn.com
 xvideos.com
 xvideos.es
+xvideos.tv.br
 xvideos2.com
 xvideos3.com
 xvideos4.com
@@ -10265,7 +10265,6 @@ yellowblue.io
 yellowpages.ca
 yelp.com
 yenibeygir.com
-yes24.com
 yesplay.bet
 yesporn.vip
 yesstyle.com
@@ -10334,6 +10333,7 @@ zadn.vn
 zaiim.com
 zalan.do
 zalando.be
+zalando.com
 zalando.de
 zalando.es
 zalando.fr
