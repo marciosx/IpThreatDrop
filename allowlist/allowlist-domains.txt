@@ -436,6 +436,7 @@ akamai.com
 akamai.net
 akamaiedge.net
 akamaihd.net
+akamaistream.net
 akamaitech.net
 akamaitechnologies.com
 akamaixbc.net
@@ -446,7 +447,6 @@ akbars.ru
 akc.org
 akismet.com
 akstat.io
-aktuality.sk
 al-adtech.com
 al.com
 alamy.com
@@ -507,7 +507,6 @@ allegro.sk
 allgabar.com
 allhen.online
 allianz.com
-allianz.de
 allmusic.com
 allnewyonoapps.com
 allocine.fr
@@ -1012,7 +1011,6 @@ awsdns-42.net
 awsdns-43.co.uk
 awsdns-43.com
 awsdns-44.com
-awsdns-44.net
 awsdns-45.com
 awsdns-46.com
 awsdns-47.com
@@ -1182,7 +1180,6 @@ bbc.com
 bbcgoodfood.com
 bbci.co.uk
 bblaa.com
-bbtec.net
 bbva.mx
 bc.edu
 bcb.gov.br
@@ -1442,6 +1439,7 @@ bolt.eu
 boltdns.net
 bom.gov.au
 bombuj.si
+bonappetit.com
 bondeddarkenedswerve.com
 bongda24h.vn
 bonprix.de
@@ -1540,6 +1538,7 @@ browser-intake-datadoghq.eu
 browser-intake-us5-datadoghq.com
 browserleaks.net
 browserleaks.org
+browserstack.com
 browsiprod.com
 bs2.com
 bsclink.cn
@@ -1781,7 +1780,6 @@ cdn20.com
 cdn20.info
 cdn77.icu
 cdn77.org
-cdnbasket.net
 cdnbuild.net
 cdnga.net
 cdngslb.com
@@ -1923,6 +1921,7 @@ cisf.gov.in
 citapreviadnie.es
 citex.info
 citi.com
+citigroup.com
 citrix.com
 citrixonline.com
 citrixworkspacesapi.net
@@ -2177,6 +2176,7 @@ cosme.net
 cosmopolitan.com
 costco.ca
 costco.com
+cottonon.com
 counterpane.com
 counterpath.com
 countryliving.com
@@ -3272,6 +3272,7 @@ findlaw.com
 findmykids.org
 fineartamerica.com
 finn.no
+finnair.com
 finra.org
 firebasedatabase.app
 firebaseio.com
@@ -3343,7 +3344,6 @@ flvcdn.net
 fmb.la
 fmkorea.com
 fmt-stream.com
-fn-pz.com
 fnac.com
 fngml.com
 fnn.jp
@@ -3353,7 +3353,6 @@ fojik.com
 fojik.site
 fon.bet
 fontawesome.com
-fonts.net
 foodandwine.com
 foodnetwork.com
 fool.com
@@ -3854,7 +3853,6 @@ google.hr
 google.hu
 google.ie
 google.it
-google.lt
 google.lv
 google.mn
 google.mu
@@ -4022,6 +4020,7 @@ hanime1.me
 hankyung.com
 haplat.net
 happy-porn.com
+happyelements.com
 haproxy.com
 haproxy.org
 harborfreight.com
@@ -4159,6 +4158,7 @@ hltv.org
 hm.com
 hobbylobby.com
 hochi.news
+hoka.com
 hola.com
 hola.org
 hollisterco.com
@@ -4870,6 +4870,7 @@ kaspersky-labs.com
 kaspersky.com
 kaspi.kz
 kasserver.com
+kathimerini.gr
 katorsex.me
 kaufland.de
 kavak.com
@@ -4984,7 +4985,6 @@ kompas.com
 kompoz2.com
 konami.com
 konami.net
-kongregate.com
 konicaminolta.com
 kontur.ru
 kooora.com
@@ -5021,6 +5021,7 @@ kuaishou.com
 kubernetes.io
 kucoin.com
 kueezrtb.com
+kuf.by
 kufar.by
 kugou.com
 kugou.net
@@ -5231,7 +5232,6 @@ linkmake.in
 linkplay.com
 linkssp.ru
 linksynergy.com
-linksys.com
 linode.com
 linorg.usp.br
 linternaute.com
@@ -5302,7 +5302,6 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
-loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -5788,6 +5787,7 @@ mistral.ai
 mit.edu
 mitel.io
 mitre.org
+mitsui-shopping-park.com
 miui.com
 miwifi.com
 mixcloud.com
@@ -5988,7 +5988,6 @@ muslima.com
 mux.com
 muzofond.fm
 mv-video.cloud
-mvideo.ru
 mwbsys.com
 mwscdn.ru
 mx-ns.mx
@@ -6082,7 +6081,6 @@ namecheaphosting.com
 namemc.com
 namepros.com
 namequery.com
-nameshift.com
 nami.org
 namirial.it
 namnak.com
@@ -6361,7 +6359,6 @@ nosto.com
 nosv.org
 notariado.org.br
 note.com
-notebook.google
 notepad-plus-plus.org
 noticiasaominuto.com
 notion.com
@@ -6664,6 +6661,7 @@ orange.com
 orange.es
 orange.fr
 orange.mg
+orange.pl
 orangelogic.com
 oray.com
 orcid.org
@@ -8216,7 +8214,6 @@ snaptube.com
 sndcdn.com
 sng.link
 sniffies.com
-snooguts.net
 snopes.com
 snowflake.app
 snowflake.com
@@ -8609,6 +8606,7 @@ systemdns.com
 sytes.net
 szerencsejatek.hu
 t-bank-app.ru
+t-bank-app.su
 t-ipconnect.de
 t-mobile.com
 t-msedge.net
@@ -8966,7 +8964,6 @@ tinkoff.ru
 tiny.cc
 tinypass.com
 tinypic.com
-tippmix.hu
 tiqcdn.com
 tiscali.it
 tistory.com
@@ -9259,6 +9256,7 @@ ub.edu
 ubc.ca
 uber.com
 ubereats.com
+uberinternal.com
 ubi.com
 ubiquiti.com
 ubisoft.com
@@ -9345,7 +9343,6 @@ ultradns.org
 ultradns2.com
 ultradns2.org
 umass.edu
-umbc.edu
 umbler.com
 umbrella.com
 umd.edu
@@ -9534,7 +9531,6 @@ uzh.ch
 uzmovi.net
 v-videoapp.com
 v0cdn.net
-v6dgine.com
 va.gov
 vagas.com.br
 vagrantup.com
@@ -9851,6 +9847,7 @@ webroot.com
 webrootanywhere.com
 webrootcloudav.com
 webs.com
+websense.net
 website-files.com
 websitewelcome.com
 webstaurantstore.com
@@ -10300,6 +10297,7 @@ youku.com
 youm7.com
 youngjoygame.com
 youporn.com
+your-objectstorage.com
 your-server.de
 your-storagebox.de
 your-storageshare.de
@@ -10330,6 +10328,7 @@ yzwtz.com
 z.ai
 zabbix.com
 zadn.vn
+zahs.tv
 zaiim.com
 zalan.do
 zalando.be
