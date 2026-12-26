@@ -30,7 +30,6 @@
 1.178.64.0/24
 1.178.65.0/24
 1.178.72.0/21
-1.178.86.0/24
 1.178.88.0/24
 1.178.89.0/24
 1.178.90.0/24
@@ -10838,7 +10837,6 @@
 31.13.24.0/21
 31.13.64.0/18
 31.13.69.0/24
-31.13.71.0/24
 31.13.72.0/24
 31.13.73.0/24
 31.13.76.0/24
@@ -22654,6 +22652,7 @@
 84.247.160.177/32
 85.25.43.94/32
 85.25.103.50/32
+85.155.2.0/23
 85.195.116.134/32
 85.204.120.0/23
 85.208.96.193/32
@@ -26438,6 +26437,7 @@
 103.77.142.0/24
 103.93.91.0/24
 103.94.156.0/24
+103.102.218.0/23
 103.103.44.0/23
 103.103.46.0/23
 103.122.166.0/23
@@ -28454,6 +28454,7 @@
 131.125.191.0/24
 131.125.194.0/24
 131.125.197.0/24
+131.125.198.0/24
 131.125.199.0/24
 131.125.202.0/24
 131.125.203.0/24
@@ -36612,6 +36613,7 @@
 195.184.76.255/32
 195.191.211.0/24
 195.222.105.0/24
+195.244.28.0/23
 195.245.124.0/22
 196.52.43.0/32
 196.52.43.1/32
@@ -47111,7 +47113,6 @@ akamai.com
 akamai.net
 akamaiedge.net
 akamaihd.net
-akamaistream.net
 akamaitech.net
 akamaitechnologies.com
 akamaixbc.net
@@ -47182,6 +47183,7 @@ allegro.sk
 allgabar.com
 allhen.online
 allianz.com
+allianz.de
 allmusic.com
 allnewyonoapps.com
 allocine.fr
@@ -47313,7 +47315,6 @@ anker-in.com
 anker.com
 ankergames.net
 anl.gov
-anlian.co
 annas-archive.gl
 annualreviews.org
 annunci69.it
@@ -47540,7 +47541,6 @@ atv.com.tr
 au.com
 au.dk
 auappservice.com
-auburn.edu
 aucey.com
 auchan.fr
 auckland.ac.nz
@@ -47603,6 +47603,7 @@ avsxappcaptiveportal.com
 avto.net
 avtub.net
 avtub.wiki
+awin.com
 awin1.com
 awmcdn.net
 awmdm.com
@@ -47660,7 +47661,6 @@ awsdns-26.com
 awsdns-27.com
 awsdns-28.com
 awsdns-29.com
-awsdns-29.net
 awsdns-30.com
 awsdns-30.net
 awsdns-31.com
@@ -48196,6 +48196,7 @@ brightcovecdn.com
 brightree.net
 brightspace.com
 brill.com
+brinkhertzunjustly.com
 brinkpos.net
 brisanet.com.br
 britannica.com
@@ -48221,7 +48222,6 @@ bsgslb.cn
 bsgslb.com
 bsky.app
 bsky.network
-bsky.social
 bspb.ru
 bstatic.com
 bstats.org
@@ -48596,7 +48596,6 @@ cisf.gov.in
 citapreviadnie.es
 citex.info
 citi.com
-citigroup.com
 citrix.com
 citrixonline.com
 citrixworkspacesapi.net
@@ -49152,6 +49151,8 @@ dexcom.com
 dexscreener.com
 dezeen.com
 dfn.de
+dfn.nl
+dfni.nl
 dg-datenschutz.de
 dgps.support.microsoft.com
 dhgate.com
@@ -49548,6 +49549,7 @@ egysex6.com
 ehow.com
 eia.gov
 eiga.com
+einnews.com
 eitaa.com
 eitaa.ir
 ekitan.com
@@ -49649,7 +49651,6 @@ epicgames.dev
 epichosted.com
 episerver.net
 epluscdn.com
-epoq.de
 eporner.com
 eprocure.gov.bd
 epson.com
@@ -50253,6 +50254,7 @@ gayporntube.com
 gays-cruising.com
 gazeta.pl
 gazeta.ru
+gazetaprawna.pl
 gazprombank.ru
 gazzetta.gr
 gazzetta.it
@@ -50378,8 +50380,8 @@ glance.net
 glanceapis.com
 glassdoor.com
 glbimg.com
-glddns.com
 gldn.net
+glean.com
 glip.com
 global-e.com
 global.fujitsu
@@ -51840,6 +51842,7 @@ letsmessagenow.com
 letsporn.com
 letterboxd.com
 lever.co
+levi.com
 lexisnexis.com
 lexmark.com
 lexpress.fr
@@ -51859,7 +51862,6 @@ libero.it
 libertaddigital.com
 libertatea.ro
 liberty-nodes.online
-libguides.com
 libp2p.direct
 libpng.org
 libramemoria.com
@@ -51977,6 +51979,7 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
+loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -52548,6 +52551,7 @@ moneycontrol.com
 moneyforward.com
 mongodb.com
 mongodb.net
+moniepoint.com
 monkeytype.com
 monopolygo.com
 monotaro.com
@@ -53515,6 +53519,7 @@ pbskids.org
 pbstck.com
 pbxai.com
 pccc.com
+pccomponentes.com
 pcgamer.com
 pchome.com.tw
 pciconcursos.com.br
@@ -53636,7 +53641,6 @@ planetminecraft.com
 planetwin365.it
 planfix.ru
 platform.linkedin.com
-platformsh.site
 platinmods.com
 platorelay.com
 plausible.io
@@ -53945,6 +53949,7 @@ qlogo.cn
 qnap.com
 qobuz.com
 qodeinteractive.com
+qoo10.jp
 qorno.com
 qpic.cn
 qq.com
@@ -54081,7 +54086,6 @@ realestate.com.au
 realme.com
 realsimple.com
 realtek.com
-realtor.ca
 realtor.com
 realvnc.com
 rebrand.ly
@@ -54151,6 +54155,7 @@ research-plus.net
 research.google
 researchgate.net
 researchnow.com
+resend.com
 reserved.com
 reservix.de
 resetdigital.co
@@ -54707,7 +54712,6 @@ shellprod.msocdn.com
 shiabank.com
 shifen.com
 shinigami.asia
-shkola.in.ua
 shkolo.bg
 shodan.io
 shonenjumpplus.com
@@ -54837,6 +54841,7 @@ slackb.com
 slashdot.org
 slate.com
 sleepfoundation.org
+sleepnumber.com
 sleepycat.com
 slickdeals.net
 slideshare.net
@@ -54987,7 +54992,6 @@ specbench.org
 spectrum.com
 spectrum.net
 spectrumvoip.com
-speedcurve.com
 speedostream1.com
 speedtest.net
 speedtestcustom.com
@@ -56387,7 +56391,6 @@ volcgslb.com
 volcgtm.com
 volcmcdn3.com
 volkskrant.nl
-volkswagen.de
 volvocars.com
 vonedge.com
 voodoo-adn.com
@@ -56649,7 +56652,6 @@ word.tips
 wordfence.com
 wordpress.org
 wordreference.com
-wordstream.com
 wordunscrambler.me
 wordwall.net
 work.ua
