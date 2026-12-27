@@ -477,6 +477,7 @@ alibabacloud.com
 alibabacorp.com
 alibabadns.com
 alicdn.com
+alicloudapi.com
 alidns.com
 aliexpress-media.com
 aliexpress.com
@@ -687,7 +688,6 @@ apiblink.ru
 apicgate.com
 apigee.net
 apis.live.net
-apiserp.org
 apkaward.com
 apkmirror.com
 apkpure.com
@@ -1024,7 +1024,6 @@ awsdns-51.net
 awsdns-52.com
 awsdns-52.net
 awsdns-53.com
-awsdns-53.net
 awsdns-54.com
 awsdns-55.com
 awsdns-55.net
@@ -1537,7 +1536,6 @@ browser-intake-datadoghq.eu
 browser-intake-us5-datadoghq.com
 browserleaks.net
 browserleaks.org
-browserstack.com
 browsiprod.com
 bs2.com
 bsclink.cn
@@ -1580,6 +1578,7 @@ bunnyinfra.net
 business-standard.com
 business.site
 businessinsider.com
+businessinsider.com.pl
 businessweek.com
 businesswire.com
 bussimulator.id
@@ -1811,7 +1810,6 @@ cengage.com
 censor.net
 census.gov
 census.gov.in
-centene.com
 centertel.pl
 centinel-analytica.com
 centos.org
@@ -2156,14 +2154,12 @@ copilot.com
 coppel.com
 copper6.com
 copyright.gov
-coral.co.uk
 core.ac.uk
 core.microsoft
 corel.com
 cornell.edu
 cornelsen.de
 correio24horas.com.br
-correiobraziliense.com.br
 correios.com.br
 correoargentino.com.ar
 corriere.it
@@ -2277,6 +2273,7 @@ cudaops.com
 cudasvc.com
 cuhk.edu.hk
 cuisineaz.com
+cultura.com
 cumhuriyet.com.tr
 cun.edu.co
 cuni.cz
@@ -2388,7 +2385,6 @@ de-tencentclb.cloud
 de-tencentclb.com
 de.com
 de.net
-de17a.com
 deadline.com
 deakin.edu.au
 dealer.com
@@ -2969,6 +2965,7 @@ epey.com
 epfindia.gov.in
 epfl.ch
 epfo.gov.in
+epicentrk.ua
 epicgames.com
 epicgames.dev
 epichosted.com
@@ -3241,6 +3238,7 @@ filesdl.top
 filesusr.com
 filezilla-project.org
 filgoal.com
+filimo.com
 filmaffinity.com
 filmeri.com
 filmexxx.live
@@ -4278,7 +4276,6 @@ huffingtonpost.com
 huffpost.com
 hugedomains.com
 huggingface.co
-huk-coburg.cloud
 hulu.com
 humblebundle.com
 humeysha.com
@@ -4603,6 +4600,7 @@ ip-api.com
 ip.sb
 ipapi.co
 ipcc.ch
+ipcheckerapi.com
 ipecho.net
 ipify.org
 ipinfo.io
@@ -4827,6 +4825,7 @@ justpaste.it
 justwatch.com
 jutarnji.hr
 juxia.com
+juyouhui456.com
 jw.org
 jwpcdn.com
 jwplayer.com
@@ -5131,6 +5130,7 @@ lefigaro.fr
 lefties.com
 leg.br
 legacy.com
+legalzoom.com
 leggo.it
 legifrance.gouv.fr
 legislation.gov.uk
@@ -5150,6 +5150,7 @@ leparisien.fr
 lepoint.fr
 leprogres.fr
 lequipe.fr
+leroymerlin.com.br
 leroymerlin.es
 leroymerlin.fr
 leroymerlin.it
@@ -5359,7 +5360,6 @@ lowes.com
 loxonecloud.com
 lpga.or.jp
 lpsg.com
-lpsnmedia.net
 lpu.in
 lsapp.eu
 lse.ac.uk
@@ -5415,7 +5415,6 @@ magalu.com
 magazineluiza.com.br
 magerta.ir
 magicbricks.com
-magicline.com
 magnific.com
 magnit.ru
 magnite.com
@@ -5502,7 +5501,6 @@ marthastewart.com
 martinfowler.com
 marutisuzuki.com
 marvel.com
-marxists.org
 maryland.gov
 marzaent.com
 mashable.com
@@ -5574,6 +5572,7 @@ mediafire.com
 mediago.io
 mediagotechnology.com
 mediamarkt.de
+mediamarkt.es
 mediarithmics.com
 mediaset.it
 mediatek.com
@@ -5735,6 +5734,7 @@ milfat.com
 milffox.com
 milfporn.tv
 military.com
+military.eu
 millipiyangoonline.com
 milliyet.com.tr
 mimecast.com
@@ -6159,6 +6159,7 @@ neopets.com
 nepremicnine.net
 neptun.in.ua
 nerdwallet.com
+neshan.org
 nesine.com
 nespresso.com
 nessus.org
@@ -6381,6 +6382,7 @@ novelping.com
 novelupdates.com
 novinhabucetuda.com
 novinky.cz
+nownews.com
 nownodes.io
 nowtv.com
 nowtv.com.tr
@@ -6463,6 +6465,7 @@ oaed.gr
 oaistatic.com
 oaiusercontent.com
 oantagonista.com.br
+oar.net
 oasisnet.app
 oath.cloud
 oath.com
@@ -6718,7 +6721,6 @@ outlook.office.com
 outlook.office365.com
 outlookindia.com
 outlookmobile.com
-outreach.io
 outsideonline.com
 ov1o.com
 over-blog.com
@@ -6750,7 +6752,6 @@ p-n.io
 p-world.co.jp
 p4455.com
 p6sai.com
-p7cloud.net
 p99nxpivfscyverz.me
 pa-cd.com
 pa.gov
@@ -6860,7 +6861,6 @@ peacocktv.com
 pearson-intl.com
 pearson.com
 peatix.com
-pem-teads.tv
 pemsrv.com
 pendo.io
 penguinrandomhouse.com
@@ -6948,7 +6948,6 @@ pixhost.to
 pixiepuff.ru
 pixieset.com
 pixiv.net
-pixlr.com
 pixnet.net
 pixocial.com
 pje.jus.br
@@ -6964,6 +6963,7 @@ planetminecraft.com
 planetwin365.it
 planfix.ru
 platform.linkedin.com
+platform.sh
 platinmods.com
 platorelay.com
 plausible.io
@@ -7000,6 +7000,7 @@ pluto.tv
 plutotv.net
 pluxee.app
 pluxee.com.br
+ply.gg
 pmbmonetize.live
 pmi.org
 pmkisan.gov.in
@@ -7111,6 +7112,7 @@ pppaid.com
 pr.social
 practo.com
 pracuj.pl
+pragmaticplaylive.net
 prajavani.net
 pravda.com.ua
 pravda.ru
@@ -7266,6 +7268,7 @@ qh-cdn.com
 qianxun.com
 qidian.com
 qiita.com
+qingzhenggui.com
 qiniudns.com
 qlivecdn.com
 qlogo.cn
@@ -7328,7 +7331,6 @@ qvc.com
 qvc.de
 qvdt3feo.com
 qwant.com
-qwen.ai
 qwest.net
 qz.com
 r-project.org
@@ -7487,7 +7489,6 @@ resheba.top
 resolver.arpa
 reson8.com
 respawn.com
-restaurantguru.com
 restream-media.net
 resultadofacil.com.br
 reuters.com
@@ -8480,7 +8481,6 @@ stream-io-api.com
 streamabc.link
 streamable.com
 streaming.mediaservices.windows.net
-streamlabs.com
 streamtheworld.com
 strip2.co
 stripchat.com
@@ -8642,6 +8642,7 @@ takealot.com
 takeaway.com
 taktube.net
 tala.ir
+talent.com
 talkie-ai.com
 tally.so
 talon-sec.com
@@ -9097,6 +9098,7 @@ trip.com
 tripadvisor.co.uk
 tripadvisor.com
 tripadvisor.fr
+tripadvisor.in
 tripadvisor.it
 tripcdn.com
 tripgslb.com
@@ -9203,7 +9205,6 @@ tv2.dk
 tv2.no
 tv9telugu.com
 tvazteca.com
-tvguia.es
 tvinteractive.tv
 tvmon1.com
 tvn24.pl
@@ -10045,7 +10046,6 @@ wustl.edu
 wusum.com
 wuytg.com
 wwd.com
-wwiops.io
 wwsga.me
 www.bing.com
 www.digicert.com
