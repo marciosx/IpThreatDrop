@@ -4361,6 +4361,8 @@
 16.214.48.0/22
 16.214.52.0/22
 16.214.56.0/22
+16.214.60.0/22
+16.214.64.0/22
 17.0.0.0/8
 17.0.0.0/8
 17.0.0.0/9
@@ -10895,6 +10897,8 @@
 32.203.36.0/23
 32.203.38.0/23
 32.203.40.0/23
+32.203.44.0/23
+32.203.46.0/23
 32.232.0.0/16
 32.236.0.0/15
 32.236.146.128/25
@@ -38111,7 +38115,9 @@
 2001:3fc7:a800::/40
 2001:3fc7:c800::/40
 2001:3fc7:e800::/40
+2001:3fc7:f200::/40
 2001:3fc7:f400::/40
+2001:3fc7:f600::/40
 2001:3fc7:f800::/40
 2001:4450:40::/48
 2001:4457:ff0::/48
@@ -46700,6 +46706,7 @@
 189.cn
 18comic.vip
 1984.is
+1and1.com
 1c.ru
 1drv.com
 1e100.net
@@ -46750,7 +46757,6 @@
 3.in-addr.arpa
 33across.com
 34.in-addr.arpa
-35.in-addr.arpa
 360.cn
 360.com
 360qhcdn.com
@@ -46912,7 +46918,6 @@ acronis.com
 acs.org
 acsbapp.com
 acsechocaptiveportal.com
-act.org
 action.com
 action1.com
 actionverb.com
@@ -47113,6 +47118,7 @@ akamai.com
 akamai.net
 akamaiedge.net
 akamaihd.net
+akamaistream.net
 akamaitech.net
 akamaitechnologies.com
 akamaixbc.net
@@ -47154,6 +47160,7 @@ alibabacloud.com
 alibabacorp.com
 alibabadns.com
 alicdn.com
+alice.it
 alicloudapi.com
 alidns.com
 aliexpress-media.com
@@ -47353,7 +47360,6 @@ apachetoday.com
 apachetutor.org
 aparat.com
 apartments.com
-apartmenttherapy.com
 apdcdn.com
 api.abuseipdb.com
 api.aws
@@ -47681,7 +47687,6 @@ awsdns-41.com
 awsdns-41.net
 awsdns-42.com
 awsdns-42.net
-awsdns-43.co.uk
 awsdns-43.com
 awsdns-44.com
 awsdns-45.com
@@ -47701,7 +47706,6 @@ awsdns-52.net
 awsdns-53.com
 awsdns-54.com
 awsdns-55.com
-awsdns-55.net
 awsdns-56.com
 awsdns-56.net
 awsdns-57.com
@@ -47823,7 +47827,6 @@ barnesandnoble.com
 barracuda.com
 barracudanetworks.com
 barrons.com
-bartleby.com
 basalam.com
 basecamp.com
 basf.com
@@ -48021,6 +48024,7 @@ bitrixphone.com
 bittorrent.com
 bitwarden.com
 bixbyllm.com
+bizcn.com
 bizimhesap.com
 bizjournals.com
 bk6bba-resources.com
@@ -48099,6 +48103,7 @@ boardgamearena.com
 boardgamegeek.com
 boatrace.jp
 bobaedream.co.kr
+bodegaaurrera.com.mx
 bodgirls.com
 bodis.com
 boe.es
@@ -48145,7 +48150,6 @@ boursorama.com
 boutell.com
 box.com
 box.net
-boxcdn.net
 boxofficemojo.com
 boy18tube.com
 boyfriend.tv
@@ -48211,6 +48215,7 @@ browser-intake-datadoghq.eu
 browser-intake-us5-datadoghq.com
 browserleaks.net
 browserleaks.org
+browserstack.com
 browsiprod.com
 bs2.com
 bsclink.cn
@@ -48435,6 +48440,7 @@ ccgateway.net
 ccs.login.microsoftonline.com
 cctld.us
 cctv.com
+ccwu.cc
 cdc.gov
 cdek.ru
 cdiscount.com
@@ -48595,6 +48601,7 @@ cisf.gov.in
 citapreviadnie.es
 citex.info
 citi.com
+citigroup.com
 citrix.com
 citrixonline.com
 citrixworkspacesapi.net
@@ -48645,7 +48652,6 @@ clientconfig.microsoftonline-p.net
 clients-cdnnow.ru
 climatempo.com.br
 clinch.co
-clinicaltrialrecruiting.com
 clinicaltrials.gov
 clmbtech.com
 cloud-fdc.com
@@ -48816,6 +48822,7 @@ cookieadmin.net
 cookiebot.com
 cookiedatabase.org
 cookielaw.org
+cookielp.ru
 cookieyes.com
 cookpad.com
 cool18.com
@@ -48835,7 +48842,6 @@ core.ac.uk
 core.microsoft
 corel.com
 cornell.edu
-cornelsen.de
 correio24horas.com.br
 correios.com.br
 correoargentino.com.ar
@@ -48957,7 +48963,6 @@ cun.edu.co
 cuni.cz
 cuny.edu
 curalate.com
-curiowhisper.com
 curl.se
 currys.co.uk
 curseforge.com
@@ -49021,7 +49026,6 @@ dashnxdomain.net
 dataannotation.tech
 databricks.com
 databuckets.com
-datacamp.com
 datadoghq-browser-agent.com
 datadoghq.com
 datadoghq.eu
@@ -49145,6 +49149,7 @@ devicetask.com
 devil69porn.tv
 devvit.net
 dexcom.com
+dexp2p.link
 dexscreener.com
 dezeen.com
 dfn.de
@@ -49202,6 +49207,7 @@ dior.com
 diplo.de
 directadmin.com
 directnic.com
+directv.com
 diretta.it
 disa.mil
 discogs.com
@@ -49380,7 +49386,6 @@ dreamstime.com
 dreamwidth.org
 drecom.jp
 dribbble.com
-drift.com
 drikpanchang.com
 drive2.ru
 drmgms.com
@@ -49518,7 +49523,6 @@ edgekey.net
 edgekey88.net
 edgenuity.com
 edgesuite.net
-edgetcdn.io
 edgetcdn.net
 edmentum.com
 edmunds.com
@@ -49591,6 +49595,7 @@ elster.de
 eltiempo.com
 eltiempo.es
 eluniversal.com.mx
+emag.bg
 emag.ro
 emailvision.net
 emaktab.uz
@@ -49710,6 +49715,7 @@ ets.org
 etsy.com
 etsystatic.com
 ettdnsv.com
+etvbharat.com
 eu-1-id5-sync.com
 eu.cc
 eu.com
@@ -50318,7 +50324,6 @@ getbootstrap.com
 getbynder.com
 getcomposer.org
 getdropbox.com
-getepic.com
 getgo.com
 getiantem.org
 getjobber.com
@@ -50656,6 +50661,7 @@ guard.io
 guardian.co.uk
 guardingvision.com
 gucci.com
+guess.com
 guildwars2.com
 guinnessworldrecords.com
 gujarat.gov.in
@@ -51041,6 +51047,7 @@ idolfap.com
 idos.cz
 idrive.com
 iea.org
+iec.ch
 ieee.org
 iefimerida.gr
 ielove.jp
@@ -51669,7 +51676,6 @@ kooora.com
 koreatimes.co.kr
 koselarab.com
 kotaku.com
-kozow.com
 kp.org
 kp.ru
 kpmg.com
@@ -51814,6 +51820,7 @@ legislation.gov.uk
 lego.com
 leiniao.com
 lel.asia
+lelylakybyhawu.com
 lemonde.fr
 lencr.org
 lenovo.com
@@ -51843,6 +51850,7 @@ letsencrypt.org
 letsmessagenow.com
 letsporn.com
 letterboxd.com
+level3.net
 lever.co
 levi.com
 lexisnexis.com
@@ -51982,7 +51990,6 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
-loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -52229,7 +52236,6 @@ mckinsey.com
 mcmaster.ca
 mcr-msedge.net
 mcusercontent.com
-mcx.ru
 mdhv.io
 mdpi.com
 mdr.de
@@ -52513,7 +52519,6 @@ mobirise.com
 mobiuspace.net
 mobizil.com
 mobolize.com
-mod.uk
 modalmais.com.br
 moddb.com
 modelcontextprotocol.io
@@ -52986,10 +52991,10 @@ ninjarmm.com
 ninogaming.com
 nintendo.com
 nintendo.net
-ninthdecimal.com
 nip.io
 nipr.mil
 nishinippon.co.jp
+nissen.co.jp
 nist.gov
 nitori-net.jp
 nitrotype.com
@@ -53236,6 +53241,7 @@ omniroot.com
 omnitagjs.com
 omtrdc.net
 on.aws
+on.com
 on3.com
 onamae.com
 onaudience.com
@@ -53360,7 +53366,6 @@ oricon.co.jp
 origin.com
 original.com.br
 ors.at
-ort-one-pingone.com
 ortb.net
 os-lb.com
 osano.com
@@ -53380,6 +53385,7 @@ ottadvisors.com
 otter.ai
 otto.de
 otx.alienvault.com
+otzovik.com
 ou.edu
 ouedkniss.com
 ouest-france.fr
@@ -53465,6 +53471,7 @@ pananames.com
 panasonic.com
 pandasecurity.com
 pandora.com
+pandora.net
 pangle-b.io
 pangle.io
 pango-cloud.com
@@ -53498,7 +53505,6 @@ patch.com
 pathofexile.com
 patreon.com
 patria.org.ve
-pavv.co.kr
 pawchive.pw
 pawwalls.com
 paychex.com
@@ -53659,12 +53665,14 @@ playinmatch88.com
 playlostark.com
 playmods.net
 plaync.com
+playnova.link
 playrix.com
 playsport.cc
 playstation.com
 playstation.net
 playtika.com
 playveer.com
+playvids.com
 plesk.com
 plesk.page
 plex.bz
@@ -53935,6 +53943,7 @@ pythonhosted.org
 pytorch.org
 q10.com
 q4cdn.com
+q4web.com
 qatarairways.com
 qcinternal.io
 qcloud.com
@@ -54140,6 +54149,7 @@ reliancedigital.in
 reliefweb.int
 remax.com
 remitly.com
+remote-service-pf.com
 remotepc.com
 remotewd.com
 remove.bg
@@ -54246,7 +54256,6 @@ rochester.edu
 rocket-cdn.com
 rockstargames.com
 rockylinux.org
-roeye.com
 roeyecdn.com
 rogers.com
 rokt-api.com
@@ -55485,7 +55494,6 @@ thalia.de
 thanhnien.vn
 thawte.com
 the-ozone-project.com
-the-sun.com
 theage.com.au
 theatlantic.com
 theaustralian.com.au
@@ -55592,6 +55600,7 @@ tibia.com
 ticket.com.br
 ticketmaster.co.uk
 ticketmaster.com
+ticketmaster.com.mx
 ticketnew.com
 ticketone.it
 tickettailor.com
@@ -55937,7 +55946,6 @@ ub.edu
 ubc.ca
 uber.com
 ubereats.com
-uberinternal.com
 ubi.com
 ubiquiti.com
 ubisoft.com
@@ -56102,7 +56110,6 @@ uno-geo-dns.com
 unodc.org
 unpkg.com
 unrealengine.com
-unruly.co
 unrulymedia.com
 unsplash.com
 unsw.edu.au
@@ -56404,7 +56411,6 @@ voxicheck.com
 voximplant.com
 vozpopuli.com
 vpsvc.com
-vpweb.com
 vr.com.br
 vrbo.com
 vrt.be
