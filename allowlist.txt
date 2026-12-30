@@ -30,6 +30,7 @@
 1.178.64.0/24
 1.178.65.0/24
 1.178.72.0/21
+1.178.86.0/24
 1.178.88.0/24
 1.178.89.0/24
 1.178.90.0/24
@@ -5034,7 +5035,6 @@
 17.84.208.0/24
 17.84.209.0/24
 17.84.216.0/23
-17.90.32.0/21
 17.90.200.0/22
 17.91.16.0/21
 17.91.24.0/21
@@ -5393,7 +5393,6 @@
 17.156.102.0/23
 17.156.104.0/23
 17.156.106.0/23
-17.156.108.0/23
 17.156.112.0/23
 17.156.124.0/23
 17.156.126.0/23
@@ -9390,7 +9389,6 @@
 23.73.206.0/24
 23.73.207.0/24
 23.73.208.0/24
-23.73.209.0/24
 23.73.210.0/23
 23.73.215.0/24
 23.73.216.0/24
@@ -9559,6 +9557,7 @@
 23.193.163.0/24
 23.193.164.0/24
 23.193.170.0/23
+23.193.172.0/24
 23.193.176.0/24
 23.193.177.0/24
 23.193.178.0/24
@@ -9626,6 +9625,7 @@
 23.195.130.0/23
 23.195.132.0/22
 23.195.140.0/22
+23.195.252.0/24
 23.195.253.0/24
 23.195.254.0/24
 23.195.255.0/24
@@ -9893,7 +9893,6 @@
 23.204.110.0/24
 23.204.111.0/24
 23.204.112.0/24
-23.204.113.0/24
 23.204.114.0/24
 23.204.115.0/24
 23.204.116.0/22
@@ -10784,7 +10783,6 @@
 23.246.59.0/24
 23.249.53.0/24
 23.249.54.0/24
-23.249.55.0/24
 23.249.57.0/24
 23.249.58.0/24
 23.249.60.0/24
@@ -11452,7 +11450,6 @@
 37.244.55.0/24
 37.244.60.0/22
 38.21.197.0/24
-38.21.198.0/24
 38.21.200.0/24
 38.21.202.0/24
 38.21.204.0/24
@@ -19794,7 +19791,6 @@
 57.144.226.0/23
 57.144.230.0/23
 57.144.232.0/23
-57.144.234.0/23
 57.144.236.0/23
 57.144.238.0/23
 57.144.242.0/23
@@ -21486,7 +21482,6 @@
 66.35.25.0/24
 66.35.27.0/24
 66.35.30.0/24
-66.35.31.0/24
 66.36.0.0/24
 66.36.1.0/24
 66.36.2.0/24
@@ -27502,7 +27497,6 @@
 104.204.176.0/24
 104.204.177.0/24
 104.204.178.0/24
-104.204.179.0/24
 104.204.180.0/24
 104.204.181.0/24
 104.204.182.0/24
@@ -28454,9 +28448,7 @@
 131.125.187.0/24
 131.125.188.0/24
 131.125.189.0/24
-131.125.190.0/24
 131.125.191.0/24
-131.125.194.0/24
 131.125.197.0/24
 131.125.198.0/24
 131.125.199.0/24
@@ -31405,14 +31397,12 @@
 154.52.3.0/24
 154.52.5.0/24
 154.52.6.0/24
-154.52.7.0/24
 154.52.8.0/24
 154.52.9.0/24
 154.52.10.0/24
 154.52.11.0/24
 154.52.12.0/24
 154.52.13.0/24
-154.52.14.0/24
 154.52.15.0/24
 154.52.16.0/24
 154.52.17.0/24
@@ -33436,7 +33426,6 @@
 184.51.89.0/24
 184.51.90.0/24
 184.51.100.0/24
-184.51.101.0/24
 184.51.102.0/24
 184.51.108.0/24
 184.51.126.0/24
@@ -35405,7 +35394,6 @@
 189.25.50.0/24
 189.25.51.0/24
 189.25.52.0/24
-189.25.53.0/24
 189.25.54.0/24
 189.25.55.0/24
 189.25.56.0/24
@@ -39171,6 +39159,7 @@
 2600:1404:1800::/48
 2600:1404:2e00::/48
 2600:1404:5400::/48
+2600:1404:5c00::/48
 2600:1404:6400::/48
 2600:1404:6c00::/48
 2600:1404:8400::/48
@@ -39235,7 +39224,6 @@
 2600:1406:5800::/48
 2600:1406:5a00::/48
 2600:1406:5e00::/48
-2600:1406:6000::/48
 2600:1406:6200::/48
 2600:1406:6400::/48
 2600:1406:6800::/48
@@ -43516,6 +43504,7 @@
 2606:7b40:1a49::/60
 2606:7b40:1a49:340::/60
 2606:7b40:1a4c::/60
+2606:7b40:1a4c:200::/60
 2606:7b40:1a4c:330::/60
 2606:7b40:1a4c:340::/60
 2606:7b40:1a4c:c000::/60
@@ -43664,6 +43653,7 @@
 2606:8140:200::/40
 2606:8140:400::/40
 2606:8140:500::/40
+2606:8140:600::/40
 2606:8140:900::/40
 2606:e540:c00::/48
 2606:e540:c01::/48
@@ -46711,7 +46701,6 @@
 1drv.com
 1e100.net
 1geki.jp
-1go.plus
 1goplus.com
 1jugarbet.com
 1mg.com
@@ -47813,13 +47802,13 @@ bangkokpost.com
 banglachotikahinii.com
 bank.in
 bankbazaar.com
+bankbsi.co.id
 banki.ru
 bankier.pl
 bankofamerica.com
 bankofengland.co.uk
 bankrate.com
 banrisul.com.br
-bantubet.co.ao
 banvenez.com
 baomoi.com
 barchart.com
@@ -47925,7 +47914,6 @@ betking.com
 betmexico.mx
 betpawa.cd
 betpawa.cm
-betpawa.co.ke
 betpawa.co.tz
 betpawa.co.zm
 betpawa.com
@@ -48243,7 +48231,6 @@ buffalo.edu
 buffer.com
 buffermotivatorsuffice.com
 bugsnag.com
-buienradar.nl
 bulbagarden.net
 bumble.com
 bumlam.com
@@ -48433,6 +48420,7 @@ cbs.com
 cbsivideo.com
 cbslocal.com
 cbsnews.com
+cbssports.cloud
 cbssports.com
 cc-ecdn.net
 ccc.de
@@ -48563,7 +48551,6 @@ chinatax.gov.cn
 chinatimes.com
 chinaz.com
 chip.de
-chmfin.com
 chochox.com
 chocolateplatform.com
 choiceadvantage.com
@@ -48787,7 +48774,6 @@ conectate.com.do
 confer.net
 confiant-integrations.net
 config-security.com
-confirmit.com
 confirmtkt.com
 confluent.cloud
 conforama.fr
@@ -48879,7 +48865,9 @@ cquotient.com
 cra.cz
 craigslist.org
 crashlytics.com
+crateandbarrel.com
 crates.io
+crazedns.ru
 crazyegg.com
 crazygames.com
 crazymaplestudios.com
@@ -49053,7 +49041,6 @@ dbankcloud.com
 dbankcloud.eu
 dbankcloud.ru
 dbankedge.cn
-dblife01.com
 dc-telemetry.net
 dc.services.visualstudio.com
 dcbprotect.com
@@ -49128,7 +49115,6 @@ desikamababa.com
 desisex.site
 desitales2.com
 desitelugusex.com
-desixxx.blog
 desktop.com.br
 desmos.com
 destacamos.com
@@ -49194,6 +49180,7 @@ digitalocean.com
 digitaloceanspaces.com
 digitaltarget.ru
 digitaltrends.com
+digitalturbine.com
 digmawifi.com
 diigo.com
 dimensions.ai
@@ -49272,7 +49259,6 @@ dns.jp
 dns.ne.jp
 dns.pt
 dns.quad9.net
-dns2.co.za
 dnse0.com
 dnse1.com
 dnse2.com
@@ -49436,6 +49422,7 @@ dynamic-m.com
 dynamics.com
 dynamicyield.com
 dynatrace.com
+dyndns.com
 dyndns.info
 dyndns.org
 dyndns.tv
@@ -49707,7 +49694,6 @@ eternalmangas.org
 ethereum.org
 etherscan.io
 ethz.ch
-etmonst.com
 etoro.com
 etrade.com
 etrain.info
@@ -49779,6 +49765,7 @@ exponea.com
 express.co.uk
 expressapisv2.net
 expressen.se
+expresso.pt
 expressvpn.com
 ext-twitch.tv
 extremenetworks.com
@@ -49820,6 +49807,7 @@ falabella.com
 falabella.com.co
 falabella.com.pe
 falconnet.app
+fallenbreak.com
 family.co.jp
 familyclub.jp
 familysearch.org
@@ -49968,7 +49956,6 @@ firetvcaptiveportal.com
 firstbytedns.net
 firstbytedns.ru
 firstcry.com
-firstpost.com
 firstvds.ru
 firwinds.site
 fischipedia.org
@@ -50027,7 +50014,6 @@ flurry.com
 flvcdn.net
 fmb.la
 fmkorea.com
-fmt-stream.com
 fnac.com
 fngml.com
 fnn.jp
@@ -50221,6 +50207,7 @@ game8.jp
 gameanalytics.com
 gamebanana.com
 gameforge.com
+gamekillerapp.com
 gameloft.com
 gamemania.co.ke
 gamepass.com
@@ -50381,6 +50368,7 @@ gitlab.net
 gitv.tv
 gizmodo.com
 gjacky.com
+gjszyy.com
 gla.ac.uk
 gladly.com
 glance-cdn.com
@@ -50431,6 +50419,7 @@ goal.com
 goal7.co
 gobid.co.za
 gobiernodecanarias.org
+gocase.com.br
 godaddy.com
 goethe.de
 gofile.io
@@ -50744,7 +50733,6 @@ hdporncomics.com
 hdslb.com
 hdtube.porn
 he.net
-headtopics.com
 healow.com
 health.com
 health.mil
@@ -51046,6 +51034,7 @@ idokep.hu
 idolfap.com
 idos.cz
 idrive.com
+idrlabs.com
 iea.org
 iec.ch
 ieee.org
@@ -51341,7 +51330,6 @@ itaucard.com.br
 itch.io
 itemku.com
 iterable.com
-itglue.com
 iti.br
 itmedia.co.jp
 itorrents-igruha.org
@@ -51850,7 +51838,6 @@ letsencrypt.org
 letsmessagenow.com
 letsporn.com
 letterboxd.com
-level3.net
 lever.co
 levi.com
 lexisnexis.com
@@ -51990,6 +51977,7 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
+loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -52091,6 +52079,7 @@ macrumors.com
 macworld.com
 macys.com
 made-in-china.com
+madeiramadeira.com.br
 madhyamam.com
 madisoft.it
 madrasati.sa
@@ -52123,7 +52112,6 @@ mailjet.com
 main.jp
 maine.gov
 mainichi.jp
-majhinaukri.in
 make.com
 makemytrip.com
 makerworld.com
@@ -52236,6 +52224,7 @@ mckinsey.com
 mcmaster.ca
 mcr-msedge.net
 mcusercontent.com
+mcx.ru
 mdhv.io
 mdpi.com
 mdr.de
@@ -52246,6 +52235,7 @@ mechacomic.jp
 medal.tv
 medallia.com
 medallia.eu
+medbank.pro
 medex.com.bd
 media-amazon.com
 media.net
@@ -52710,6 +52700,7 @@ myhostadmin.net
 myhuaweicloud.com
 myinstants.com
 mykamababa.com
+mykeeta.com
 mykronos.com
 myna.go.jp
 mynavi.jp
@@ -53425,6 +53416,7 @@ ox.ac.uk
 oxcs.net
 oxfordjournals.org
 oxylabs.io
+ozbargain.com.au
 ozon.by
 ozon.ru
 ozone.ru
@@ -53671,7 +53663,6 @@ playsport.cc
 playstation.com
 playstation.net
 playtika.com
-playveer.com
 playvids.com
 plesk.com
 plesk.page
@@ -53702,6 +53693,7 @@ podbean.com
 poder360.com.br
 podman.io
 podscribe.com
+poe.ninja
 poetryfoundation.org
 pointclickcare.com
 pointtoserver.com
@@ -53837,6 +53829,7 @@ prmutv.co
 prnewswire.com
 pro-market.net
 procore.com
+prodgdc.com
 prodigygame.com
 prodoctorov.ru
 prodregistryv2.org
@@ -54149,7 +54142,6 @@ reliancedigital.in
 reliefweb.int
 remax.com
 remitly.com
-remote-service-pf.com
 remotepc.com
 remotewd.com
 remove.bg
@@ -54230,6 +54222,7 @@ ripn.net
 riskified.com
 rit.edu
 rituals.com
+riverisland.com
 rivian.com
 rixengine.com
 riyasewana.com
@@ -54375,6 +54368,7 @@ s-microsoft.com
 s-msedge.net
 s-onetag.com
 s7.ru
+s8ey.com
 saacon.net
 saasexch.com
 saasprotection.com
@@ -54469,6 +54463,7 @@ sas.com
 sascdn.com
 sassa.gov.za
 sat.co.id
+satofull.jp
 satta-king-fast.com
 sattadpbossmatka.com
 sattamatka.email
@@ -54480,7 +54475,6 @@ savefrom.co.id
 savefrom.net
 savvasrealize.com
 savvis.net
-sayouth.mobi
 sba.gov
 sbb.ch
 sbb.rs
@@ -54596,6 +54590,7 @@ sejda.com
 selcdn.net
 selcloud.ru
 selectel.ru
+sellwild.com
 seloger.com
 semana.com
 semana.es
@@ -54624,7 +54619,6 @@ sentinelone.net
 sentry-cdn.com
 sentry.io
 seondnsresolve.com
-sepe.gob.es
 sephora.com
 serasa.com.br
 seriouseats.com
@@ -55185,6 +55179,7 @@ studying.jp
 stuff.co.nz
 stumbleupon.com
 stylevana.com
+su.se
 su89-cdn.net
 subito.it
 substack.com
@@ -55708,7 +55703,6 @@ toon-y.com
 toongod.org
 topdns.com
 topdns.me
-topgai.net
 topgirl.co
 topky.sk
 toptal.com
@@ -55864,7 +55858,6 @@ tujugada.com.ar
 tukif.porn
 tukrd.com
 tum.de
-tuma.jp
 tumadouga.jp
 tumbex.com
 tunein.com
@@ -56773,7 +56766,6 @@ xdate.ch
 xe.com
 xero.com
 xerox.com
-xfapsters.com
 xfce.org
 xfeed.com
 xfinity.com
@@ -56875,7 +56867,6 @@ xvideos-ar.com
 xvideos-cdn.com
 xvideos.com
 xvideos.es
-xvideos.tv.br
 xvideos2.com
 xvideos3.com
 xvideos4.com
@@ -57011,7 +57002,6 @@ z.ai
 zabbix.com
 zadn.vn
 zahs.tv
-zaiim.com
 zalan.do
 zalando.be
 zalando.com
@@ -57130,4 +57120,5 @@ zxcs.nl
 zynga.com
 zyxel.com
 zztfly.com
+zzttxx.com
 zzztube.com

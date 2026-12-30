@@ -30,7 +30,6 @@
 1drv.com
 1e100.net
 1geki.jp
-1go.plus
 1goplus.com
 1jugarbet.com
 1mg.com
@@ -1132,13 +1131,13 @@ bangkokpost.com
 banglachotikahinii.com
 bank.in
 bankbazaar.com
+bankbsi.co.id
 banki.ru
 bankier.pl
 bankofamerica.com
 bankofengland.co.uk
 bankrate.com
 banrisul.com.br
-bantubet.co.ao
 banvenez.com
 baomoi.com
 barchart.com
@@ -1244,7 +1243,6 @@ betking.com
 betmexico.mx
 betpawa.cd
 betpawa.cm
-betpawa.co.ke
 betpawa.co.tz
 betpawa.co.zm
 betpawa.com
@@ -1562,7 +1560,6 @@ buffalo.edu
 buffer.com
 buffermotivatorsuffice.com
 bugsnag.com
-buienradar.nl
 bulbagarden.net
 bumble.com
 bumlam.com
@@ -1752,6 +1749,7 @@ cbs.com
 cbsivideo.com
 cbslocal.com
 cbsnews.com
+cbssports.cloud
 cbssports.com
 cc-ecdn.net
 ccc.de
@@ -1882,7 +1880,6 @@ chinatax.gov.cn
 chinatimes.com
 chinaz.com
 chip.de
-chmfin.com
 chochox.com
 chocolateplatform.com
 choiceadvantage.com
@@ -2106,7 +2103,6 @@ conectate.com.do
 confer.net
 confiant-integrations.net
 config-security.com
-confirmit.com
 confirmtkt.com
 confluent.cloud
 conforama.fr
@@ -2198,7 +2194,9 @@ cquotient.com
 cra.cz
 craigslist.org
 crashlytics.com
+crateandbarrel.com
 crates.io
+crazedns.ru
 crazyegg.com
 crazygames.com
 crazymaplestudios.com
@@ -2372,7 +2370,6 @@ dbankcloud.com
 dbankcloud.eu
 dbankcloud.ru
 dbankedge.cn
-dblife01.com
 dc-telemetry.net
 dc.services.visualstudio.com
 dcbprotect.com
@@ -2447,7 +2444,6 @@ desikamababa.com
 desisex.site
 desitales2.com
 desitelugusex.com
-desixxx.blog
 desktop.com.br
 desmos.com
 destacamos.com
@@ -2513,6 +2509,7 @@ digitalocean.com
 digitaloceanspaces.com
 digitaltarget.ru
 digitaltrends.com
+digitalturbine.com
 digmawifi.com
 diigo.com
 dimensions.ai
@@ -2591,7 +2588,6 @@ dns.jp
 dns.ne.jp
 dns.pt
 dns.quad9.net
-dns2.co.za
 dnse0.com
 dnse1.com
 dnse2.com
@@ -2755,6 +2751,7 @@ dynamic-m.com
 dynamics.com
 dynamicyield.com
 dynatrace.com
+dyndns.com
 dyndns.info
 dyndns.org
 dyndns.tv
@@ -3026,7 +3023,6 @@ eternalmangas.org
 ethereum.org
 etherscan.io
 ethz.ch
-etmonst.com
 etoro.com
 etrade.com
 etrain.info
@@ -3098,6 +3094,7 @@ exponea.com
 express.co.uk
 expressapisv2.net
 expressen.se
+expresso.pt
 expressvpn.com
 ext-twitch.tv
 extremenetworks.com
@@ -3139,6 +3136,7 @@ falabella.com
 falabella.com.co
 falabella.com.pe
 falconnet.app
+fallenbreak.com
 family.co.jp
 familyclub.jp
 familysearch.org
@@ -3287,7 +3285,6 @@ firetvcaptiveportal.com
 firstbytedns.net
 firstbytedns.ru
 firstcry.com
-firstpost.com
 firstvds.ru
 firwinds.site
 fischipedia.org
@@ -3346,7 +3343,6 @@ flurry.com
 flvcdn.net
 fmb.la
 fmkorea.com
-fmt-stream.com
 fnac.com
 fngml.com
 fnn.jp
@@ -3540,6 +3536,7 @@ game8.jp
 gameanalytics.com
 gamebanana.com
 gameforge.com
+gamekillerapp.com
 gameloft.com
 gamemania.co.ke
 gamepass.com
@@ -3700,6 +3697,7 @@ gitlab.net
 gitv.tv
 gizmodo.com
 gjacky.com
+gjszyy.com
 gla.ac.uk
 gladly.com
 glance-cdn.com
@@ -3750,6 +3748,7 @@ goal.com
 goal7.co
 gobid.co.za
 gobiernodecanarias.org
+gocase.com.br
 godaddy.com
 goethe.de
 gofile.io
@@ -4063,7 +4062,6 @@ hdporncomics.com
 hdslb.com
 hdtube.porn
 he.net
-headtopics.com
 healow.com
 health.com
 health.mil
@@ -4365,6 +4363,7 @@ idokep.hu
 idolfap.com
 idos.cz
 idrive.com
+idrlabs.com
 iea.org
 iec.ch
 ieee.org
@@ -4660,7 +4659,6 @@ itaucard.com.br
 itch.io
 itemku.com
 iterable.com
-itglue.com
 iti.br
 itmedia.co.jp
 itorrents-igruha.org
@@ -5169,7 +5167,6 @@ letsencrypt.org
 letsmessagenow.com
 letsporn.com
 letterboxd.com
-level3.net
 lever.co
 levi.com
 lexisnexis.com
@@ -5309,6 +5306,7 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
+loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -5410,6 +5408,7 @@ macrumors.com
 macworld.com
 macys.com
 made-in-china.com
+madeiramadeira.com.br
 madhyamam.com
 madisoft.it
 madrasati.sa
@@ -5442,7 +5441,6 @@ mailjet.com
 main.jp
 maine.gov
 mainichi.jp
-majhinaukri.in
 make.com
 makemytrip.com
 makerworld.com
@@ -5555,6 +5553,7 @@ mckinsey.com
 mcmaster.ca
 mcr-msedge.net
 mcusercontent.com
+mcx.ru
 mdhv.io
 mdpi.com
 mdr.de
@@ -5565,6 +5564,7 @@ mechacomic.jp
 medal.tv
 medallia.com
 medallia.eu
+medbank.pro
 medex.com.bd
 media-amazon.com
 media.net
@@ -6029,6 +6029,7 @@ myhostadmin.net
 myhuaweicloud.com
 myinstants.com
 mykamababa.com
+mykeeta.com
 mykronos.com
 myna.go.jp
 mynavi.jp
@@ -6744,6 +6745,7 @@ ox.ac.uk
 oxcs.net
 oxfordjournals.org
 oxylabs.io
+ozbargain.com.au
 ozon.by
 ozon.ru
 ozone.ru
@@ -6990,7 +6992,6 @@ playsport.cc
 playstation.com
 playstation.net
 playtika.com
-playveer.com
 playvids.com
 plesk.com
 plesk.page
@@ -7021,6 +7022,7 @@ podbean.com
 poder360.com.br
 podman.io
 podscribe.com
+poe.ninja
 poetryfoundation.org
 pointclickcare.com
 pointtoserver.com
@@ -7156,6 +7158,7 @@ prmutv.co
 prnewswire.com
 pro-market.net
 procore.com
+prodgdc.com
 prodigygame.com
 prodoctorov.ru
 prodregistryv2.org
@@ -7468,7 +7471,6 @@ reliancedigital.in
 reliefweb.int
 remax.com
 remitly.com
-remote-service-pf.com
 remotepc.com
 remotewd.com
 remove.bg
@@ -7549,6 +7551,7 @@ ripn.net
 riskified.com
 rit.edu
 rituals.com
+riverisland.com
 rivian.com
 rixengine.com
 riyasewana.com
@@ -7694,6 +7697,7 @@ s-microsoft.com
 s-msedge.net
 s-onetag.com
 s7.ru
+s8ey.com
 saacon.net
 saasexch.com
 saasprotection.com
@@ -7788,6 +7792,7 @@ sas.com
 sascdn.com
 sassa.gov.za
 sat.co.id
+satofull.jp
 satta-king-fast.com
 sattadpbossmatka.com
 sattamatka.email
@@ -7799,7 +7804,6 @@ savefrom.co.id
 savefrom.net
 savvasrealize.com
 savvis.net
-sayouth.mobi
 sba.gov
 sbb.ch
 sbb.rs
@@ -7915,6 +7919,7 @@ sejda.com
 selcdn.net
 selcloud.ru
 selectel.ru
+sellwild.com
 seloger.com
 semana.com
 semana.es
@@ -7943,7 +7948,6 @@ sentinelone.net
 sentry-cdn.com
 sentry.io
 seondnsresolve.com
-sepe.gob.es
 sephora.com
 serasa.com.br
 seriouseats.com
@@ -8504,6 +8508,7 @@ studying.jp
 stuff.co.nz
 stumbleupon.com
 stylevana.com
+su.se
 su89-cdn.net
 subito.it
 substack.com
@@ -9027,7 +9032,6 @@ toon-y.com
 toongod.org
 topdns.com
 topdns.me
-topgai.net
 topgirl.co
 topky.sk
 toptal.com
@@ -9183,7 +9187,6 @@ tujugada.com.ar
 tukif.porn
 tukrd.com
 tum.de
-tuma.jp
 tumadouga.jp
 tumbex.com
 tunein.com
@@ -10092,7 +10095,6 @@ xdate.ch
 xe.com
 xero.com
 xerox.com
-xfapsters.com
 xfce.org
 xfeed.com
 xfinity.com
@@ -10194,7 +10196,6 @@ xvideos-ar.com
 xvideos-cdn.com
 xvideos.com
 xvideos.es
-xvideos.tv.br
 xvideos2.com
 xvideos3.com
 xvideos4.com
@@ -10330,7 +10331,6 @@ z.ai
 zabbix.com
 zadn.vn
 zahs.tv
-zaiim.com
 zalan.do
 zalando.be
 zalando.com
@@ -10449,4 +10449,5 @@ zxcs.nl
 zynga.com
 zyxel.com
 zztfly.com
+zzttxx.com
 zzztube.com
