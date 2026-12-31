@@ -1,4 +1,3 @@
-025qiche.com
 0lin.com
 100.app
 10086.cn
@@ -75,6 +74,7 @@
 3.in-addr.arpa
 33across.com
 34.in-addr.arpa
+35.in-addr.arpa
 360.cn
 360.com
 360qhcdn.com
@@ -82,7 +82,6 @@
 360totalsecurity.com
 360yield.com
 365scores.com
-37games.com
 3bmeteo.com
 3ds.com
 3gppnetwork.org
@@ -685,7 +684,6 @@ api.github.com
 api.passwordreset.microsoftonline.com
 api.telegram.org
 apiblink.ru
-apicgate.com
 apigee.net
 apis.live.net
 apkaward.com
@@ -746,14 +744,12 @@ aps.org
 aptoide.com
 aptrinsic.com
 apuestatotal.com
-arab-xnxx.com
 arabam.com
 arabic-porn-tube.com
 arabnews.com
 arabshentai.com
 arabtnt.com
 arabx.cam
-arabx88.mobi
 arabxn.com
 arabxn.sex
 arbada.com
@@ -869,6 +865,7 @@ aucey.com
 auchan.fr
 auckland.ac.nz
 auctollo.com
+audacityteam.org
 audible.com
 audioeye.com
 audiomack.com
@@ -901,7 +898,6 @@ auvik.com
 av-th.io
 av19t.com
 av380.net
-avada.io
 avaeduc.com.br
 avast.com
 avcdn.net
@@ -1078,6 +1074,7 @@ azurefd.net
 azuregov-dns.us
 azurerms.com
 azureserv.com
+azurestaticapps.net
 b-cdn.net
 b-msedge.net
 b2c.com
@@ -1172,6 +1169,7 @@ bbc.com
 bbcgoodfood.com
 bbci.co.uk
 bblaa.com
+bbtec.net
 bbva.mx
 bc.edu
 bcb.gov.br
@@ -1467,6 +1465,7 @@ boursorama.com
 boutell.com
 box.com
 box.net
+boxcdn.net
 boxofficemojo.com
 boy18tube.com
 boyfriend.tv
@@ -1749,9 +1748,9 @@ cbs.com
 cbsivideo.com
 cbslocal.com
 cbsnews.com
-cbssports.cloud
 cbssports.com
 cc-ecdn.net
+ccb.com
 ccc.de
 ccgateway.net
 ccs.login.microsoftonline.com
@@ -1799,7 +1798,6 @@ cdnvideo.ru
 cdnwidget.com
 cdprojektred.com
 ce.cn
-cedock.com
 cell.com
 cellphones.com.vn
 celsius.com
@@ -1810,6 +1808,7 @@ cengage.com
 censor.net
 census.gov
 census.gov.in
+centene.com
 centertel.pl
 centinel-analytica.com
 centos.org
@@ -1917,7 +1916,6 @@ cisf.gov.in
 citapreviadnie.es
 citex.info
 citi.com
-citigroup.com
 citrix.com
 citrixonline.com
 citrixworkspacesapi.net
@@ -2294,7 +2292,6 @@ cv666.net
 cve.org
 cvent.com
 cvs.com
-cvut.cz
 cwa.gov.tw
 cwi.nl
 cxense.com
@@ -2326,6 +2323,7 @@ dallasnews.com
 dalyfeds.com
 dana.id
 danas.rs
+dancuquocgia.gov.vn
 dantri.com.vn
 danword.com
 daraz.com.bd
@@ -2435,6 +2433,7 @@ demon.co.uk
 demonicscans.org
 demonii.com
 demonware.net
+denjoy.group
 denverpost.com
 depop.com
 depositphotos.com
@@ -2499,7 +2498,6 @@ digicertdns.com
 digikala.com
 digikey.com
 digilocker.gov.in
-digimedia.com
 digital.com
 digitalaudience.io
 digitalcaramel.com
@@ -2694,6 +2692,7 @@ dpreview.com
 dr.dk
 draftkings.com
 dramaboxdb.com
+drawnames.com
 dreame.tech
 dreamhost.com
 dreammail.jp
@@ -2981,6 +2980,7 @@ equant.net
 equifax.com
 eredmenyek.com
 ericsson.com
+ernet.in
 ero-video.net
 erome.com
 eromeporn.com
@@ -3023,6 +3023,7 @@ eternalmangas.org
 ethereum.org
 etherscan.io
 ethz.ch
+etisalatdomains.ae
 etoro.com
 etrade.com
 etrain.info
@@ -3070,7 +3071,6 @@ ew.com
 ewaybillgst.gov.in
 ex.co
 exacttarget.com
-exame.com
 examinationservices.nic.in
 examiner.com
 example.com
@@ -3079,7 +3079,6 @@ exblog.jp
 exceedlms.com
 excite.co.jp
 exelator.com
-exeter.ac.uk
 exhentai.org
 exitgames.com
 exitlag.net
@@ -3196,7 +3195,6 @@ fb.com
 fb.me
 fb.watch
 fbcdn.net
-fbi.com
 fbi.gov
 fbpigeon.com
 fbs1-t-msedge.net
@@ -3357,6 +3355,7 @@ foodnetwork.com
 fool.com
 footba11.co
 football.com
+footballi.net
 footmercato.net
 footprintdns.com
 forbes.com
@@ -3382,7 +3381,6 @@ fortigslb.com
 fortiguard.com
 fortinet.com
 fortinet.net
-fortisase.com
 fortnite.com
 fortnite.gg
 fortnitetracker.com
@@ -3696,7 +3694,6 @@ gitlab.io
 gitlab.net
 gitv.tv
 gizmodo.com
-gjacky.com
 gjszyy.com
 gla.ac.uk
 gladly.com
@@ -4038,7 +4035,6 @@ harpersbazaar.com
 harvard.edu
 harvardhealth.org
 hashicorp.com
-hashnode.dev
 hasil.gov.my
 hasznaltauto.hu
 hatena.ne.jp
@@ -5334,7 +5330,6 @@ lokmat.com
 loksatta.com
 lonelyplanet.com
 loobygamesonline.com
-looker.com
 lookmovie2.to
 loom.com
 loopia.se
@@ -5466,7 +5461,6 @@ mangago.me
 mangalib.me
 mangalik.net
 mangavyvy.com
-manghaha.com
 mango-office.ru
 mango.com
 mangosip.ru
@@ -5989,7 +5983,6 @@ musixmatch.com
 muslima.com
 mux.com
 muzofond.fm
-mv-video.cloud
 mwbsys.com
 mwscdn.ru
 mx-ns.mx
@@ -6017,6 +6010,7 @@ mydlink.com
 mydnspt.net
 mydramalist.com
 mydramawave.com
+myer.com.au
 myfigurecollection.net
 myfitnesspal.com
 myfritz.net
@@ -6084,13 +6078,13 @@ namecheaphosting.com
 namemc.com
 namepros.com
 namequery.com
+nameshift.com
 nami.org
 namirial.it
 namnak.com
 namu.wiki
 nan-net.com
 nanit.com
-nap.edu
 napiszex.com
 narod.ru
 narto-drama.com
@@ -6206,6 +6200,7 @@ newegg.com
 newfold-dev.site
 newgrounds.com
 newindianexpress.com
+newlook.com
 newrelic.com
 newrepublic.com
 news-medical.net
@@ -6273,6 +6268,7 @@ nhtsa.gov
 nianticlabs.com
 nic.ai
 nic.br
+nic.ch
 nic.cz
 nic.de
 nic.do
@@ -6359,7 +6355,6 @@ norton.com
 nortonalto.com
 nortonlifelock.com
 nos.nl
-nosto.com
 nosv.org
 notariado.org.br
 note.com
@@ -6393,7 +6388,6 @@ npmjs.org
 npr.org
 nps.gov
 nr-data.net
-nr-ops.net
 nrc.nl
 nrich.ai
 nrk.no
@@ -6428,6 +6422,7 @@ ntv.ru
 nu.com.br
 nu.nl
 nu.or.id
+nuance.com
 nubank.com.br
 nuevapasion.com
 nuget.org
@@ -6757,6 +6752,7 @@ p-n.io
 p-world.co.jp
 p4455.com
 p6sai.com
+p7cloud.net
 p99nxpivfscyverz.me
 pa-cd.com
 pa.gov
@@ -6793,6 +6789,7 @@ panasonic.com
 pandasecurity.com
 pandora.com
 pandora.net
+pandoraintelligence.com
 pangle-b.io
 pangle.io
 pango-cloud.com
@@ -7030,9 +7027,11 @@ pointtown.com
 pokemon.com
 pokemoncenter-online.com
 pokemondb.net
+pokemongo.com
 pokemongolive.com
 pokepara.jp
 poki.com
+pokiigame.com
 politico.com
 politico.eu
 poliziadistato.it
@@ -7343,7 +7342,6 @@ qwest.net
 qz.com
 r-project.org
 r.office.microsoft.com
-r2zb9by05ne1mdf3-a.com
 r7.com
 r7ops.com
 rackcdn.com
@@ -7471,6 +7469,7 @@ reliancedigital.in
 reliefweb.int
 remax.com
 remitly.com
+remote-service-pf.com
 remotepc.com
 remotewd.com
 remove.bg
@@ -7883,6 +7882,7 @@ searchspring.io
 seasonvar.ru
 seattletimes.com
 sebrae.com.br
+sec-tunnel.com
 sec.gov
 secb2b.com
 second-ns.com
@@ -8554,6 +8554,7 @@ supersportbet.com
 supertms.com
 superuser.com
 supjav.com
+supplyframe.com
 supportview.com
 supremecourt.gov
 supremevalues.com
@@ -8750,6 +8751,7 @@ telefonica.de
 telegra.ph
 telegraaf.nl
 telegram.com
+telegram.im
 telegram.me
 telegram.org
 telegraph.co.uk
@@ -8766,7 +8768,6 @@ telewebion.ir
 telex.hu
 telia.com
 telkomadsl.co.za
-telkomsel.com
 telogis.com
 telstra.com
 telstra.com.au
@@ -10443,7 +10444,6 @@ ztomy.com
 zuimeitianqi.com
 zuoan966.com
 zus.pl
-zvuk.com
 zwyr157wwiu6eior.com
 zxcs.nl
 zynga.com
