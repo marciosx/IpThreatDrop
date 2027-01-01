@@ -21876,6 +21876,8 @@
 69.107.13.200/29
 69.107.13.208/29
 69.107.13.216/29
+69.107.13.224/29
+69.107.13.232/29
 69.164.214.243/32
 69.164.217.245/32
 69.167.104.0/21
@@ -26450,6 +26452,7 @@
 103.131.149.0/24
 103.140.28.0/23
 103.164.237.0/24
+103.186.105.0/24
 103.187.190.0/32
 103.187.190.1/32
 103.187.190.2/32
@@ -35479,7 +35482,7 @@
 191.45.128.0/17
 191.46.0.0/15
 191.166.0.0/16
-191.211.153.0/32
+191.211.134.25/32
 191.212.0.0/15
 191.216.128.0/17
 191.218.0.0/17
@@ -46762,7 +46765,6 @@
 3.in-addr.arpa
 33across.com
 34.in-addr.arpa
-35.in-addr.arpa
 360.cn
 360.com
 360qhcdn.com
@@ -47096,6 +47098,7 @@ ailawandorder.com
 aip.org
 airasia.com
 airbnb.com
+airbnb.com.br
 airbnb.net
 airbridge.io
 airbus.com
@@ -47529,6 +47532,7 @@ athemes.com
 athena.io
 athenahealth.com
 athome.co.jp
+atieva.com
 atl-paas.net
 atlasobscura.com
 atlassian-dev.net
@@ -47536,7 +47540,6 @@ atlassian.com
 atmtd.com
 atol.ru
 atom.com
-atomex.net
 atomile.com
 atptour.com
 att-idns.net
@@ -47552,6 +47555,7 @@ auappservice.com
 aucey.com
 auchan.fr
 auckland.ac.nz
+auction.co.kr
 auctollo.com
 audacityteam.org
 audible.com
@@ -47857,7 +47861,6 @@ bbc.com
 bbcgoodfood.com
 bbci.co.uk
 bblaa.com
-bbtec.net
 bbva.mx
 bc.edu
 bcb.gov.br
@@ -48153,7 +48156,6 @@ boursorama.com
 boutell.com
 box.com
 box.net
-boxcdn.net
 boxofficemojo.com
 boy18tube.com
 boyfriend.tv
@@ -48219,7 +48221,6 @@ browser-intake-datadoghq.eu
 browser-intake-us5-datadoghq.com
 browserleaks.net
 browserleaks.org
-browserstack.com
 browsiprod.com
 bs2.com
 bsclink.cn
@@ -48365,7 +48366,6 @@ canada.ca
 canadiantire.ca
 canal26.com
 canalblog.com
-canalplus.com
 canalturf.com
 cancer.gov
 cancer.org
@@ -48393,7 +48393,6 @@ carbonblack.com
 carbonblack.io
 cardekho.com
 cardgames.io
-cardinalcommerce.com
 cardmarket.com
 carfax.com
 cargocollective.com
@@ -48512,7 +48511,6 @@ cert.int-x3.letsencrypt.org
 certificados2.serpro.gov.br
 certisign.com.br
 certum.pl
-cfa2.net
 cfe.mx
 cfr.org
 cfx.re
@@ -48586,6 +48584,7 @@ cia.gov
 cian.ru
 cib.com.cn
 cic.fr
+ciceksepeti.com
 cielo.com.br
 cienradios.com
 cifraclub.com.br
@@ -48594,6 +48593,7 @@ cimalight.co
 cimanow.cc
 cimpress.io
 cimri.com
+cinemagia.ro
 cinemahq.app
 cinemark.com
 cio.com
@@ -48621,7 +48621,6 @@ clashofclans-layouts.com
 clashofclans.com
 clashroyale.com
 clasohlson.com
-claspws.tv
 classdojo.com
 classera.com
 classificadosx.net
@@ -48922,7 +48921,6 @@ cronolog.org
 crossref.org
 crossthegame.com
 crowd-umlaut.com
-crowdin.com
 crowdstrike.com
 crowncoinscasino.com
 croxyproxy.com
@@ -48990,7 +48988,6 @@ cygwin.com
 cylance.com
 cymru.com
 cyon.ch
-cypfer.io
 czbooks.net
 d-53.jp
 d-net.pro
@@ -49012,6 +49009,7 @@ dalyfeds.com
 dana.id
 danas.rs
 dancuquocgia.gov.vn
+dandomain.dk
 dantri.com.vn
 danword.com
 daraz.com.bd
@@ -49077,6 +49075,7 @@ deavita.com
 debenhams.com
 debian.net
 debian.org
+decathlon.de
 decathlon.es
 decathlon.fr
 decathlon.in
@@ -49209,6 +49208,7 @@ dior.com
 diplo.de
 directadmin.com
 directnic.com
+directoalpaladar.com
 directv.com
 diretta.it
 disa.mil
@@ -49334,6 +49334,7 @@ dondominio.com
 donedeal.ie
 donga.com
 donmai.us
+donya-e-eqtesad.com
 doodle.com
 doofinder.com
 doordash.com
@@ -49345,6 +49346,7 @@ dorama.land
 doramy.club
 dord.gov.in
 dorzeczy.pl
+dot-st.com
 dot.gov
 dotaplabs.net
 dotloop.com
@@ -49443,6 +49445,7 @@ dyndns.info
 dyndns.org
 dyndns.tv
 dynect.net
+dynotech.io
 dynu.com
 dyz9.top
 dzcdn.net
@@ -49549,7 +49552,6 @@ eghrmis.gov.my
 egnyte.com
 egov.uz
 egramswaraj.gov.in
-egy69.com
 egysex6.com
 ehow.com
 eia.gov
@@ -49593,7 +49595,6 @@ elpais.com
 elpalaciodehierro.com
 elperiodico.com
 elsevier.com
-elstc.co
 elster.de
 eltiempo.com
 eltiempo.es
@@ -49923,7 +49924,6 @@ fifa.com
 figma.com
 fikfap.com
 filecoster.com
-filedownload-csw-lenovo.com
 filesdl.top
 filesusr.com
 filezilla-project.org
@@ -49959,7 +49959,6 @@ findlaw.com
 findmykids.org
 fineartamerica.com
 finn.no
-finnair.com
 finra.org
 firebasedatabase.app
 firebaseio.com
@@ -50103,7 +50102,6 @@ franceinfo.fr
 francetravail.fr
 francetvinfo.fr
 fraunhofer.de
-free-dating4you.com
 free-reels.com
 free.fr
 freebsd.org
@@ -50207,7 +50205,6 @@ gaana.com
 gacvpn.site
 gaijin.net
 gaijinent.com
-gajukogyxywahu.com
 gala.de
 gala.fr
 galaxy-cdn.com
@@ -50341,7 +50338,6 @@ getui.com
 getxh.today
 getyourguide.com
 ggpht.com
-ghanaweb.com
 ghcr.io
 ghe.com
 ghost.io
@@ -50500,7 +50496,6 @@ google.com.bd
 google.com.br
 google.com.co
 google.com.cu
-google.com.cy
 google.com.do
 google.com.ec
 google.com.eg
@@ -51306,6 +51301,7 @@ ipxserve.com
 iq.com
 iqiyi.com
 iqm.com
+iracing.com
 irancell.ir
 iranjib.ir
 iranlms.ir
@@ -51464,7 +51460,6 @@ jorudan.co.jp
 josporn.red
 jotform.com
 journaldesfemmes.fr
-journeymv.com
 jovencitas.gratis
 joyclub.de
 joyn.de
@@ -51635,6 +51630,7 @@ kit.com
 kit.edu
 kitco.com
 kkstories.com
+kktlab.ru
 klarna.com
 klarna.net
 klaviyo.com
@@ -51761,6 +51757,7 @@ lamu.club
 lanacion.com.ar
 land.gov.bd
 landingsite.ai
+lanebryant.com
 languagetoolplus.com
 lanouvellerepublique.fr
 lansweeper.com
@@ -51801,7 +51798,6 @@ leakgallery.com
 leaktube.net
 learncbse.in
 learnings.ai
-learnosity.com
 leboncoin.fr
 lectio.dk
 lector-mangas.lat
@@ -51990,7 +51986,6 @@ localytics.com
 locanto.com.mx
 locanto.org
 locaweb.com.br
-loccitane.com
 loggi.com
 loggly.com
 logi.com
@@ -52285,7 +52280,6 @@ megagroup.ru
 meganameservers.eu
 megapersonals.eu
 megaphone.fm
-mehrnews.com
 meinbezirk.at
 meitu.com
 meituan.com
@@ -52516,7 +52510,6 @@ mobileiron.com
 mobilelegends.com
 mobilexh.live
 mobilityware.com
-mobirise.com
 mobiuspace.net
 mobizil.com
 mobolize.com
@@ -53068,13 +53061,13 @@ novinhabucetuda.com
 novinky.cz
 nownews.com
 nownodes.io
-nowtv.com
 nowtv.com.tr
 npci.org.in
 npmjs.com
 npmjs.org
 npr.org
 nps.gov
+nptel.ac.in
 nr-data.net
 nrc.nl
 nrich.ai
@@ -53116,7 +53109,6 @@ nuevapasion.com
 nuget.org
 nuinvest.com.br
 nukistream.com
-nuro.jp
 nus.edu.sg
 nustargame.com
 nuvemshop.com.br
@@ -53369,6 +53361,7 @@ oricon.co.jp
 origin.com
 original.com.br
 ors.at
+ort-one-pingone.com
 ortb.net
 os-lb.com
 osano.com
@@ -53425,6 +53418,7 @@ ovscdns.net
 owasp.org
 owhealth.com
 ox.ac.uk
+ox989.com
 oxcs.net
 oxfordjournals.org
 oxylabs.io
@@ -53440,7 +53434,6 @@ p-n.io
 p-world.co.jp
 p4455.com
 p6sai.com
-p7cloud.net
 p99nxpivfscyverz.me
 pa-cd.com
 pa.gov
@@ -53557,6 +53550,7 @@ penguinrandomhouse.com
 people.cn
 people.com
 people.com.cn
+pepita.hu
 perchance.org
 perf1.com
 perfdrive.com
@@ -53583,7 +53577,6 @@ pgsgames.games
 phantom.app
 philips.com
 philo.com
-phimsexsuong3x.net
 phncdn.com
 phonefactor.net
 phonepe.com
@@ -53601,6 +53594,7 @@ phys.org
 pi-asp.de
 pi7.org
 piano.io
+pib.gov.in
 piccoma.com
 picks.my
 picpay.com
@@ -53664,6 +53658,7 @@ playerok.com
 playfabapi.com
 playfamily.ru
 playfootball.games
+playgama.com
 playground.ru
 playhop.com
 playinboss.com
@@ -53827,6 +53822,7 @@ priceoye.pk
 primark.com
 primevideo.com
 primis.tech
+primor.eu
 princeton.edu
 principal.com
 printables.com
@@ -53960,6 +53956,7 @@ qcloudcdn.com
 qcomgeo2.com
 qeseh.net
 qh-cdn.com
+qianwen.com
 qianxun.com
 qidian.com
 qiita.com
@@ -54208,7 +54205,6 @@ rfi.fr
 rfihub.com
 rg.ru
 rgnameserver.com
-rhinternal.net
 rhombus.com
 ria.com
 ria.ru
@@ -54226,6 +54222,7 @@ rijksoverheid.nl
 rima-tde.net
 ring.com
 ring.net
+ringcental.com
 ringcentral.com
 rings.solutions
 riotcdn.net
@@ -54785,6 +54782,7 @@ signifyd.com
 signup.live.com
 signupgenius.com
 sii.cl
+silvercreek-build.ru
 silvermob.com
 similarweb.com
 simonandschuster.com
@@ -54957,7 +54955,6 @@ soluti.com.br
 sonarsource.com
 sonatype.org
 sondakika.com
-songai.ru
 sonicwall.com
 sonobi.com
 sonos.com
@@ -55734,6 +55731,7 @@ toroporno.com
 torproject.org
 torrid.com
 tospotify.com
+toss.im
 totalbattle.com
 totogaming.am
 totvs.com
@@ -55769,6 +55767,7 @@ transfermarkt.com
 transip.eu
 transip.nl
 translate.goog
+transmissionbt.com
 transmit.live
 transsion-os.com
 travel-train.cc
@@ -55791,6 +55790,7 @@ trendyol.com
 trenitalia.com
 trezor.io
 tribalfusion.com
+tribunnews.com
 trilltrill.jp
 trimble.com
 trip.com
@@ -55890,7 +55890,6 @@ turkishairlines.com
 turkiye.gov.tr
 turn.com
 turnitin.com
-turnto.com
 turskeserije.tv
 tutsplus.com
 tuttocampo.it
@@ -56399,6 +56398,7 @@ vntsm.com
 voanews.com
 vodafone-ip.de
 vodafone.com
+vodafone.com.tr
 vodafone.de
 voeazul.com.br
 vogue.com
@@ -56556,6 +56556,7 @@ wechat.com
 wedos.cz
 weebcentral.com
 weforum.org
+wehkamp.nl
 weibo.cn
 weibo.com
 weibocdn.com
@@ -56689,6 +56690,7 @@ worldpopulationreview.com
 worldtimeserver.com
 worldwildlife.org
 worldxpp.com
+worten.pt
 wowhead.com
 wowscale.com
 wowxxx.to
