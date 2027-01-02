@@ -30,7 +30,6 @@
 1.178.64.0/24
 1.178.65.0/24
 1.178.72.0/21
-1.178.86.0/24
 1.178.88.0/24
 1.178.89.0/24
 1.178.90.0/24
@@ -9480,6 +9479,7 @@
 23.106.37.99/32
 23.111.152.74/32
 23.111.159.174/32
+23.149.44.0/24
 23.160.0.0/24
 23.192.0.0/11
 23.192.0.0/24
@@ -41448,15 +41448,8 @@
 2602:fdeb:62::/48
 2602:fdeb:63::/48
 2602:fdeb:64::/48
+2602:fe22::/48
 2603:1000::/25
-2603:1006::/36
-2603:1006:1400::/40
-2603:1006:2000::/48
-2603:1007:200::/48
-2603:1016::/36
-2603:1016:1400::/48
-2603:1016:2400::/40
-2603:1017::/48
 2603:1020::/47
 2603:1020:2::/48
 2603:1020:4::/48
@@ -41467,7 +41460,6 @@
 2603:1020:206::/47
 2603:1020:208::/56
 2603:1020:209::/48
-2603:1026::/36
 2603:1026:900:4::/63
 2603:1026:900:6::/64
 2603:1026:900:7::/64
@@ -41478,15 +41470,11 @@
 2603:1026:900:1e::/63
 2603:1026:900:56::/64
 2603:1026:900:57::/64
-2603:1026:2400::/40
 2603:1026:2404::/48
 2603:1026:2405::/48
 2603:1026:2500:24::/64
-2603:1026:3000::/48
 2603:1026:3000:c0::/59
 2603:1026:3000:140::/59
-2603:1027::/48
-2603:1027:1::/48
 2603:1027:1:c0::/59
 2603:1027:1:140::/59
 2603:102c:0:200::/55
@@ -42473,7 +42461,6 @@
 2603:1030:1404::/48
 2603:1030:1405::/48
 2603:1030:1406::/63
-2603:1036::/36
 2603:1036:903::/64
 2603:1036:903:4::/64
 2603:1036:903:6::/64
@@ -42530,7 +42517,6 @@
 2603:1036:9ff:ffff::/64
 2603:1036:d20::/64
 2603:1036:120d::/48
-2603:1036:2400::/40
 2603:1036:2400::/48
 2603:1036:2401::/48
 2603:1036:2402::/48
@@ -42560,7 +42546,6 @@
 2603:1036:2500:48::/64
 2603:1036:2500:60::/61
 2603:1036:2500:68::/64
-2603:1036:3000::/48
 2603:1036:3000::/59
 2603:1036:3000:40::/59
 2603:1036:3000:60::/59
@@ -42576,8 +42561,6 @@
 2603:1036:3000:260::/59
 2603:1036:3000:2c0::/59
 2603:1036:3000:2e0::/59
-2603:1037::/48
-2603:1037:1::/48
 2603:1037:1::/59
 2603:1037:1:40::/59
 2603:1037:1:60::/59
@@ -42638,28 +42621,18 @@
 2603:103c:a:4200::/55
 2603:103c:a:8200::/55
 2603:103c:a:c200::/55
-2603:1046::/36
 2603:1046:a00:50::/63
 2603:1046:a00:52::/64
-2603:1046:1400::/40
-2603:1046:2000::/48
-2603:1047::/48
-2603:1047:1::/48
 2603:1050:300::/47
 2603:1050:302::/48
 2603:1050:303::/48
 2603:1050:305::/48
-2603:1056::/36
 2603:1056:100::/62
 2603:1056:100:4::/63
 2603:1056:100:9::/64
 2603:1056:100:a::/63
-2603:1056:1400::/40
 2603:1056:1401::/48
-2603:1056:2000::/48
 2603:1056:2000::/59
-2603:1057::/48
-2603:1057:2::/48
 2603:1057:2::/59
 2603:105c:2:200::/55
 2603:105c:2:4200::/55
@@ -42687,7 +42660,6 @@
 2603:1061:101a:100::/57
 2603:1061:101a:180::/58
 2603:1061:101a:1c0::/64
-2603:1061:1300::/40
 2603:1061:1311:2000::/54
 2603:1061:1311:5800::/54
 2603:1061:1312::/54
@@ -42829,7 +42801,6 @@
 2603:1062:c:28::/63
 2603:1062:c:2a::/63
 2603:1062:c:2c::/63
-2603:1063::/38
 2603:1063:2::/56
 2603:1063:8::/56
 2603:1063:9::/56
@@ -42938,7 +42909,6 @@
 2603:1063:1c0d::/55
 2603:1063:1c12::/55
 2603:1063:1c13::/55
-2603:1063:2000::/38
 2603:1063:2200::/64
 2603:1063:2200:8::/64
 2603:1063:2200:c::/64
@@ -43016,7 +42986,6 @@
 2603:1063:2a33::/48
 2603:1063:2a3a::/48
 2603:1063:2a3b::/48
-2603:1063:6000::/35
 2603:c002::/40
 2603:c002:100::/40
 2603:c002:200::/40
@@ -44237,23 +44206,14 @@
 2620:149:7400::/44
 2620:1ec::/36
 2620:1ec:4::/48
-2620:1ec:4::152/128
-2620:1ec:4::153/128
-2620:1ec:4::192/128
 2620:1ec:5::/48
-2620:1ec:6::/48
 2620:1ec:6::/48
 2620:1ec:7::/48
 2620:1ec:9::/48
 2620:1ec:a::/48
 2620:1ec:b::/48
 2620:1ec:c::/48
-2620:1ec:c::10/128
-2620:1ec:c::11/128
-2620:1ec:c::15/128
 2620:1ec:d::/48
-2620:1ec:d::10/128
-2620:1ec:d::11/128
 2620:1ec:12::/48
 2620:1ec:13::/48
 2620:1ec:1d::/48
@@ -44264,25 +44224,15 @@
 2620:1ec:25::/48
 2620:1ec:28::/48
 2620:1ec:34::/48
-2620:1ec:40::/42
 2620:1ec:42::/48
 2620:1ec:43::/48
 2620:1ec:44::/48
 2620:1ec:45::/48
-2620:1ec:8f0::/46
 2620:1ec:8f0::/48
-2620:1ec:8f8::/46
 2620:1ec:8fc::/48
-2620:1ec:8fc::6/128
-2620:1ec:900::/46
 2620:1ec:900::/48
-2620:1ec:908::/46
 2620:1ec:90c::/48
 2620:1ec:a92::/48
-2620:1ec:a92::152/128
-2620:1ec:a92::153/128
-2620:1ec:a92::171/128
-2620:1ec:a92::192/128
 2620:1ec:c11::/48
 2800:280:4001::/48
 2800:3f0::/32
@@ -44500,20 +44450,12 @@
 2a01:111:f100:1000::/62
 2a01:111:f100:1004::/63
 2a01:111:f100:2000::/52
-2a01:111:f100:2000::a83e:3019/128
-2a01:111:f100:2002::8975:2d79/128
-2a01:111:f100:2002::8975:2da8/128
 2a01:111:f100:3000::/52
 2a01:111:f100:4002::/64
 2a01:111:f100:5000::/52
-2a01:111:f100:7000::6fdd:6cd5/128
 2a01:111:f100:a000::/63
 2a01:111:f100:a002::/64
 2a01:111:f100:a004::/64
-2a01:111:f100:a004::bfeb:88cf/128
-2a01:111:f400::/48
-2a01:111:f402::/48
-2a01:111:f403::/48
 2a01:111:f403:c000::/63
 2a01:111:f403:c002::/64
 2a01:111:f403:c004::/62
@@ -44758,7 +44700,6 @@
 2a01:b740:6100::/44
 2a01:b740:6f00::/48
 2a01:b747::/32
-2a01:b747:1cc::/48
 2a01:b747:428::/48
 2a01:b747:429::/48
 2a01:b747:4f1::/48
@@ -46805,14 +46746,12 @@
 5movierulz.delivery
 5movierulz.dentist
 5movierulz.diamonds
-5movierulz.directory
 5movierulz.financial
 5movierulz.furniture
 5movierulz.green
 5movierulz.holdings
 5movierulz.recipes
 5movierulz.supplies
-5movierulz.works
 66lottery.vip
 69shuba.com
 69shuba.tw
@@ -46847,7 +46786,6 @@ a-mx.com
 a-mx.net
 a.co
 a.ntp.br
-a1.net
 a1q7.net
 a2hosting.com
 a2z.com
@@ -47126,7 +47064,6 @@ akamai.com
 akamai.net
 akamaiedge.net
 akamaihd.net
-akamaistream.net
 akamaitech.net
 akamaitechnologies.com
 akamaixbc.net
@@ -47227,6 +47164,7 @@ altervista.org
 alura.com.br
 alz.org
 alza.cz
+alza.sk
 ama-assn.org
 amagi.tv
 amap.com
@@ -47311,7 +47249,6 @@ android.com
 androidapplications.store
 androidauthority.com
 angelfire.com
-angelone.in
 angi.com
 aniagotuje.pl
 anichin.moe
@@ -47435,6 +47372,7 @@ aps.org
 aptoide.com
 aptrinsic.com
 apuestatotal.com
+arab-xnxx.com
 arabam.com
 arabic-porn-tube.com
 arabnews.com
@@ -47460,6 +47398,7 @@ archive.ph
 archiveofourown.org
 archives.gov
 archlinux.org
+arcor.de
 arcpublishing.com
 arcticwolf.net
 ardentnews.co.kr
@@ -47700,7 +47639,6 @@ awsdns-46.com
 awsdns-47.com
 awsdns-47.net
 awsdns-48.com
-awsdns-48.net
 awsdns-49.com
 awsdns-49.net
 awsdns-50.com
@@ -47781,7 +47719,6 @@ backblaze.com
 backblazeb2.com
 backlinko.com
 badoo.com
-badoocdn.com
 bahesab.ir
 bahn.de
 baidu.com
@@ -48047,9 +47984,6 @@ blacknight.com
 blackrock.com
 blackrussia.online
 blackspider.com
-blacktoon423.com
-blacktoon424.com
-blacktoon425.com
 blastapi.io
 blazingcdn.net
 bldramaturkey.co
@@ -48070,6 +48004,7 @@ blismedia.com
 blizzard.com
 blockaway.net
 blockchain.info
+blockdag.works
 blocket.se
 blog.google
 blogger.com
@@ -48212,6 +48147,7 @@ britishcouncil.org
 britishmuseum.org
 brivo.com
 broadcom.com
+bronze.systems
 brookings.edu
 brother.com
 brother.com.br
@@ -48221,6 +48157,7 @@ browser-intake-datadoghq.eu
 browser-intake-us5-datadoghq.com
 browserleaks.net
 browserleaks.org
+browserstack.com
 browsiprod.com
 bs2.com
 bsclink.cn
@@ -48380,6 +48317,7 @@ capcom.com
 capcut.com
 capcutapi.com
 capcutapi.us
+capcutstatic.com
 capcutvod.com
 capgemini.com
 capitalone.com
@@ -48411,7 +48349,6 @@ cas.cn
 casa.it
 casalemedia.com
 casasbahia.com.br
-case-battle.moe
 case-battle.tax
 case.edu
 cashify.in
@@ -48450,7 +48387,6 @@ cdiscount.com
 cdn-apple.com
 cdn-cookieyes.com
 cdn-fc.com
-cdn-sw.net
 cdn-telegram.org
 cdn-tinkoff.ru
 cdn-vk.net
@@ -48485,13 +48421,13 @@ cdnvideo.ru
 cdnwidget.com
 cdprojektred.com
 ce.cn
+cedock.com
 cell.com
 cellphones.com.vn
 celsius.com
 celtra.com
 celuapuestas.fans
 ceneo.pl
-cengage.com
 censor.net
 census.gov
 census.gov.in
@@ -48604,6 +48540,7 @@ cisf.gov.in
 citapreviadnie.es
 citex.info
 citi.com
+citigroup.com
 citrix.com
 citrixonline.com
 citrixworkspacesapi.net
@@ -48913,7 +48850,6 @@ crl3.digicert.com
 crl4.digicert.com
 crm.dev
 crn77.com
-croc.ru
 crocobet.com
 croma.com
 cronista.com
@@ -48921,6 +48857,7 @@ cronolog.org
 crossref.org
 crossthegame.com
 crowd-umlaut.com
+crowdin.com
 crowdstrike.com
 crowncoinscasino.com
 croxyproxy.com
@@ -49009,7 +48946,6 @@ dalyfeds.com
 dana.id
 danas.rs
 dancuquocgia.gov.vn
-dandomain.dk
 dantri.com.vn
 danword.com
 daraz.com.bd
@@ -49024,6 +48960,7 @@ darty.com
 dashapi.com
 dashlane.com
 dashnxdomain.net
+data.gov.uk
 dataannotation.tech
 databricks.com
 databuckets.com
@@ -49123,6 +49060,7 @@ demonware.net
 denjoy.group
 denverpost.com
 depop.com
+deporvillage.com
 depositphotos.com
 derstandard.at
 desikahani2.net
@@ -49370,8 +49308,6 @@ downloadpage.xyz
 downloadwella.com
 doxygen.org
 doz.pl
-dpboss.tax
-dpbossb.net
 dpbossnet.me
 dpbosssattamatka.com
 dpbossss.com
@@ -49409,6 +49345,7 @@ drugs.com
 drupal.org
 druva.com
 drweb.com
+dsp-redirect.com
 dssedge.com
 dssott.com
 dstat.li
@@ -49511,6 +49448,7 @@ eclipse.org
 ecn.dev.virtualearth.net
 ecnavi.jp
 ecobee.com
+ecoflow.com
 ecombdapi.com
 economictimes.com
 economist.com
@@ -49547,7 +49485,6 @@ eeroup.com
 eeroupdate.com
 eff.org
 efipay.com.br
-efront.com
 eghrmis.gov.my
 egnyte.com
 egov.uz
@@ -49572,6 +49509,7 @@ elcorreo.com
 elcorteingles.es
 eldebate.com
 elderscrollsonline.com
+eldestapeweb.com
 eldiario.es
 eldorado.gg
 eleconomista.es
@@ -49930,7 +49868,6 @@ filezilla-project.org
 filgoal.com
 filimo.com
 filmaffinity.com
-filmeri.com
 filmexxx.live
 filmix.gg
 filmmakinesi.to
@@ -49946,7 +49883,6 @@ filmyfly.fish
 filmyfly.gift
 filmyfly.haus
 filmyfly.kred
-filmyzilla74.com
 filmyzilla76.com
 filmyzilla79.com
 finalfantasyxiv.com
@@ -49959,6 +49895,7 @@ findlaw.com
 findmykids.org
 fineartamerica.com
 finn.no
+finnair.com
 finra.org
 firebasedatabase.app
 firebaseio.com
@@ -50102,6 +50039,7 @@ franceinfo.fr
 francetravail.fr
 francetvinfo.fr
 fraunhofer.de
+fravega.com
 free-reels.com
 free.fr
 freebsd.org
@@ -50159,6 +50097,7 @@ ftp.nluug.nl
 ftp.osuosl.org
 ftp.ufpr.br
 ftp.unicamp.br
+ftpub.net
 ftstatic.com
 fu-berlin.de
 fubo.tv
@@ -50313,6 +50252,7 @@ geocomply.com
 geoedge.be
 geogebra.org
 geoipcheck.com
+geojs.io
 georgetown.edu
 geotrust.com
 gerencianet.com.br
@@ -50378,6 +50318,7 @@ gitlab.io
 gitlab.net
 gitv.tv
 gizmodo.com
+gjacky.com
 gjszyy.com
 gla.ac.uk
 gladly.com
@@ -50448,6 +50389,7 @@ goldfishouncereburial.com
 goldmansachs.com
 goldprice.org
 golux.com
+golzu.com
 goneo.de
 goo-net.com
 goo.ne.jp
@@ -50465,7 +50407,6 @@ google.az
 google.be
 google.bg
 google.bi
-google.bs
 google.by
 google.ca
 google.ch
@@ -50479,8 +50420,6 @@ google.co.in
 google.co.jp
 google.co.ke
 google.co.kr
-google.co.ls
-google.co.mz
 google.co.nz
 google.co.th
 google.co.ug
@@ -50530,7 +50469,6 @@ google.fi
 google.fr
 google.gm
 google.gr
-google.hn
 google.hr
 google.hu
 google.ie
@@ -50550,7 +50488,6 @@ google.rs
 google.ru
 google.se
 google.sk
-google.sn
 google.sr
 google.tm
 google.tt
@@ -50613,6 +50550,7 @@ grapee.jp
 graph.microsoft.com
 graph.windows.net
 gravatar.com
+graziamagazine.com
 gree-apps.net
 gree-pf.net
 gree.jp
@@ -50650,6 +50588,7 @@ gsu.edu
 gsupport.support
 gsxt.gov.cn
 gta5-mods.com
+gtabase.com
 gtimg.com
 gtld-servers.net
 gtld.biz
@@ -50724,6 +50663,7 @@ hatena.ne.jp
 hatenablog.com
 hath.network
 havadurumu15gunluk.xyz
+havan.com.br
 haveibeenpwned.com
 hawaii.edu
 hawaii.gov
@@ -50877,7 +50817,6 @@ hoster.ru
 hosteurope.de
 hostgator.com
 hostgator.com.br
-hostgator.mx
 hostinger.com
 hostingersite.com
 hostingradio.ru
@@ -51219,7 +51158,6 @@ inquirer.com
 inquirer.net
 inria.fr
 insales.ru
-inscloudgate.net
 insee.fr
 insidehighered.com
 insider.com
@@ -51289,6 +51227,7 @@ ipecho.net
 ipify.org
 ipinfo.io
 iplanet.com
+ipma.pt
 ipmetradar.com.br
 iponweb.net
 iporntv.net
@@ -51537,6 +51476,7 @@ kameleoon.eu
 kameleoon.io
 kamigame.jp
 kampyle.com
+kanald.com.tr
 kanamic.net
 kandji.io
 kanesex.com
@@ -51871,7 +51811,6 @@ liberty-nodes.online
 libp2p.direct
 libpng.org
 libramemoria.com
-library.link
 librarything.com
 libreoffice.org
 librus.pl
@@ -52144,7 +52083,7 @@ mangago.me
 mangalib.me
 mangalik.net
 mangavyvy.com
-mango-office.ru
+manghaha.com
 mango.com
 mangosip.ru
 manhuagui.com
@@ -52202,7 +52141,6 @@ matomo.cloud
 matomo.org
 matrix.org
 mattel.com
-mattermost.com
 matterport.com
 maturetube.com
 maven.org
@@ -52230,7 +52168,6 @@ mckinsey.com
 mcmaster.ca
 mcr-msedge.net
 mcusercontent.com
-mcx.ru
 mdhv.io
 mdpi.com
 mdr.de
@@ -52250,6 +52187,7 @@ mediaexpert.pl
 mediafire.com
 mediago.io
 mediagotechnology.com
+mediamarkt.com.tr
 mediamarkt.de
 mediamarkt.es
 mediarithmics.com
@@ -52259,6 +52197,7 @@ mediation.goog
 mediatonic.co.uk
 mediavine.com
 mediawiki.org
+mediaworld.it
 medicalnewstoday.com
 medicalxpress.com
 medicare.gov
@@ -52321,7 +52260,6 @@ merkur.de
 merlincdn.net
 merriam-webster.com
 meshok.net
-meslibertines.com
 mesrs.dz
 messefrankfurt.com
 messenger.com
@@ -52530,6 +52468,7 @@ moengage.com
 mofa.go.jp
 mofa.gov.sa
 mofcom.gov.cn
+mogu.com
 mogujie.com
 mohfw.gov.in
 mojang.com
@@ -52542,6 +52481,7 @@ momoshop.com.tw
 momvids.com
 monash.edu
 monday.com
+mondialrelay.fr
 mondosanita.it
 moneta.ru
 money.pl
@@ -52589,8 +52529,6 @@ moviespage.xyz
 movieweb.com
 moviezda.co
 moviezda.me
-moviezda.net
-moviezwap.codes
 moz.com
 mozgcp.net
 mozilla.com
@@ -52599,7 +52537,6 @@ mozilla.org
 mp.br
 mp.gov.in
 mp3juice.sc
-mp4moviez.art
 mparticle.com
 mpg.de
 mps.gov.cn
@@ -52702,7 +52639,9 @@ myhentaigallery.com
 myherbalife.com
 myhostadmin.net
 myhuaweicloud.com
+myinsales.ru
 myinstants.com
+myiq.com
 mykamababa.com
 mykeeta.com
 mykronos.com
@@ -52884,6 +52823,7 @@ newindianexpress.com
 newlook.com
 newrelic.com
 newrepublic.com
+news-cdn.site
 news-medical.net
 news.cn
 news.com.au
@@ -53070,6 +53010,7 @@ nps.gov
 nptel.ac.in
 nr-data.net
 nrc.nl
+nrdc.org
 nrich.ai
 nrk.no
 nrw.de
@@ -53361,7 +53302,6 @@ oricon.co.jp
 origin.com
 original.com.br
 ors.at
-ort-one-pingone.com
 ortb.net
 os-lb.com
 osano.com
@@ -54018,6 +53958,7 @@ quora.com
 quotex.com
 quran.com
 qureka.com
+qureo.education
 qustodio.com
 qvc.com
 qvc.de
@@ -54478,7 +54419,6 @@ sassa.gov.za
 sat.co.id
 satofull.jp
 satta-king-fast.com
-sattadpbossmatka.com
 sattamatka.email
 sattamatkajodi.com
 sattamatkano1.me
@@ -54529,6 +54469,7 @@ schoolsoft.se
 schwab.com
 schwaebische.de
 scielo.br
+science-et-vie.com
 science.org
 sciencealert.com
 sciencedaily.com
@@ -54651,7 +54592,6 @@ service-now.com
 service-public.fr
 service-public.gouv.fr
 service.gov.uk
-service.one
 servicenow.com
 servicewebly.com
 servidoresdns.net
@@ -54695,7 +54635,6 @@ sfmc-content.com
 sfmc-marketing.com
 sfndns.cn
 sfr.fr
-sfr.net
 sfu.ca
 sfx.ms
 sgvps.net
@@ -55199,7 +55138,6 @@ subito.it
 substack.com
 substackcdn.com
 successfactors.com
-successfactors.eu
 sucursalelectronica.com
 sudinfo.be
 sudoku.com
@@ -55788,6 +55726,7 @@ trendmicro.com
 trendmicro.com.br
 trendyol.com
 trenitalia.com
+trevenque.es
 trezor.io
 tribalfusion.com
 tribunnews.com
@@ -55876,6 +55815,7 @@ tujugada.com.ar
 tukif.porn
 tukrd.com
 tum.de
+tuma.jp
 tumadouga.jp
 tumbex.com
 tunein.com
@@ -55935,6 +55875,7 @@ twword.com
 txlivecdn.com
 txnhh.com
 tybacogytygogi.com
+tyc.edu.tw
 tycsports.com
 tynt.com
 typeform.com
@@ -56759,6 +56700,7 @@ www.onedrive.com
 www.outlook.com
 www.sway.com
 wxlivecdn.com
+wy903.com
 wyndhamhotels.com
 wyze.com
 wyzecam.com
@@ -56846,9 +56788,7 @@ xn--l3cl2br0bq7evc0c.com
 xn--mgbkt9eckr.net
 xn--ngstr-lra8j.com
 xn--pckua2a7gp15o89zb.com
-xnhau.foo
 xnhau.pink
-xnhau.pub
 xnxtt.com
 xnxx-aflam.com
 xnxx-arabic.com
@@ -56874,6 +56814,7 @@ xs4all.nl
 xserver.jp
 xskt.com.vn
 xsmn.mobi
+xsolla.com
 xsrv.jp
 xsuboo.com
 xtracloud.cn
